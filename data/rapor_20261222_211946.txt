@@ -1,0 +1,41 @@
+============================================================
+BORSA ANALIZCI AJAN ORDUSU - GUNLUK RAPOR
+Tarih: 22.12.2026 21:19
+============================================================
+
+[Tweet Ajani]
+  Gorev: Gunluk tek hisse secimi, tweet ve grafik/tabol uretilmesi
+  Durum: COMPLETED
+  Ozet: Gunluk hisse: AAPL | Giris $185.00 -> Hedef $190.55 (22.12.2026 -> 05.01.2027) | Guven: 0.65 | TWEET ONERILIYOR
+  Guven: 0.65
+
+------------------------------------------------------------
+GUNLUK TEK HISSE ONERISI (1 Hisselik)
+------------------------------------------------------------
+Hisse: AAPL
+Giris Tarihi: 22.12.2026
+Giris Fiyati: $185.00
+Cikis Tarihi: 05.01.2027 (2 hafta sonra)
+Hedef Cikis: $190.55
+Hedef Kar: %3.0
+Sure: 14 gun
+YTD Bazli Degil: True
+Guven Skoru: 0.65
+Gerekce: Gunluk tek-hisse analiz secimi. Tarihsel ay/gun/donem analizine gore uygun.
+Tweet At: EVET
+
+Grafik: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\reports\AAPL_analiz_20261222_211946.png
+Tablo: | Oge | Deger |
+|-----|-------|
+| Hisse | AAPL |
+| Giris Tarihi | 22.12.2026 |
+| Cikis Tarihi | 05.01.2027 |
+| Giris Fiyati | $185.00 |
+| Hedef Cikis Fiyati | $190.55 |
+| Olası Kar % | +3.00% |
+| YTD Bazlı Degil | Evet |
+| Gerekce | Gunluk tek-hisse analiz secimi. Tarihsel ay/gun/donem analizine gor...
+
+============================================================
+RAPOR SONU - Ajan Baskani Onayı
+============================================================

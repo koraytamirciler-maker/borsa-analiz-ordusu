@@ -1,0 +1,55 @@
+============================================================
+AYLIK PERFORMANS RAPORU - 2026-12
+Olusturma: 30.12.2026 23:05
+============================================================
+
+------------------------------------------------------------
+1. KAZANMA ORANI
+------------------------------------------------------------
+Toplam Tahmin:    31
+Kontrol Edilen:   0
+Kazanan:          0
+Kaybeden:         0
+KAZANMA ORANI:    %0.0
+Bekleyen:         31
+
+------------------------------------------------------------
+2. PORTFOY DURUMU
+------------------------------------------------------------
+Baslangic Sermayesi:  $10,000
+Guncel Deger:         $10,000.00
+Nakit:                $10,000.00
+K/Z:                  $0.00 (%0.0)
+
+------------------------------------------------------------
+3. SEKTOR ANALIZI (En Guclu 5)
+------------------------------------------------------------
+  1. Iletisim Hizmetleri (XLC): +4.85% | Momentum: +-1.76%
+  2. Gayrimenkul (XLRE): +2.57% | Momentum: +0.32%
+  3. Enerji (XLE): +1.23% | Momentum: +1.82%
+  4. Teknoloji (XLK): +1.78% | Momentum: +-0.16%
+  5. Sanayi (XLI): +0.58% | Momentum: +0.55%
+
+  En Guclu Sektor: Iletisim Hizmetleri (XLC)
+
+------------------------------------------------------------
+4. USD/TRY KUR ETKISI
+------------------------------------------------------------
+Guncel Kur:           51.6977
+Kur Degisimi:         %27.15
+Yatirim (USD):        $10,000
+Yatirim (TL):         516,977 TL
+USD Getirisi:         $0.00 (%0.0)
+TL Getirisi:          0.00 TL
+Toplam (yaklasik):    %27.15
+
+============================================================
+OZET
+============================================================
+Kazanma Orani: %0.0
+Portfoy Getirisi: %0.0
+Kur Etkisi: %27.15
+
+Bu rapor otomatik olusturulmustur.
+Yatirim tavsiyesi degildir.
+============================================================

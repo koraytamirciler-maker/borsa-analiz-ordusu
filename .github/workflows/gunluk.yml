@@ -1,0 +1,72 @@
+name: Günlük Analiz + Dashboard (21:00)
+
+# 21:00 Europe/Istanbul = 18:00 UTC (Kış saati UTC+3)
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+# Aynı anda tek iş çalışsın (saatlik + günlük çakışmasın)
+concurrency:
+  group: borsa-ordu
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  analiz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Bağımlılıklar
+        run: pip install -r requirements.txt
+
+      - name: ntfy konusu (gizli - repoda yok)
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -n "$NTFY_TOPIC" ]; then
+            mkdir -p data
+            printf '%s' "$NTFY_TOPIC" > data/ntfy_konu.txt
+          fi
+
+      - name: Günlük pipeline (2 tweet + dashboard + analizler)
+        env:
+          BULUT_OZET: "1"
+        run: python x_paylasim_generator.py
+
+      - name: 21:00 özet bildirimi (ntfy)
+        run: python bulut_ozet.py
+
+      - name: Sonuçları depoya kaydet
+        run: |
+          git config user.name "borsa-ordu-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "[günlük] $(date -u +%Y-%m-%d) analiz + dashboard"
+          git push
+
+      - name: Dashboard'u yayınla (Pages)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: data/dashboard
+
+  yayin:
+    needs: analiz
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

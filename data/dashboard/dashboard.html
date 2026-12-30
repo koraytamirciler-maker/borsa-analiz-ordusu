@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borsa Takip Paneli</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #0a0e17;
+            color: #e1e5ee;
+            min-height: 100vh;
+            padding: 24px;
+        }
+
+        /* ===== BASLIK ===== */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #1e2a3a;
+        }
+        .header-left h1 {
+            font-size: 22px;
+            font-weight: 600;
+            color: #f0f4f8;
+            letter-spacing: -0.3px;
+        }
+        .header-left p {
+            font-size: 13px;
+            color: #5a6a7a;
+            margin-top: 4px;
+        }
+        .header-right {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        .live-dot {
+            width: 8px;
+            height: 8px;
+            background: #00e676;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 6px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+        .btn {
+            background: #1a2535;
+            color: #8899aa;
+            border: 1px solid #2a3a4a;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+        .btn:hover { background: #243447; color: #c0ccd8; border-color: #3a4a5a; }
+
+        /* ===== ISTATISTIK KARTLARI ===== */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .stat {
+            background: #111827;
+            border: 1px solid #1e2a3a;
+            border-radius: 10px;
+            padding: 16px 18px;
+        }
+        .stat-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #5a6a7a;
+            margin-bottom: 6px;
+        }
+        .stat-value {
+            font-size: 26px;
+            font-weight: 700;
+            color: #f0f4f8;
+            font-variant-numeric: tabular-nums;
+        }
+        .stat-value.green { color: #00e676; }
+        .stat-value.red { color: #ff5252; }
+        .stat-value.amber { color: #ffab00; }
+        .stat-sub {
+            font-size: 11px;
+            color: #4a5a6a;
+            margin-top: 4px;
+        }
+
+        /* ===== TABLO ===== */
+        .table-section {
+            background: #111827;
+            border: 1px solid #1e2a3a;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 24px;
+        }
+        .table-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 20px;
+            border-bottom: 1px solid #1e2a3a;
+        }
+        .table-header h2 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #c0ccd8;
+        }
+        .table-header .badge {
+            background: #1a2535;
+            color: #5a8aff;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        thead th {
+            background: #0d1420;
+            padding: 10px 16px;
+            text-align: left;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: #5a6a7a;
+            font-weight: 600;
+            border-bottom: 1px solid #1e2a3a;
+        }
+        tbody td {
+            padding: 12px 16px;
+            font-size: 14px;
+            border-bottom: 1px solid #151d2a;
+            font-variant-numeric: tabular-nums;
+        }
+        tbody tr {
+            transition: background 0.15s;
+        }
+        tbody tr:hover {
+            background: #151d2a;
+        }
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .ticker-cell {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .ticker-icon {
+            width: 32px;
+            height: 32px;
+            background: #1a2535;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            color: #5a8aff;
+        }
+        .ticker-name {
+            font-weight: 600;
+            color: #f0f4f8;
+        }
+        .ticker-type {
+            font-size: 11px;
+            color: #5a6a7a;
+        }
+
+        .price-cell {
+            color: #c0ccd8;
+            font-weight: 500;
+        }
+        .current-price {
+            font-weight: 600;
+            color: #f0f4f8;
+        }
+
+        .change-positive {
+            color: #00e676;
+            font-weight: 600;
+        }
+        .change-negative {
+            color: #ff5252;
+            font-weight: 600;
+        }
+        .change-neutral {
+            color: #5a6a7a;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+        .status-active {
+            background: rgba(90, 138, 255, 0.15);
+            color: #5a8aff;
+        }
+        .status-hit1 {
+            background: rgba(0, 230, 118, 0.15);
+            color: #00e676;
+        }
+        .status-hit-target {
+            background: rgba(255, 171, 0, 0.15);
+            color: #ffab00;
+        }
+        .status-expired {
+            background: rgba(90, 106, 122, 0.15);
+            color: #5a6a7a;
+        }
+
+        /* ===== BILDIRIMLER ===== */
+        .alerts-section {
+            background: #111827;
+            border: 1px solid #1e2a3a;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 24px;
+        }
+        .alert-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+            border-bottom: 1px solid #151d2a;
+        }
+        .alert-item:last-child { border-bottom: none; }
+        .alert-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .alert-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+        .alert-icon.win { background: rgba(0, 230, 118, 0.15); }
+        .alert-icon.info { background: rgba(90, 138, 255, 0.15); }
+        .alert-text {
+            font-size: 13px;
+            color: #8899aa;
+        }
+        .alert-text strong {
+            color: #c0ccd8;
+            font-weight: 600;
+        }
+        .alert-pct {
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        /* ===== GECMIS ===== */
+        .history-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 16px;
+        }
+        .history-card {
+            background: #111827;
+            border: 1px solid #1e2a3a;
+            border-radius: 10px;
+            padding: 16px;
+        }
+        .history-card h3 {
+            font-size: 13px;
+            color: #5a6a7a;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .history-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px solid #151d2a;
+            font-size: 13px;
+        }
+        .history-item:last-child { border-bottom: none; }
+
+        /* ===== BOS DURUM ===== */
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            color: #4a5a6a;
+        }
+        .empty-state .icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+        .empty-state p {
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+        .empty-state .sub {
+            font-size: 12px;
+            color: #3a4a5a;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #3a4a5a;
+            font-size: 12px;
+        }
+
+        /* ===== KULLANILAN HISSLER ===== */
+        .used-stocks {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            padding: 12px 20px;
+        }
+        .used-tag {
+            background: #1a2535;
+            color: #5a6a7a;
+            padding: 3px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .used-tag.borsa { border-left: 2px solid #5a8aff; }
+        .used-tag.temettu { border-left: 2px solid #00e676; }
+
+        /* ===== PASTA GRAFIK ===== */
+        .pie-wrap {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            padding: 24px 20px;
+            border-bottom: 1px solid #1e2a3a;
+            flex-wrap: wrap;
+        }
+        .pie-chart {
+            position: relative;
+            width: 160px;
+            height: 160px;
+            flex-shrink: 0;
+        }
+        .pie-chart svg {
+            transform: rotate(0deg);
+        }
+        .pie-center {
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            pointer-events: none;
+        }
+        .pie-center-num {
+            font-size: 26px;
+            font-weight: 700;
+            color: #f0f4f8;
+            line-height: 1;
+        }
+        .pie-center-lbl {
+            font-size: 10px;
+            color: #5a6a7a;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 2px;
+        }
+        .pie-legend {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            min-width: 240px;
+        }
+        .pie-legend-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13px;
+        }
+        .pie-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 3px;
+            flex-shrink: 0;
+        }
+        .pie-label {
+            color: #8899aa;
+            flex: 1;
+        }
+        .pie-val {
+            color: #f0f4f8;
+            font-weight: 600;
+            font-variant-numeric: tabular-nums;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BASLIK -->
+    <div class="header">
+        <div class="header-left">
+            <h1>Borsa Takip Paneli</h1>
+            <p><span class="live-dot"></span>Son güncelleme: 30.12.2026 23:05</p>
+        </div>
+        <div class="header-right">
+            <button class="btn" onclick="location.reload()">🔄 Yenile</button>
+        </div>
+    </div>
+
+    <!-- ISTATISTIKLER -->
+    <div class="stats-row">
+        <div class="stat">
+            <div class="stat-label">Toplam Takip</div>
+            <div class="stat-value">40</div>
+            <div class="stat-sub">hisse izleniyor</div>
+        </div>
+        <div class="stat">
+            <div class="stat-label">Aktif</div>
+            <div class="stat-value">38</div>
+            <div class="stat-sub">bekleyen tahmin</div>
+        </div>
+        <div class="stat">
+            <div class="stat-label">%1 Yakalanan</div>
+            <div class="stat-value green">5</div>
+            <div class="stat-sub">erken hedef</div>
+        </div>
+        <div class="stat">
+            <div class="stat-label">Ana Hedef</div>
+            <div class="stat-value amber">2</div>
+            <div class="stat-sub">tam hedef</div>
+        </div>
+        <div class="stat">
+            <div class="stat-label">Kazanma Oranı</div>
+            <div class="stat-value ">%0</div>
+            <div class="stat-sub">0/0 tutan</div>
+        </div>
+    </div>
+
+    <div class="table-section">
+        <div class="table-header">
+            <h2>📈 Takip Edilen Hisseler</h2>
+            <span class="badge">Canlı Fiyatlar</span>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Hisse</th>
+                    <th>Alım Tarihi</th>
+                    <th>Alış Fiyatı</th>
+                    <th>Güncel Fiyat</th>
+                    <th>Değişim</th>
+                    <th>Hedef</th>
+                    <th>Durum</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">CM</div>
+                            <div>
+                                <div class="ticker-name">$CMCSA</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">30.12.2026</td>
+                    <td class="price-cell">$27.33</td>
+                    <td class="current-price">$27.33</td>
+                    <td class="change-neutral">
+                        — %0.00
+                    </td>
+                    <td class="price-cell">
+                        $27.98
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.38)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">-</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">O</div>
+                            <div>
+                                <div class="ticker-name">$O</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">30.12.2026</td>
+                    <td class="price-cell">$59.16</td>
+                    <td class="current-price">$59.16</td>
+                    <td class="change-neutral">
+                        — %0.00
+                    </td>
+                    <td class="price-cell">
+                        $60.34
+                        <span style="color:#5a6a7a; font-size:11px;">(%1.99)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">-</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">T</div>
+                            <div>
+                                <div class="ticker-name">$T</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">30.12.2026</td>
+                    <td class="price-cell">$24.18</td>
+                    <td class="current-price">$24.16</td>
+                    <td class="change-negative">
+                        ▼ %0.08
+                    </td>
+                    <td class="price-cell">
+                        $24.85
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.77)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">BA</div>
+                            <div>
+                                <div class="ticker-name">$BAC</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">30.12.2026</td>
+                    <td class="price-cell">$46.71</td>
+                    <td class="current-price">$46.71</td>
+                    <td class="change-neutral">
+                        — %0.00
+                    </td>
+                    <td class="price-cell">
+                        $47.64
+                        <span style="color:#5a6a7a; font-size:11px;">(%1.99)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">SY</div>
+                            <div>
+                                <div class="ticker-name">$SYY</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">30.12.2026</td>
+                    <td class="price-cell">$78.71</td>
+                    <td class="current-price">$78.55</td>
+                    <td class="change-negative">
+                        ▼ %0.20
+                    </td>
+                    <td class="price-cell">
+                        $80.92
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.81)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">T</div>
+                            <div>
+                                <div class="ticker-name">$T</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">30.12.2026</td>
+                    <td class="price-cell">$24.20</td>
+                    <td class="current-price">$24.16</td>
+                    <td class="change-negative">
+                        ▼ %0.17
+                    </td>
+                    <td class="price-cell">
+                        $24.68
+                        <span style="color:#5a6a7a; font-size:11px;">(%1.98)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">AB</div>
+                            <div>
+                                <div class="ticker-name">$ABT</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$107.08</td>
+                    <td class="current-price">$110.91</td>
+                    <td class="change-positive">
+                        ▲ %3.58
+                    </td>
+                    <td class="price-cell">
+                        $109.43
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.19)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-hit-target">HEDEF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">MR</div>
+                            <div>
+                                <div class="ticker-name">$MRK</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$138.41</td>
+                    <td class="current-price">$137.37</td>
+                    <td class="change-negative">
+                        ▼ %0.75
+                    </td>
+                    <td class="price-cell">
+                        $141.18
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">HS</div>
+                            <div>
+                                <div class="ticker-name">$HSY</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$179.52</td>
+                    <td class="current-price">$177.14</td>
+                    <td class="change-negative">
+                        ▼ %1.33
+                    </td>
+                    <td class="price-cell">
+                        $183.34
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.13)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">TX</div>
+                            <div>
+                                <div class="ticker-name">$TXN</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$291.64</td>
+                    <td class="current-price">$285.49</td>
+                    <td class="change-negative">
+                        ▼ %2.11
+                    </td>
+                    <td class="price-cell">
+                        $297.47
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">MC</div>
+                            <div>
+                                <div class="ticker-name">$MCD</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$289.26</td>
+                    <td class="current-price">$288.87</td>
+                    <td class="change-negative">
+                        ▼ %0.13
+                    </td>
+                    <td class="price-cell">
+                        $296.67
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.56)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">PM</div>
+                            <div>
+                                <div class="ticker-name">$PM</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$185.79</td>
+                    <td class="current-price">$184.60</td>
+                    <td class="change-negative">
+                        ▼ %0.64
+                    </td>
+                    <td class="price-cell">
+                        $189.51
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">JN</div>
+                            <div>
+                                <div class="ticker-name">$JNJ</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$259.00</td>
+                    <td class="current-price">$258.07</td>
+                    <td class="change-negative">
+                        ▼ %0.36
+                    </td>
+                    <td class="price-cell">
+                        $264.24
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.02)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:01</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">ZT</div>
+                            <div>
+                                <div class="ticker-name">$ZTS</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$82.67</td>
+                    <td class="current-price">$82.98</td>
+                    <td class="change-positive">
+                        ▲ %0.37
+                    </td>
+                    <td class="price-cell">
+                        $84.32
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">KO</div>
+                            <div>
+                                <div class="ticker-name">$KO</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$94.66</td>
+                    <td class="current-price">$94.22</td>
+                    <td class="change-negative">
+                        ▼ %0.46
+                    </td>
+                    <td class="price-cell">
+                        $97.48
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.98)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">AM</div>
+                            <div>
+                                <div class="ticker-name">$AMGN</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">$476.73</td>
+                    <td class="current-price">$472.95</td>
+                    <td class="change-negative">
+                        ▼ %0.79
+                    </td>
+                    <td class="price-cell">
+                        $486.26
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">UN</div>
+                            <div>
+                                <div class="ticker-name">$UNH</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">28.12.2026</td>
+                    <td class="price-cell">$353.52</td>
+                    <td class="current-price">$349.73</td>
+                    <td class="change-negative">
+                        ▼ %1.07
+                    </td>
+                    <td class="price-cell">
+                        $361.28
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.2)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">KO</div>
+                            <div>
+                                <div class="ticker-name">$KO</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">28.12.2026</td>
+                    <td class="price-cell">$95.10</td>
+                    <td class="current-price">$94.22</td>
+                    <td class="change-negative">
+                        ▼ %0.93
+                    </td>
+                    <td class="price-cell">
+                        $97.00
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">ME</div>
+                            <div>
+                                <div class="ticker-name">$META</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">27.12.2026</td>
+                    <td class="price-cell">$737.74</td>
+                    <td class="current-price">$700.79</td>
+                    <td class="change-negative">
+                        ▼ %5.01
+                    </td>
+                    <td class="price-cell">
+                        $756.82
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.59)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">LL</div>
+                            <div>
+                                <div class="ticker-name">$LLY</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">27.12.2026</td>
+                    <td class="price-cell">$1,349.81</td>
+                    <td class="current-price">$1,340.12</td>
+                    <td class="change-negative">
+                        ▼ %0.72
+                    </td>
+                    <td class="price-cell">
+                        $1,376.81
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">PE</div>
+                            <div>
+                                <div class="ticker-name">$PEP</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">26.12.2026</td>
+                    <td class="price-cell">$141.93</td>
+                    <td class="current-price">$139.64</td>
+                    <td class="change-negative">
+                        ▼ %1.61
+                    </td>
+                    <td class="price-cell">
+                        $144.77
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">GI</div>
+                            <div>
+                                <div class="ticker-name">$GILD</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">26.12.2026</td>
+                    <td class="price-cell">$163.33</td>
+                    <td class="current-price">$164.67</td>
+                    <td class="change-positive">
+                        ▲ %0.82
+                    </td>
+                    <td class="price-cell">
+                        $166.60
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-hit1">%1+</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">AA</div>
+                            <div>
+                                <div class="ticker-name">$AAPL</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">26.12.2026</td>
+                    <td class="price-cell">$345.74</td>
+                    <td class="current-price">$338.81</td>
+                    <td class="change-negative">
+                        ▼ %2.00
+                    </td>
+                    <td class="price-cell">
+                        $354.53
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.54)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">PF</div>
+                            <div>
+                                <div class="ticker-name">$PFE</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">26.12.2026</td>
+                    <td class="price-cell">$26.71</td>
+                    <td class="current-price">$26.57</td>
+                    <td class="change-negative">
+                        ▼ %0.52
+                    </td>
+                    <td class="price-cell">
+                        $27.24
+                        <span style="color:#5a6a7a; font-size:11px;">(%1.98)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">GI</div>
+                            <div>
+                                <div class="ticker-name">$GIS</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$30.93</td>
+                    <td class="current-price">$30.40</td>
+                    <td class="change-negative">
+                        ▼ %1.71
+                    </td>
+                    <td class="price-cell">
+                        $31.85
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.97)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-hit1">%1+</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">PE</div>
+                            <div>
+                                <div class="ticker-name">$PEP</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$141.93</td>
+                    <td class="current-price">$139.64</td>
+                    <td class="change-negative">
+                        ▼ %1.61
+                    </td>
+                    <td class="price-cell">
+                        $144.77
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">AB</div>
+                            <div>
+                                <div class="ticker-name">$ABBV</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$292.62</td>
+                    <td class="current-price">$292.45</td>
+                    <td class="change-negative">
+                        ▼ %0.06
+                    </td>
+                    <td class="price-cell">
+                        $300.00
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.52)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">PF</div>
+                            <div>
+                                <div class="ticker-name">$PFE</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$26.71</td>
+                    <td class="current-price">$26.57</td>
+                    <td class="change-negative">
+                        ▼ %0.52
+                    </td>
+                    <td class="price-cell">
+                        $27.24
+                        <span style="color:#5a6a7a; font-size:11px;">(%1.98)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">XE</div>
+                            <div>
+                                <div class="ticker-name">$XEL</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$80.22</td>
+                    <td class="current-price">$78.86</td>
+                    <td class="change-negative">
+                        ▼ %1.70
+                    </td>
+                    <td class="price-cell">
+                        $82.08
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.32)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">GI</div>
+                            <div>
+                                <div class="ticker-name">$GIS</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$30.93</td>
+                    <td class="current-price">$30.40</td>
+                    <td class="change-negative">
+                        ▼ %1.71
+                    </td>
+                    <td class="price-cell">
+                        $31.55
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-hit1">%1+</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">AA</div>
+                            <div>
+                                <div class="ticker-name">$AAPL</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$345.74</td>
+                    <td class="current-price">$338.81</td>
+                    <td class="change-negative">
+                        ▼ %2.00
+                    </td>
+                    <td class="price-cell">
+                        $355.80
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.91)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">AB</div>
+                            <div>
+                                <div class="ticker-name">$ABBV</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$292.62</td>
+                    <td class="current-price">$292.45</td>
+                    <td class="change-negative">
+                        ▼ %0.06
+                    </td>
+                    <td class="price-cell">
+                        $298.47
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">PF</div>
+                            <div>
+                                <div class="ticker-name">$PFE</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$26.71</td>
+                    <td class="current-price">$26.57</td>
+                    <td class="change-negative">
+                        ▼ %0.52
+                    </td>
+                    <td class="price-cell">
+                        $27.26
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.06)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">BM</div>
+                            <div>
+                                <div class="ticker-name">$BMY</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$56.53</td>
+                    <td class="current-price">$56.01</td>
+                    <td class="change-negative">
+                        ▼ %0.92
+                    </td>
+                    <td class="price-cell">
+                        $57.66
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">GO</div>
+                            <div>
+                                <div class="ticker-name">$GOOGL</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$292.99</td>
+                    <td class="current-price">$281.02</td>
+                    <td class="change-negative">
+                        ▼ %4.09
+                    </td>
+                    <td class="price-cell">
+                        $300.70
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.63)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">HU</div>
+                            <div>
+                                <div class="ticker-name">$HUM</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$435.11</td>
+                    <td class="current-price">$441.51</td>
+                    <td class="change-positive">
+                        ▲ %1.47
+                    </td>
+                    <td class="price-cell">
+                        $443.81
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.0)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-hit-target">HEDEF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">NV</div>
+                            <div>
+                                <div class="ticker-name">$NVDA</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">$141.83</td>
+                    <td class="current-price">$135.96</td>
+                    <td class="change-negative">
+                        ▼ %4.14
+                    </td>
+                    <td class="price-cell">
+                        $145.48
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.57)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">GO</div>
+                            <div>
+                                <div class="ticker-name">$GOOGL</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">24.12.2026</td>
+                    <td class="price-cell">$292.99</td>
+                    <td class="current-price">$281.02</td>
+                    <td class="change-negative">
+                        ▼ %4.09
+                    </td>
+                    <td class="price-cell">
+                        $299.31
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.16)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">JP</div>
+                            <div>
+                                <div class="ticker-name">$JPM</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">24.12.2026</td>
+                    <td class="price-cell">$311.50</td>
+                    <td class="current-price">$307.90</td>
+                    <td class="change-negative">
+                        ▼ %1.16
+                    </td>
+                    <td class="price-cell">
+                        $319.95
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.71)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">CV</div>
+                            <div>
+                                <div class="ticker-name">$CVS</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">24.12.2026</td>
+                    <td class="price-cell">$80.43</td>
+                    <td class="current-price">$79.68</td>
+                    <td class="change-negative">
+                        ▼ %0.93
+                    </td>
+                    <td class="price-cell">
+                        $82.84
+                        <span style="color:#5a6a7a; font-size:11px;">(%2.23)</span>
+                    </td>
+                    <td>
+                        <span class="status-badge status-active">AKTİF</span>
+                        <div style="font-size:10px; color:#4a5a6a; margin-top:2px;">30.12 23:00</div>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+    <div class="table-section" id="tutanlar">
+        <div class="table-header">
+            <h2>🏆 Hedef Tutanlar</h2>
+            <span class="badge">5 tutan</span>
+        </div>
+
+        <div class="pie-wrap">
+            <div class="pie-chart">
+                <svg viewBox="0 0 140 140" width="160" height="160">
+                    <path d="M70,70 L70.00,10.00 A60,60 0 0 1 88.54,12.94 Z" fill="#00e676" stroke="#0a0e17" stroke-width="2"/>
+                    <path d="M70,70 L88.54,12.94 A60,60 0 0 1 112.43,27.57 Z" fill="#5a8aff" stroke="#0a0e17" stroke-width="2"/>
+                    <path d="M70,70 L112.43,27.57 A60,60 0 0 1 27.57,112.43 Z" fill="#ff5252" stroke="#0a0e17" stroke-width="2"/>
+                    <path d="M70,70 L27.57,112.43 A60,60 0 0 1 70.00,10.00 Z" fill="#ffab00" stroke="#0a0e17" stroke-width="2"/>
+                </svg>
+                <div class="pie-center">
+                    <div class="pie-center-num">{total}</div>
+                    <div class="pie-center-lbl">toplam</div>
+                </div>
+            </div>
+            <div class="pie-legend">
+                <div class="pie-legend-item"><span class="pie-dot" style="background:#00e676"></span><span class="pie-label">Borsa - Tutan</span><span class="pie-val">2 (%5)</span></div>
+                <div class="pie-legend-item"><span class="pie-dot" style="background:#5a8aff"></span><span class="pie-label">Temettü - Tutan</span><span class="pie-val">3 (%8)</span></div>
+                <div class="pie-legend-item"><span class="pie-dot" style="background:#ff5252"></span><span class="pie-label">Borsa - Tutmayan</span><span class="pie-val">20 (%50)</span></div>
+                <div class="pie-legend-item"><span class="pie-dot" style="background:#ffab00"></span><span class="pie-label">Temettü - Tutmayan</span><span class="pie-val">15 (%38)</span></div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Hisse</th>
+                    <th>Paylaşım Tarihi</th>
+                    <th>Görevi</th>
+                    <th>Giriş</th>
+                    <th>Hedef</th>
+                    <th>Gerçekleşen</th>
+                    <th>Sonuç</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">AB</div>
+                            <div>
+                                <div class="ticker-name">$ABT</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">29.12.2026</td>
+                    <td class="price-cell">%3 Ana Hedef</td>
+                    <td class="price-cell">$107.08</td>
+                    <td class="price-cell">$109.43</td>
+                    <td class="current-price">$110.91</td>
+                    <td>
+                        <span class="status-badge status-hit-target">TUTTU</span>
+                        <div class="change-positive" style="font-size:11px; margin-top:2px;">
+                            ▲ %3.58
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">GI</div>
+                            <div>
+                                <div class="ticker-name">$GILD</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">26.12.2026</td>
+                    <td class="price-cell">%1 Erken Hedef</td>
+                    <td class="price-cell">$163.33</td>
+                    <td class="price-cell">$166.60</td>
+                    <td class="current-price">$164.67</td>
+                    <td>
+                        <span class="status-badge status-hit1">TUTTU</span>
+                        <div class="change-positive" style="font-size:11px; margin-top:2px;">
+                            ▲ %0.82
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">GI</div>
+                            <div>
+                                <div class="ticker-name">$GIS</div>
+                                <div class="ticker-type">Borsa</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">%1 Erken Hedef</td>
+                    <td class="price-cell">$30.93</td>
+                    <td class="price-cell">$31.85</td>
+                    <td class="current-price">$30.40</td>
+                    <td>
+                        <span class="status-badge status-hit1">TUTTU</span>
+                        <div class="change-positive" style="font-size:11px; margin-top:2px;">
+                            ▲ %-1.71
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">GI</div>
+                            <div>
+                                <div class="ticker-name">$GIS</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">%1 Erken Hedef</td>
+                    <td class="price-cell">$30.93</td>
+                    <td class="price-cell">$31.55</td>
+                    <td class="current-price">$30.40</td>
+                    <td>
+                        <span class="status-badge status-hit1">TUTTU</span>
+                        <div class="change-positive" style="font-size:11px; margin-top:2px;">
+                            ▲ %-1.71
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ticker-cell">
+                            <div class="ticker-icon">HU</div>
+                            <div>
+                                <div class="ticker-name">$HUM</div>
+                                <div class="ticker-type">Temettü</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="price-cell">25.12.2026</td>
+                    <td class="price-cell">%3 Ana Hedef</td>
+                    <td class="price-cell">$435.11</td>
+                    <td class="price-cell">$443.81</td>
+                    <td class="current-price">$441.51</td>
+                    <td>
+                        <span class="status-badge status-hit-target">TUTTU</span>
+                        <div class="change-positive" style="font-size:11px; margin-top:2px;">
+                            ▲ %1.47
+                        </div>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+    <div class="alerts-section">
+        <div class="table-header">
+            <h2>🎯 Hedef Bildirimleri</h2>
+            <span class="badge">{len(hedef_alerts)} bildirim</span>
+        </div>
+        <div class="alert-item">
+            <div class="alert-left">
+                <div class="alert-icon win">🎯</div>
+                <div class="alert-text">
+                    <strong>$ABT</strong> — ANA HEDEF YAKALANDI! $ABT %3.81 (Hedef: %2.19) | Giris: $107.08 -> Simdi: $111.16
+                    <div style="font-size:11px; color:#4a5a6a;">30.12 21:37</div>
+                </div>
+            </div>
+            <div class="alert-pct change-positive">%3.81</div>
+        </div>
+        <div class="alert-item">
+            <div class="alert-left">
+                <div class="alert-icon win">🎯</div>
+                <div class="alert-text">
+                    <strong>$ABT</strong> — HEDEF YAKALANDI! $ABT %3.81 kar getirdi (Giris: $107.08 -> Simdi: $111.16)
+                    <div style="font-size:11px; color:#4a5a6a;">30.12 21:37</div>
+                </div>
+            </div>
+            <div class="alert-pct change-positive">%3.81</div>
+        </div>
+        <div class="alert-item">
+            <div class="alert-left">
+                <div class="alert-icon win">🎯</div>
+                <div class="alert-text">
+                    <strong>$HUM</strong> — ANA HEDEF YAKALANDI! $HUM %2.04 (Hedef: %2.0) | Giris: $435.11 -> Simdi: $443.97
+                    <div style="font-size:11px; color:#4a5a6a;">29.12 21:33</div>
+                </div>
+            </div>
+            <div class="alert-pct change-positive">%2.04</div>
+        </div>
+        <div class="alert-item">
+            <div class="alert-left">
+                <div class="alert-icon win">🎯</div>
+                <div class="alert-text">
+                    <strong>$HUM</strong> — HEDEF YAKALANDI! $HUM %2.04 kar getirdi (Giris: $435.11 -> Simdi: $443.97)
+                    <div style="font-size:11px; color:#4a5a6a;">29.12 21:33</div>
+                </div>
+            </div>
+            <div class="alert-pct change-positive">%2.04</div>
+        </div>
+        <div class="alert-item">
+            <div class="alert-left">
+                <div class="alert-icon win">🎯</div>
+                <div class="alert-text">
+                    <strong>$GILD</strong> — HEDEF YAKALANDI! $GILD %1.45 kar getirdi (Giris: $163.33 -> Simdi: $165.70)
+                    <div style="font-size:11px; color:#4a5a6a;">28.12 19:16</div>
+                </div>
+            </div>
+            <div class="alert-pct change-positive">%1.45</div>
+        </div>
+        <div class="alert-item">
+            <div class="alert-left">
+                <div class="alert-icon win">🎯</div>
+                <div class="alert-text">
+                    <strong>$GIS</strong> — HEDEF YAKALANDI! $GIS %1.81 kar getirdi (Giris: $30.93 -> Simdi: $31.49)
+                    <div style="font-size:11px; color:#4a5a6a;">28.12 19:16</div>
+                </div>
+            </div>
+            <div class="alert-pct change-positive">%1.81</div>
+        </div>
+        <div class="alert-item">
+            <div class="alert-left">
+                <div class="alert-icon win">🎯</div>
+                <div class="alert-text">
+                    <strong>$GIS</strong> — HEDEF YAKALANDI! $GIS %1.81 kar getirdi (Giris: $30.93 -> Simdi: $31.49)
+                    <div style="font-size:11px; color:#4a5a6a;">28.12 19:16</div>
+                </div>
+            </div>
+            <div class="alert-pct change-positive">%1.81</div>
+        </div>
+
+    </div>
+
+    <div class="history-grid">
+
+        <div class="history-card">
+            <h3>Son Gerçekleşen Tahminler</h3>
+            <div class="empty-state" style="padding:20px;">
+                <p style="font-size:13px;">Henüz gerçekleşen tahmin yok.</p>
+            </div>
+
+        </div>
+
+        <div class="history-card">
+            <h3>Bugün Kullanılan Hisseler</h3>
+            <div class="used-stocks" style="padding:0;">
+                <span class="used-tag borsa">SYY</span>
+                <span class="used-tag borsa">T</span>
+                <span class="used-tag borsa">CMCSA</span>
+                <span class="used-tag temettu">T</span>
+                <span class="used-tag temettu">BAC</span>
+                <span class="used-tag temettu">O</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="table-section">
+        <div class="table-header">
+            <h2>📋 Günlük Özetler</h2>
+        </div>
+        <div class="used-stocks">
+            <a href="file:///C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\OZET_2026-12-30.txt" target="_blank"
+               style="background:#1a2535; color:#5a8aff; padding:6px 14px;
+               border-radius:6px; text-decoration:none; font-size:13px;
+               border-left:2px solid #5a8aff;">
+               📄 OZET_2026-12-30.txt <span style="color:#4a5a6a; font-size:11px;">30.12.2026 22:26</span>
+            </a>
+            <a href="file:///C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\OZET_2026-12-29.txt" target="_blank"
+               style="background:#1a2535; color:#5a8aff; padding:6px 14px;
+               border-radius:6px; text-decoration:none; font-size:13px;
+               border-left:2px solid #5a8aff;">
+               📄 OZET_2026-12-29.txt <span style="color:#4a5a6a; font-size:11px;">29.12.2026 22:53</span>
+            </a>
+            <a href="file:///C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\OZET_2026-12-28.txt" target="_blank"
+               style="background:#1a2535; color:#5a8aff; padding:6px 14px;
+               border-radius:6px; text-decoration:none; font-size:13px;
+               border-left:2px solid #5a8aff;">
+               📄 OZET_2026-12-28.txt <span style="color:#4a5a6a; font-size:11px;">28.12.2026 19:19</span>
+            </a>
+            <a href="file:///C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\OZET_2026-12-27.txt" target="_blank"
+               style="background:#1a2535; color:#5a8aff; padding:6px 14px;
+               border-radius:6px; text-decoration:none; font-size:13px;
+               border-left:2px solid #5a8aff;">
+               📄 OZET_2026-12-27.txt <span style="color:#4a5a6a; font-size:11px;">27.12.2026 12:29</span>
+            </a>
+            <a href="file:///C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\OZET_2026-12-26.txt" target="_blank"
+               style="background:#1a2535; color:#5a8aff; padding:6px 14px;
+               border-radius:6px; text-decoration:none; font-size:13px;
+               border-left:2px solid #5a8aff;">
+               📄 OZET_2026-12-26.txt <span style="color:#4a5a6a; font-size:11px;">26.12.2026 19:39</span>
+            </a>
+            <a href="file:///C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\OZET_2026-12-25.txt" target="_blank"
+               style="background:#1a2535; color:#5a8aff; padding:6px 14px;
+               border-radius:6px; text-decoration:none; font-size:13px;
+               border-left:2px solid #5a8aff;">
+               📄 OZET_2026-12-25.txt <span style="color:#4a5a6a; font-size:11px;">25.12.2026 22:07</span>
+            </a>
+            <a href="file:///C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\OZET_2026-12-24.txt" target="_blank"
+               style="background:#1a2535; color:#5a8aff; padding:6px 14px;
+               border-radius:6px; text-decoration:none; font-size:13px;
+               border-left:2px solid #5a8aff;">
+               📄 OZET_2026-12-24.txt <span style="color:#4a5a6a; font-size:11px;">24.12.2026 22:23</span>
+            </a>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        Borsa Ajan Sistemi — Otomatik oluşturulmuştur. Yatırım tavsiyesi değildir.<br>
+        Veri kaynağı: Yahoo Finance (API anahtarı gerektirmez)
+    </div>
+
+</body>
+</html>

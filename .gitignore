@@ -1,0 +1,20 @@
+# --- Gizli / yerel dosyalar (herkese açık depoda ASLA olmasin) ---
+# (yorum satirlari kalibin disinda olmali - satir ortasi # calismaz!)
+data/ntfy_konu.txt
+data/x_inbox.txt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- Log / gecici ---
+*.log
+data/*.tmp
+test_*.py
+
+# --- Isletim sistemi ---
+Thumbs.db
+.DS_Store

@@ -1,0 +1,42 @@
+============================================================
+TEMETTU GETIRISI AJAN TAKIMI - GUNLUK RAPOR
+Tarih: 22.12.2026 21:20
+============================================================
+
+==================================================
+GUNLUK DOGRULAMA RAPORU - TEMETTU TAKIMI
+Tarih: 22.12.2026
+==================================================
+
+Tahmin Basarisi (Hit Rate): %0.0
+Toplam Tahmin: 0
+Gerceklestiren: 0
+
+Bugun kontrol icin tahmin yok.
+
+Bu raporu kullanicilara hatirlatma olarak paylasabilirsiniz.
+==================================================
+
+------------------------------------------------------------
+TEMETTU GRUBU BASKANI ONAYI
+------------------------------------------------------------
+Durum: ONAYLANMADI
+Secilen Hisse: -
+Tahmin Basarisi: %0.0
+X Sablon Sayisi: 0
+
+Gerceklestirme ajani henuz calistirilmadi.
+
+Haftalik getiri ajani henuz calistirilmadi.
+
+------------------------------------------------------------
+VERGI HESABI (Turkiye - Brut/Net)
+------------------------------------------------------------
+  Brut Temettu: $0.00
+  ABD Reteni (%15): $0.00
+  Turkiye Vergi: $0.00
+  NET ELINIZDE: $0.00
+
+============================================================
+RAPOR SONU
+============================================================

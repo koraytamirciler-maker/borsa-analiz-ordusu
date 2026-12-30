@@ -1,0 +1,15 @@
+============================================================
+BORSA ANALIZCI AJAN ORDUSU - GUNLUK RAPOR
+Tarih: 22.12.2026 21:19
+============================================================
+
+[Tweet Ajani]
+  Gorev: Gunluk tek hisse secimi, tweet ve grafik/tabol uretilmesi
+  Durum: FAILED
+  Ozet: 
+  Guven: 0.00
+  Hata: AnalysisResult.__init__() missing 1 required positional argument: 'status'
+
+============================================================
+RAPOR SONU - Ajan Baskani Onayı
+============================================================

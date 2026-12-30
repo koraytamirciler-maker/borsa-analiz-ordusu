@@ -1,0 +1,66 @@
+============================================================
+TEMETTU GETIRISI AJAN TAKIMI - GUNLUK RAPOR
+Tarih: 22.12.2026 21:20
+============================================================
+
+==================================================
+GUNLUK DOGRULAMA RAPORU - TEMETTU TAKIMI
+Tarih: -
+==================================================
+
+Tahmin Basarisi (Hit Rate): %0.0
+Toplam Tahmin: 0
+Gerceklestiren: 0
+
+Bugun kontrol icin tahmin yok.
+
+Bu raporu kullanicilara hatirlatma olarak paylasabilirsiniz.
+==================================================
+
+------------------------------------------------------------
+TEMETTU GRUBU BASKANI ONAYI
+------------------------------------------------------------
+Durum: ONAYLANMADI
+Secilen Hisse: -
+Tahmin Basarisi: %0.0
+X Sablon Sayisi: 0
+
+═══════════════════════════════════════════
+📋 BU TARIHTE BU GERCEKLESTI - TAHMIN DOGRULAMA
+Tarih: -
+═══════════════════════════════════════════
+
+Bugun veya onceki gunlerde kontrol icin hedef tarihe gelmis tahmin yok.
+Toplam Kontrol: 0 | Gerceklenen: 0
+
+Bu bildirimi kullanicilara paylasabilirsiniz.
+═══════════════════════════════════════════
+
+═══════════════════════════════════════════
+📊 1 HAFTALIK GETIRI ANALIZI ($1000 Bazli)
+Dönem: - -> -
+═══════════════════════════════════════════
+
+Eger 1 hafta once bu hisseleri $1000 ile almistaysak su an ne olurdu?
+
+═══════════════════════════════════════════
+
+------------------------------------------------------------
+YATIRIM SIMULASYON OZETI ($1000 Bazli)
+------------------------------------------------------------
+
+------------------------------------------------------------
+VERGI HESABI (Turkiye - Brut/Net)
+------------------------------------------------------------
+  Brut Temettu: $0.00
+  ABD Reteni (%15): $0.00
+  Turkiye Vergi: $0.00
+  NET ELINIZDE: $0.00
+
+------------------------------------------------------------
+X PLATFORMU ICIN HAZIR SABLONLAR (Kopyalayip paylasin)
+------------------------------------------------------------
+
+============================================================
+RAPOR SONU
+============================================================

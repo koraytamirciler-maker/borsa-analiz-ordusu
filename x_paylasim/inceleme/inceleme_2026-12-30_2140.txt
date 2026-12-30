@@ -1,0 +1,8 @@
+X İnceleme Botu - @koraygetiri
+==================================================
+🔔 Yeni paylaşım tespit edildi! (toplam 40 tweet)
+✅ Hata bulunamadı, metin temiz.
+💡 Metin çekilemedi: metni veya tweet linkini data/x_inbox.txt'ye yapıştır, bir sonraki çalıştırmada analiz edeyim.
+
+Detayli hatalar:
+[]

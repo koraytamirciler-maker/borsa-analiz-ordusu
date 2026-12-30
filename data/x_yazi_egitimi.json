@@ -1,0 +1,116 @@
+{
+  "rules": [
+    "ETİKET FAZLALIĞI: En fazla 5 etiket bırak.",
+    "TEKRAR EDEN ETİKET: Tekrar eden etiketi kaldır.",
+    "TÜRKÇE KARAKTER: Doğru Türkçe karakterleri kullan.",
+    "YAZIM: Yazımı düzelt."
+  ],
+  "history": [
+    {
+      "at": "2026-12-29T22:40:04.892239",
+      "errors": [
+        {
+          "type": "TÜRKÇE KARAKTER",
+          "severity": "UYARI",
+          "detail": "Türkçe karakter eksik: 'yatirim' → 'yatırım', 'temettu' → 'temettü', 'guclu' → 'güçlü', 'sirket' → 'şirket'",
+          "fix": "Doğru Türkçe karakterleri kullan."
+        },
+        {
+          "type": "YAZIM",
+          "severity": "HATA",
+          "detail": "Yazım hatası: 'degildir' → 'değildir'",
+          "fix": "Yazımı düzelt."
+        },
+        {
+          "type": "ETİKET FAZLALIĞI",
+          "severity": "UYARI",
+          "detail": "7 etiket — spam görünümü, 3-5 ideal.",
+          "fix": "En fazla 5 etiket bırak."
+        },
+        {
+          "type": "TEKRAR EDEN ETİKET",
+          "severity": "HATA",
+          "detail": "Aynı etiket tekrarlanmış: #Temettu",
+          "fix": "Tekrar eden etiketi kaldır."
+        },
+        {
+          "type": "ETKİLEŞİM EKSİK",
+          "severity": "ÖNERİ",
+          "detail": "Soru yok — yanıt/etkileşim tetikleyicisi eksik.",
+          "fix": "Sonuna kısa bir soru ekle."
+        },
+        {
+          "type": "GÖRSEL İLGİ",
+          "severity": "ÖNERİ",
+          "detail": "Emoji yok — akışta kaybolma riski.",
+          "fix": "1-3 emoji ekle (📊🔥💡)."
+        }
+      ],
+      "text_preview": "TEMETTU HISSESI INCELEMESI!!! Yatirim tavsiyesi degildir guclu sirket dusuk risk #Temettu #Temettu #Borsa #Yatirim #Hisse #Analiz #Grafik bugun cok iyi performans gosterdi ve yukari yonlu hareket devam ediyor gibi gorunuyor herkese hayirli olsun",
+      "error_count": 6
+    },
+    {
+      "at": "2026-12-29T22:49:20.850217",
+      "errors": [
+        {
+          "type": "ETKİLEŞİM EKSİK",
+          "severity": "ÖNERİ",
+          "detail": "Soru yok — yanıt/etkileşim tetikleyicisi eksik.",
+          "fix": "Sonuna kısa bir soru ekle."
+        },
+        {
+          "type": "GÖRSEL İLGİ",
+          "severity": "ÖNERİ",
+          "detail": "Emoji yok — akışta kaybolma riski.",
+          "fix": "1-3 emoji ekle (📊🔥💡)."
+        }
+      ],
+      "text_preview": "just setting up my twttr\n\n(kaynak: tweet URL'si ile cekildi)",
+      "error_count": 2
+    },
+    {
+      "at": "2026-12-29T22:49:31.704339",
+      "errors": [
+        {
+          "type": "TÜRKÇE KARAKTER",
+          "severity": "UYARI",
+          "detail": "Türkçe karakter eksik: 'yatirim' → 'yatırım', 'temettu' → 'temettü', 'guclu' → 'güçlü', 'dusuk' → 'düşük'",
+          "fix": "Doğru Türkçe karakterleri kullan."
+        },
+        {
+          "type": "YAZIM",
+          "severity": "HATA",
+          "detail": "Yazım hatası: 'degildir' → 'değildir'",
+          "fix": "Yazımı düzelt."
+        },
+        {
+          "type": "ETİKET FAZLALIĞI",
+          "severity": "UYARI",
+          "detail": "6 etiket — spam görünümü, 3-5 ideal.",
+          "fix": "En fazla 5 etiket bırak."
+        },
+        {
+          "type": "TEKRAR EDEN ETİKET",
+          "severity": "HATA",
+          "detail": "Aynı etiket tekrarlanmış: #Temettu",
+          "fix": "Tekrar eden etiketi kaldır."
+        },
+        {
+          "type": "ETKİLEŞİM EKSİK",
+          "severity": "ÖNERİ",
+          "detail": "Soru yok — yanıt/etkileşim tetikleyicisi eksik.",
+          "fix": "Sonuna kısa bir soru ekle."
+        },
+        {
+          "type": "GÖRSEL İLGİ",
+          "severity": "ÖNERİ",
+          "detail": "Emoji yok — akışta kaybolma riski.",
+          "fix": "1-3 emoji ekle (📊🔥💡)."
+        }
+      ],
+      "text_preview": "TEMETTU SEZGILERI!!! Guclu sirketler dusuk risk ile yuksek getiri sunuyor yatirim tavsiyesi degildir #Temettu #Temettu #Borsa #Yatirim #Hisse #Analiz bugun piyasa cok hareketliydi ve herkes ayni yone bakiyor bence dikkatli olmak lazim",
+      "error_count": 6
+    }
+  ],
+  "updated_at": "2026-12-29T22:49:31.704374"
+}

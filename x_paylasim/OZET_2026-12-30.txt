@@ -1,0 +1,111 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2026-12-30 23:00
+============================================================
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2026-12-30.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2026-12-30.png
+
+METIN ICIERIK:
+2 HAFTADA %3 GETIRI HEDEFI
+
+Hisse: $CMCSA
+Giris Tarihi: 30.12.2026
+Giris Fiyati: $27.33
+Hedef Cikis: $27.98 (%3 kar)
+Cikis Tarihi: 13.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 51.72 | Sinyal: AL
+  20G Ort: $26.33 | 50G Ort: $25.05
+  - MACD pozitif yon (yukselis isareti)
+  - Fiyat 20 gunluk ortalamanin uzerinde
+
+RISK:
+  Volatilite: %33.56
+  Maks Dusus: %-33.76
+  Risk Seviyesi: YUKSEK
+
+RISK / GETIRI:
+  Stop-Loss: $26.70 (-%2.31)
+  Risk: $0.63/hisse | Odul: $0.65/hisse
+  Risk/Getiri: 1:1.03 ⚠️ ZAYIF
+
+KUR ETKISI:
+  USD/TRY: 51.6986
+  TL Getirisi: 33.60 TL
+
+Gerekce: Iletisim sektörü güçlü (XLC %+4.9, momentum %-1.7) — günün ilk 3 sektöründe | Yuksek skorlu aday | Guclu temel gostergeler
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #CMCSA
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2026-12-30.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2026-12-30.png
+
+METIN ICIERIK:
+GUNLUK TEMETTU HISSESI: $O
+
+Sirket: Realty Income
+Sektor: Gayrimenkul
+Temettu Getirisi: %5.56
+Guncel Fiyat: $59.16
+Yillik Temettu: $3.29/hisse
+
+NEDEN SECILDI:
+  Gayrimenkul sektörü güçlü (XLRE %+2.6, momentum %+0.3) — günün ilk 3 sektöründe | REIT'ler yasal olarak temettu odemek zorunda | Yuksek skorlu temettu adayi
+
+NEDEN IYI YATIRIM:
+  Yuksek temettu getirisi (%5.56) | Saglikli dagitim orani
+
+$1000 YATIRIM (2 YIL):
+Hisse: 21.04 adet
+Toplam Getiri: $344.75 (%34.48)
+Cekilirse: $1,344.75
+
+GERI GETIRI SURESI ($1000):
+  Sadece temettu ile: 24.0 YILDA amorti olur
+  Temettu geri yatirilirsa: 17.0 YILDA amorti olur
+  Yillik temettu geliri: $41.71
+  10 yilda birikim: $1,505 (geri yatirimla, baslangictan)
+
+RISK / GETIRI:
+  Stop-Loss: $56.79 (-%4.01)
+  Risk: $2.37/hisse | Odul: $4.47/hisse
+  Risk/Getiri: 1:1.89 ✅ IDEAL
+
+VERGI (Turkiye):
+  Brut: $329.00
+  Net: $237.70
+
+KUR ETKISI:
+  USD/TRY: 51.6977
+  TL Getirisi: 17,822.78 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
+AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2026-12.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: data/dashboard/dashboard.html
+============================================================

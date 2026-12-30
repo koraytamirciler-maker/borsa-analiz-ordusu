@@ -1,0 +1,151 @@
+============================================================
+TEMETTU GETIRISI AJAN TAKIMI - GUNLUK RAPOR
+Tarih: 22.12.2026 21:28
+============================================================
+
+==================================================
+GUNLUK DOGRULAMA RAPORU - TEMETTU TAKIMI
+Tarih: 22.12.2026
+==================================================
+
+Tahmin Basarisi (Hit Rate): %0.0
+Toplam Tahmin: 0
+Gerceklestiren: 0
+
+Bugun kontrol icin tahmin yok.
+
+Bu raporu kullanicilara hatirlatma olarak paylasabilirsiniz.
+==================================================
+
+------------------------------------------------------------
+TEMETTU GRUBU BASKANI ONAYI
+------------------------------------------------------------
+Durum: ONAYLANMADI
+Secilen Hisse: VZ
+Tahmin Basarisi: %0.0
+X Sablon Sayisi: 4
+
+═══════════════════════════════════════════
+📋 BU TARIHTE BU GERCEKLESTI - TAHMIN DOGRULAMA
+Tarih: 22.12.2026
+═══════════════════════════════════════════
+
+Bugun veya onceki gunlerde kontrol icin hedef tarihe gelmis tahmin yok.
+Toplam Kontrol: 0 | Gerceklenen: 0
+
+Bu bildirimi kullanicilara paylasabilirsiniz.
+═══════════════════════════════════════════
+
+═══════════════════════════════════════════
+📊 1 HAFTALIK GETIRI ANALIZI ($1000 Bazli)
+Dönem: 15.12.2026 -> 22.12.2026
+═══════════════════════════════════════════
+
+Eger 1 hafta once bu hisseleri $1000 ile almistaysak su an ne olurdu?
+
+═══════════════════════════════════════════
+
+------------------------------------------------------------
+YATIRIM SIMULASYON OZETI ($1000 Bazli)
+------------------------------------------------------------
+  1Y once: $1,000 -> 26.68 hisse -> $397.89 getiri | Cekilirse: $1,397.89
+  2Y once: $1,000 -> 28.33 hisse -> $542.28 getiri | Cekilirse: $1,542.28
+
+------------------------------------------------------------
+VERGI HESABI (Turkiye - Brut/Net)
+------------------------------------------------------------
+  Brut Temettu: $283.00
+  ABD Reteni (%15): $42.45
+  Turkiye Vergi: $36.08
+  NET ELINIZDE: $204.47
+
+------------------------------------------------------------
+X PLATFORMU ICIN HAZIR SABLONLAR (Kopyalayip paylasin)
+------------------------------------------------------------
+
+[SABLON 1]
+═══════════════════════════════════════════
+💰 TEMETTU HISSE SINYALI
+══════════════════════════════════════════
+
+Hisse: $VZ
+Sirket: Verizon Communications Inc.
+Temettu Getirisi: %5.84
+Temettu Buyumesi: 22 yil
+Guncel Fiyat: $50.35
+Yillik Temettu: $2.83 / hisse
+
+📊 $1000 ORNEK YATIRIM (2 haftalik cikis):
+  Giris Fiyati: $50.35
+  Hedef Cikis: $51.86 (%3 kar)
+  Cikis Tarihi: 22.12.2026 -> 2 hafta sonra
+
+⚠️ Bu YTD degil, belirli tarih araligi analizidir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+═══════════════════════════════════════════
+
+
+
+[SABLON 2]
+═══════════════════════════════════════════
+📈 2 YILLIK SIMULASYON SONUCLARI
+═══════════════════════════════════════════
+
+Hisse: VZ
+Baslangic: 22.12.2024
+Bitis: 22.12.2026
+Yatirim: $1,000
+Alinabilecek Hisse: 28.33 adet
+Guncel Deger: $1,426.42
+Fiyat Kar/ Zarari: $426.42
+Toplam Temettu Geliri: $115.86
+TOPLAM GETIRI: $542.28 (%54.23)
+CEKILIRSE ELINDE: $1,542.28
+
+Duzgun temettu secimiyle gunluk pasif gelir kazanabilirsiniz.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+════════════════════════════════════════════
+
+
+
+[SABLON 3]
+═══════════════════════════════════════════
+🇹🇷 TURKIYE VERGI HESABI (BRUT / NET)
+═══════════════════════════════════════════
+
+Brut Temettu Geliri: $283.00
+ABD Temettu Reteni (%15): $42.45
+Turkiye Geliri Vergisi: $36.08
+
+NET ELINIZDE KALAN: $204.47
+Toplam Vergi Oranu: %27.75
+
+Vergi sonrasi net geliriniz bu kadar.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+════════════════════════════════════════════
+
+
+
+[SABLON 4]
+═══════════════════════════════════════════
+☀️ GUNLUK TEMETTU HATIRLATMASI - 22.12.2026
+═══════════════════════════════════════════
+
+Temettu getirisi saglikli hisseleri takip etmeyi unutmayin.
+Duzgun secimle gunluk pasif gelir kazanabilirsiniz.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+════════════════════════════════════════════
+
+
+
+============================================================
+RAPOR SONU
+============================================================

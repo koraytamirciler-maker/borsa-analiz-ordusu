@@ -1,0 +1,100 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2026-12-24 22:22
+============================================================
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2026-12-24.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2026-12-24.png
+
+METIN ICIERIK:
+2 HAFTADA %3 GETIRI HEDEFI
+
+Hisse: $GOOGL
+Giris Tarihi: 24.12.2026
+Giris Fiyati: $292.99
+Hedef Cikis: $299.31 (%3 kar)
+Cikis Tarihi: 07.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 56.5 | Sinyal: AL
+  20G Ort: $282.66 | 50G Ort: $292.46
+  - MACD pozitif yon (yukselis isareti)
+  - Fiyat 20 gunluk ortalamanin uzerinde
+
+RISK:
+  Volatilite: %35.0
+  Maks Dusus: %-34.65
+  Risk Seviyesi: YUKSEK
+
+KUR ETKISI:
+  USD/TRY: 51.6134
+  TL Getirisi: 326.20 TL
+
+Gerekce: Piyasada pozitif yon (+0.4%) | Yuksek skorlu aday | Teknoloji sektoru buyume trendinde, yapay zeka yatirimlari artiyor | Guclu temel gostergeler
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #GOOGL
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2026-12-24.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2026-12-24.png
+
+METIN ICIERIK:
+GUNLUK TEMETTU HISSESI: $GIS
+
+Sirket: General Mills
+Sektor: Tuketici
+Temettu Getirisi: %7.92
+Guncel Fiyat: $30.93
+Yillik Temettu: $2.44/hisse
+
+NEDEN SECILDI:
+  Tuketici sektorunde guclu marka ve sadakat | Yuksek skorlu temettu adayi
+
+NEDEN IYI YATIRIM:
+  Yuksek temettu getirisi (%7.92) | Saglikli dagitim orani | Guvenli sektor
+
+$1000 YATIRIM (2 YIL):
+Hisse: 17.57 adet
+Toplam Getiri: $-870.52 (%-87.05)
+Cekilirse: $129.48
+
+GERI GETIRI SURESI:
+  Para geri gelmez (negatif getiri)
+  (Sadece temettu ile: 31.1 yil)
+  Yillik Gelir: $-195.99
+
+VERGI (Turkiye):
+  Brut: $0.00
+  Net: $368.47
+
+KUR ETKISI:
+  USD/TRY: 51.6113
+  TL Getirisi: -44,928.67 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
+AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2026-12.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: data/dashboard/dashboard.html
+============================================================

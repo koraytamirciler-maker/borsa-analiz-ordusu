@@ -1,0 +1,51 @@
+name: Canlı Saatlik Güncelleme
+
+# Her saat :17'de (dolu saatlerden kaçınmak için kaymış dakika)
+# Fiyat tazeleme + hedef kontrolü + fiyat alarmı + X kontrolü + trend
+# DİKKAT: Bu görev HİSSE SEÇMEZ ve TWEET ÜRETMEZ (30-gün tekrar kuralı korunur)
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: borsa-ordu
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  saatlik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Bağımlılıklar
+        run: pip install -r requirements.txt
+
+      - name: ntfy konusu (gizli - repoda yok)
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -n "$NTFY_TOPIC" ]; then
+            mkdir -p data
+            printf '%s' "$NTFY_TOPIC" > data/ntfy_konu.txt
+          fi
+
+      - name: Saatlik güncelleme (fiyat/hedef/alarm/X/trend)
+        run: python saatlik_guncelleme.py
+
+      - name: Durumu kaydet
+        run: |
+          git config user.name "borsa-ordu-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "[saatlik] $(date -u +%Y-%m-%d %H:%M) güncelleme"
+          git push

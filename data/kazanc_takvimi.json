@@ -1,0 +1,496 @@
+{
+  "AAPL": {
+    "earnings": {
+      "date": "28.01.2027",
+      "days_until": 29
+    },
+    "fetched_at": "2026-12-30T22:57:59",
+    "checked_for_days": 30
+  },
+  "JPM": {
+    "earnings": {
+      "date": "14.01.2027",
+      "days_until": 15
+    },
+    "fetched_at": "2026-12-30T22:58:00",
+    "checked_for_days": 30
+  },
+  "XOM": {
+    "earnings": {
+      "date": "29.01.2027",
+      "days_until": 30
+    },
+    "fetched_at": "2026-12-30T22:58:01",
+    "checked_for_days": 30
+  },
+  "JNJ": {
+    "earnings": {
+      "date": "26.01.2027",
+      "days_until": 27
+    },
+    "fetched_at": "2026-12-30T22:58:02",
+    "checked_for_days": 30
+  },
+  "PG": {
+    "earnings": {
+      "date": "22.01.2027",
+      "days_until": 23
+    },
+    "fetched_at": "2026-12-30T22:58:03",
+    "checked_for_days": 30
+  },
+  "KO": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T22:58:04",
+    "checked_for_days": 30
+  },
+  "CVS": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T22:58:05",
+    "checked_for_days": 30
+  },
+  "BAC": {
+    "earnings": {
+      "date": "15.01.2027",
+      "days_until": 16
+    },
+    "fetched_at": "2026-12-30T22:58:06",
+    "checked_for_days": 30
+  },
+  "T": {
+    "earnings": {
+      "date": "27.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-30T22:58:07",
+    "checked_for_days": 30
+  },
+  "VZ": {
+    "earnings": {
+      "date": "28.01.2027",
+      "days_until": 29
+    },
+    "fetched_at": "2026-12-30T23:01:29",
+    "checked_for_days": 30
+  },
+  "CMCSA": {
+    "earnings": {
+      "date": "28.01.2027",
+      "days_until": 29
+    },
+    "fetched_at": "2026-12-30T23:01:30",
+    "checked_for_days": 30
+  },
+  "CVX": {
+    "earnings": {
+      "date": "29.01.2027",
+      "days_until": 30
+    },
+    "fetched_at": "2026-12-30T23:01:30",
+    "checked_for_days": 30
+  },
+  "MRK": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:01:31",
+    "checked_for_days": 30
+  },
+  "D": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:01:32",
+    "checked_for_days": 30
+  },
+  "CAT": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:01:33",
+    "checked_for_days": 30
+  },
+  "WEC": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:01:33",
+    "checked_for_days": 30
+  },
+  "V": {
+    "earnings": {
+      "date": "26.01.2027",
+      "days_until": 27
+    },
+    "fetched_at": "2026-12-30T23:01:34",
+    "checked_for_days": 30
+  },
+  "NEE": {
+    "earnings": {
+      "date": "27.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-30T23:01:35",
+    "checked_for_days": 30
+  },
+  "WFC": {
+    "earnings": {
+      "date": "14.01.2027",
+      "days_until": 15
+    },
+    "fetched_at": "2026-12-30T23:01:36",
+    "checked_for_days": 30
+  },
+  "O": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:04:48",
+    "checked_for_days": 30
+  },
+  "LUMN": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:04:49",
+    "checked_for_days": 30
+  },
+  "VICI": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:04:50",
+    "checked_for_days": 30
+  },
+  "IRM": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:04:50",
+    "checked_for_days": 30
+  },
+  "DLR": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:04:51",
+    "checked_for_days": 30
+  },
+  "EPD": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:04:52",
+    "checked_for_days": 30
+  },
+  "PLD": {
+    "earnings": {
+      "date": "21.01.2027",
+      "days_until": 22
+    },
+    "fetched_at": "2026-12-30T23:04:53",
+    "checked_for_days": 30
+  },
+  "AMT": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:04:53",
+    "checked_for_days": 30
+  },
+  "ADC": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:04:54",
+    "checked_for_days": 30
+  },
+  "SBAC": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:04:56",
+    "checked_for_days": 30
+  },
+  "SLB": {
+    "earnings": {
+      "date": "22.01.2027",
+      "days_until": 23
+    },
+    "fetched_at": "2026-12-30T23:04:57",
+    "checked_for_days": 30
+  },
+  "C": {
+    "earnings": {
+      "date": "14.01.2027",
+      "days_until": 15
+    },
+    "fetched_at": "2026-12-30T23:13:27",
+    "checked_for_days": 30
+  },
+  "GS": {
+    "earnings": {
+      "date": "19.01.2027",
+      "days_until": 20
+    },
+    "fetched_at": "2026-12-30T23:13:28",
+    "checked_for_days": 30
+  },
+  "MS": {
+    "earnings": {
+      "date": "14.01.2027",
+      "days_until": 15
+    },
+    "fetched_at": "2026-12-30T23:13:29",
+    "checked_for_days": 30
+  },
+  "USB": {
+    "earnings": {
+      "date": "15.01.2027",
+      "days_until": 16
+    },
+    "fetched_at": "2026-12-30T23:13:29",
+    "checked_for_days": 30
+  },
+  "PNC": {
+    "earnings": {
+      "date": "15.01.2027",
+      "days_until": 16
+    },
+    "fetched_at": "2026-12-30T23:13:30",
+    "checked_for_days": 30
+  },
+  "TFC": {
+    "earnings": {
+      "date": "20.01.2027",
+      "days_until": 21
+    },
+    "fetched_at": "2026-12-30T23:13:31",
+    "checked_for_days": 30
+  },
+  "MSFT": {
+    "earnings": {
+      "date": "27.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-30T23:13:32",
+    "checked_for_days": 30
+  },
+  "NVDA": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:32",
+    "checked_for_days": 30
+  },
+  "GOOGL": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:33",
+    "checked_for_days": 30
+  },
+  "META": {
+    "earnings": {
+      "date": "27.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-30T23:13:34",
+    "checked_for_days": 30
+  },
+  "AMZN": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:35",
+    "checked_for_days": 30
+  },
+  "TSLA": {
+    "earnings": {
+      "date": "27.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-30T23:13:35",
+    "checked_for_days": 30
+  },
+  "IBM": {
+    "earnings": {
+      "date": "27.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-30T23:13:36",
+    "checked_for_days": 30
+  },
+  "INTC": {
+    "earnings": {
+      "date": "28.01.2027",
+      "days_until": 29
+    },
+    "fetched_at": "2026-12-30T23:13:37",
+    "checked_for_days": 30
+  },
+  "AMD": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:37",
+    "checked_for_days": 30
+  },
+  "MU": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:38",
+    "checked_for_days": 30
+  },
+  "AVGO": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:38",
+    "checked_for_days": 30
+  },
+  "TXN": {
+    "earnings": {
+      "date": "26.01.2027",
+      "days_until": 27
+    },
+    "fetched_at": "2026-12-30T23:13:39",
+    "checked_for_days": 30
+  },
+  "QCOM": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:40",
+    "checked_for_days": 30
+  },
+  "NKE": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:40",
+    "checked_for_days": 30
+  },
+  "DAL": {
+    "earnings": {
+      "date": "12.01.2027",
+      "days_until": 13
+    },
+    "fetched_at": "2026-12-30T23:13:41",
+    "checked_for_days": 30
+  },
+  "UAL": {
+    "earnings": {
+      "date": "19.01.2027",
+      "days_until": 20
+    },
+    "fetched_at": "2026-12-30T23:13:42",
+    "checked_for_days": 30
+  },
+  "LEN": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:42",
+    "checked_for_days": 30
+  },
+  "KBH": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:43",
+    "checked_for_days": 30
+  },
+  "DHI": {
+    "earnings": {
+      "date": "19.01.2027",
+      "days_until": 20
+    },
+    "fetched_at": "2026-12-30T23:13:44",
+    "checked_for_days": 30
+  },
+  "ORCL": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:45",
+    "checked_for_days": 30
+  },
+  "CCL": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:45",
+    "checked_for_days": 30
+  },
+  "RCL": {
+    "earnings": {
+      "date": "26.01.2027",
+      "days_until": 27
+    },
+    "fetched_at": "2026-12-30T23:13:46",
+    "checked_for_days": 30
+  },
+  "LUV": {
+    "earnings": {
+      "date": "27.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-30T23:13:47",
+    "checked_for_days": 30
+  },
+  "ADBE": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:47",
+    "checked_for_days": 30
+  },
+  "PYPL": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:48",
+    "checked_for_days": 30
+  },
+  "SQ": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:49",
+    "checked_for_days": 30
+  },
+  "DE": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:49",
+    "checked_for_days": 30
+  },
+  "GE": {
+    "earnings": {
+      "date": "21.01.2027",
+      "days_until": 22
+    },
+    "fetched_at": "2026-12-30T23:13:50",
+    "checked_for_days": 30
+  },
+  "HON": {
+    "earnings": {
+      "date": "28.01.2027",
+      "days_until": 29
+    },
+    "fetched_at": "2026-12-30T23:13:50",
+    "checked_for_days": 30
+  },
+  "UNH": {
+    "earnings": {
+      "date": "15.01.2027",
+      "days_until": 16
+    },
+    "fetched_at": "2026-12-30T23:13:51",
+    "checked_for_days": 30
+  },
+  "PEP": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:52",
+    "checked_for_days": 30
+  },
+  "WMT": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:52",
+    "checked_for_days": 30
+  },
+  "COST": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:53",
+    "checked_for_days": 30
+  },
+  "TGT": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:53",
+    "checked_for_days": 30
+  },
+  "MCD": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:54",
+    "checked_for_days": 30
+  },
+  "SBUX": {
+    "earnings": {
+      "date": "27.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-30T23:13:55",
+    "checked_for_days": 30
+  },
+  "DIS": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:55",
+    "checked_for_days": 30
+  },
+  "NFLX": {
+    "earnings": {
+      "date": "21.01.2027",
+      "days_until": 22
+    },
+    "fetched_at": "2026-12-30T23:13:56",
+    "checked_for_days": 30
+  },
+  "F": {
+    "earnings": null,
+    "fetched_at": "2026-12-30T23:13:57",
+    "checked_for_days": 30
+  },
+  "GM": {
+    "earnings": {
+      "date": "27.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-30T23:13:58",
+    "checked_for_days": 30
+  }
+}

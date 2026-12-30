@@ -1,0 +1,111 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2026-12-25 22:06
+============================================================
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2026-12-25.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2026-12-25.png
+
+METIN ICIERIK:
+2 HAFTADA %3 GETIRI HEDEFI
+
+Hisse: $GIS
+Giris Tarihi: 25.12.2026
+Giris Fiyati: $30.93
+Hedef Cikis: $31.85 (%3 kar)
+Cikis Tarihi: 08.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 27.53 | Sinyal: SAT
+  20G Ort: $32.03 | 50G Ort: $33.45
+  - RSI asiri satim bolgesinde (alim firsati)
+  - MACD negatif yon (dusus isareti)
+  - Fiyat 20 gunluk ortalamanin altinda
+
+RISK:
+  Volatilite: %31.72
+  Maks Dusus: %-35.62
+  Risk Seviyesi: YUKSEK
+
+RISK / GETIRI:
+  Stop-Loss: $30.19 (-%2.39)
+  Risk: $0.74/hisse | Odul: $0.92/hisse
+  Risk/Getiri: 1:1.24 👍 KABUL
+
+KUR ETKISI:
+  USD/TRY: 51.6106
+  TL Getirisi: 47.48 TL
+
+Gerekce: Yuksek skorlu aday | Guclu temel gostergeler
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #GIS
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2026-12-25.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2026-12-25.png
+
+METIN ICIERIK:
+GUNLUK TEMETTU HISSESI: $PEP
+
+Sirket: PepsiCo
+Sektor: Tuketici
+Temettu Getirisi: %4.17
+Guncel Fiyat: $141.93
+Yillik Temettu: $5.92/hisse
+
+NEDEN SECILDI:
+  Tuketici sektorunde guclu marka ve sadakat | Guclu temettu potansiyeli
+
+NEDEN IYI YATIRIM:
+  Yuksek temettu getirisi (%4.17) | Kabul edilebilir dagitim | Guvenli sektor
+
+$1000 YATIRIM (2 YIL):
+Hisse: 7.09 adet
+Toplam Getiri: $66.94 (%6.69)
+Cekilirse: $1,066.94
+
+GERI GETIRI SURESI:
+  Para 29.0 YILDA geri gelir
+  (Sadece temettu ile: 31.8 yil)
+  Yillik Gelir: $34.53
+
+RISK / GETIRI:
+  Stop-Loss: $136.25 (-%4.0)
+  Risk: $5.68/hisse | Odul: $8.76/hisse
+  Risk/Getiri: 1:1.54 👍 KABUL
+
+VERGI (Turkiye):
+  Brut: $592.00
+  Net: $427.72
+
+KUR ETKISI:
+  USD/TRY: 51.6117
+  TL Getirisi: 3,454.89 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
+AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2026-12.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: data/dashboard/dashboard.html
+============================================================

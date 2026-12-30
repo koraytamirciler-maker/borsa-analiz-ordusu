@@ -1,0 +1,59 @@
+============================================================
+HAFTALIK PERFORMANS RAPORU
+Tarih: 30.12.2026 22:41
+Dönem: Son 7 gün
+============================================================
+
+Toplam Tahmin:        35
+Kapanmış:             2 (hedef tuttu 2 | hedef tutmadı 0)
+Açıkta (vadesi dolmadı): 33
+Şu an karlı:          4 ( %11.4 )
+Hedef tutma oranı:    %100.0 (sadece kapananlar üzerinden)
+Ortalama Değişim:     %-0.86
+1000 $ (kapalı olan): +54.38 $
+1000 $ (tümü):        -299.56 $
+
+Not: Açıkta olan tahminlerin süresi henüz dolmadı.
+      Oranlar sadece kapanmış tahminler üzerinden hesaplandı.
+
+------------------------------------------------------------
+DETAY
+------------------------------------------------------------
+  🔴 $CVS    (borsa  ) giriş $80.43 → $79.66 %-0.96 | AÇIKTA (zararlı) | 1000 $ → -9.57 $
+  🔴 $JPM    (borsa  ) giriş $311.50 → $307.89 %-1.16 | AÇIKTA (zararlı) | 1000 $ → -11.59 $
+  🔴 $GOOGL  (borsa  ) giriş $292.99 → $280.17 %-4.38 | AÇIKTA (zararlı) | 1000 $ → -43.76 $
+  🔴 $NVDA   (borsa  ) giriş $141.83 → $135.38 %-4.55 | AÇIKTA (zararlı) | 1000 $ → -45.48 $
+  ✅ $HUM    (temettu) giriş $435.11 → $440.69 %+1.28 | HEDEF TUTTU | 1000 $ → +12.82 $
+  🔴 $BMY    (temettu) giriş $56.53 → $56.12 %-0.73 | AÇIKTA (zararlı) | 1000 $ → -7.25 $
+  🔴 $PFE    (borsa  ) giriş $26.71 → $26.59 %-0.45 | AÇIKTA (zararlı) | 1000 $ → -4.49 $
+  🔴 $ABBV   (temettu) giriş $292.62 → $292.57 %-0.02 | AÇIKTA (zararlı) | 1000 $ → -0.17 $
+  🔴 $AAPL   (borsa  ) giriş $345.74 → $338.51 %-2.09 | AÇIKTA (zararlı) | 1000 $ → -20.91 $
+  🔴 $GIS    (temettu) giriş $30.93 → $30.43 %-1.62 | AÇIKTA (zararlı) | 1000 $ → -16.17 $
+  🔴 $XEL    (borsa  ) giriş $80.22 → $78.93 %-1.61 | AÇIKTA (zararlı) | 1000 $ → -16.08 $
+  🔴 $PFE    (temettu) giriş $26.71 → $26.59 %-0.45 | AÇIKTA (zararlı) | 1000 $ → -4.49 $
+  🔴 $ABBV   (borsa  ) giriş $292.62 → $292.57 %-0.02 | AÇIKTA (zararlı) | 1000 $ → -0.17 $
+  🔴 $PEP    (temettu) giriş $141.93 → $139.77 %-1.52 | AÇIKTA (zararlı) | 1000 $ → -15.22 $
+  🔴 $GIS    (borsa  ) giriş $30.93 → $30.43 %-1.62 | AÇIKTA (zararlı) | 1000 $ → -16.17 $
+  🟢 $GILD   (temettu) giriş $163.33 → $164.88 %+0.95 | AÇIKTA (karlı) | 1000 $ → +9.49 $
+  🔴 $PEP    (borsa  ) giriş $141.93 → $139.77 %-1.52 | AÇIKTA (zararlı) | 1000 $ → -15.22 $
+  🔴 $LLY    (temettu) giriş $1349.81 → $1341.59 %-0.61 | AÇIKTA (zararlı) | 1000 $ → -6.09 $
+  🔴 $META   (borsa  ) giriş $737.74 → $699.87 %-5.13 | AÇIKTA (zararlı) | 1000 $ → -51.33 $
+  🔴 $KO     (temettu) giriş $95.10 → $94.32 %-0.82 | AÇIKTA (zararlı) | 1000 $ → -8.20 $
+  🔴 $UNH    (borsa  ) giriş $353.52 → $349.95 %-1.01 | AÇIKTA (zararlı) | 1000 $ → -10.10 $
+  🔴 $AMGN   (temettu) giriş $476.73 → $473.64 %-0.65 | AÇIKTA (zararlı) | 1000 $ → -6.48 $
+  🔴 $KO     (borsa  ) giriş $94.66 → $94.32 %-0.36 | AÇIKTA (zararlı) | 1000 $ → -3.59 $
+  🟢 $ZTS    (temettu) giriş $82.67 → $82.95 %+0.34 | AÇIKTA (karlı) | 1000 $ → +3.39 $
+  🔴 $JNJ    (borsa  ) giriş $259.00 → $258.47 %-0.20 | AÇIKTA (zararlı) | 1000 $ → -2.05 $
+  🔴 $PM     (temettu) giriş $185.79 → $184.86 %-0.50 | AÇIKTA (zararlı) | 1000 $ → -5.01 $
+  🔴 $MCD    (borsa  ) giriş $289.26 → $288.88 %-0.13 | AÇIKTA (zararlı) | 1000 $ → -1.31 $
+  🔴 $TXN    (temettu) giriş $291.64 → $284.49 %-2.45 | AÇIKTA (zararlı) | 1000 $ → -24.52 $
+  🔴 $HSY    (borsa  ) giriş $179.52 → $177.35 %-1.21 | AÇIKTA (zararlı) | 1000 $ → -12.09 $
+  🔴 $MRK    (temettu) giriş $138.41 → $137.50 %-0.66 | AÇIKTA (zararlı) | 1000 $ → -6.57 $
+  ✅ $ABT    (borsa  ) giriş $107.08 → $111.53 %+4.16 | HEDEF TUTTU | 1000 $ → +41.56 $
+  🔴 $T      (temettu) giriş $24.20 → $24.18 %-0.08 | AÇIKTA (zararlı) | 1000 $ → -0.83 $
+  🔴 $SYY    (borsa  ) giriş $78.71 → $78.61 %-0.13 | AÇIKTA (zararlı) | 1000 $ → -1.27 $
+  🔴 $BAC    (temettu) giriş $46.71 → $46.68 %-0.06 | AÇIKTA (zararlı) | 1000 $ → -0.64 $
+  ⚪ $T      (borsa  ) giriş $24.18 → $24.18 %+0.00 | AÇIKTA (yatay) | 1000 $ → +0.00 $
+
+Yatırım tavsiyesi değildir.
+============================================================

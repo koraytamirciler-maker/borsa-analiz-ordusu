@@ -1,0 +1,151 @@
+{
+  "created_at": "2026-12-30T23:05:09.275722",
+  "date": "2026-12-30",
+  "best_windows": [
+    {
+      "id": "market_close",
+      "name": "Kapanis Sonrasi",
+      "hours_tr": "23:00 - 24:00",
+      "score": 85,
+      "why": "Kapanis hemen ardindan - son fiyatlar netlesir. Ertesi gun icin analiz ve temettu konulari burada.",
+      "best_for": [
+        "kapanis ozeti",
+        "temettu",
+        "ertesi gun beklentisi"
+      ],
+      "time_score": 100,
+      "total_score": 91.0,
+      "status": "✅ ŞİMDİ UYGUN"
+    },
+    {
+      "id": "market_open",
+      "name": "Piyasa Acilisi (EN GUCGU)",
+      "hours_tr": "16:30 - 18:00",
+      "score": 98,
+      "why": "ABD borsasi aciliyor - tum gozler burada. Acilis hareketleri, ilk fiyatlari paylasilan tweet'ler EN YUKSEK etkilesimi alir. Trend olusturma sansi en yuksek.",
+      "best_for": [
+        "acilis analizi",
+        "canli fiyat",
+        "ilk hareket"
+      ],
+      "time_score": 30,
+      "total_score": 70.8,
+      "status": " Geçti"
+    },
+    {
+      "id": "power_hour",
+      "name": "Guc Saati (Kapanisa dogru)",
+      "hours_tr": "21:30 - 23:00",
+      "score": 92,
+      "why": "Kapanisa 1-1.5 saat kala - en yogun islem saati. Gunun ozeti ve gunluk kazanc hesaplari burada tutar.",
+      "best_for": [
+        "gunluk ozet",
+        "kazanc/kayip",
+        "kapanis analizi"
+      ],
+      "time_score": 30,
+      "total_score": 67.2,
+      "status": " Geçti"
+    }
+  ],
+  "next_post_time": "23:00 - 24:00",
+  "trend_topic": "GOOGL",
+  "recommended_format": {
+    "name": "Dikkat Ceken Acilis",
+    "engagement": 90,
+    "template": "İlk satır şok edici olmalı.\nSonra 2-3 kisa kanit.\nSon satir: soru veya tartisma tetikleyici.",
+    "when": "Trend bir hisse/haber oldugunda"
+  },
+  "growth_tips": [
+    "⏰ EN IYI SAAT: 23:00 - 24:00 — Kapanis Sonrasi. Kapanis hemen ardindan - son fiyatlar netlesir. Ertesi gun icin analiz ve temettu konulari burada.",
+    "🔥 BUGUNUN KONU: $GOOGL (60 haber, skor 128.0). Bu trende bin - hesabin gorunurlugu artar.",
+    "📝 FORMAT: Dikkat Ceken Acilis — Trend bir hisse/haber oldugunda. Beklenen etkilesim: %90",
+    "🐛 ÖNCEKİ PAYLAŞIMLARDAKİ HATALARDAN KAÇIN:",
+    "   ✗ ETİKET FAZLALIĞI: En fazla 5 etiket bırak.",
+    "   ✗ TEKRAR EDEN ETİKET: Tekrar eden etiketi kaldır.",
+    "   ✗ TÜRKÇE KARAKTER: Doğru Türkçe karakterleri kullan.",
+    "   ✗ YAZIM: Yazımı düzelt.",
+    "📈 GUCLENDIRME: Gunluk 2 tweet (borsa + temettu) + 1 trend yorumu = tutarli gorunurluk.",
+    "💬 ETKILESIM: Her tweet'in sonuna soru ekle - yanit orani artar, algoritma one cikarir.",
+    "🏷️ ETIKETLER: #Borsa #NASDAQ #Temettu + trend etiketi. 3-5 etiket ideal, fazlasi spam sayilir."
+  ],
+  "learnings": {
+    "total_posts": 0,
+    "best_hour": null,
+    "best_format": null,
+    "note": "Henuz veri yok - ilk paylasimlarin kaydi tutulacak."
+  },
+  "boosted_text": "🚨 $GOOGL hakkında herkes konuşuyor.\n\n📊 60 farklı haberde geçti (3 bağımsız kaynak)\n  → Borsa günü yükselişle tamamladı - TRT Haber\n  → Borsa İstanbul'da yılbaşı işlem takvimi: Borsa İstanbul 3 gün kapalı kalacak - C\n\nSizce bu hareket kalıcı mı, yoksa kısa vadeli mi? 👇 Yorumlarda tartışalım.\n\n💡 İpucu: Bu tweet'i 23:00 - 24:00 arasında paylaş — Kapanis Sonrasi.\n#GOOGL #Borsa #Yatirim\n— 30.12.2026 23:05",
+  "stock_hooks": [
+    {
+      "ticker": "CMCSA",
+      "kind": "borsa",
+      "hook_text": "🚨 Herkes $GOOGL konuşurken biz $CMCSA'yi radarımıza aldık.\n\n📌 Giriş: $27.33 → Hedef: $27.98 (%3 kar, 2 hafta)\n📌 Teknik: RSI 51.72 (AL)\n📌 Neden: Iletisim sektörü güçlü (XLC %+4.9, momentum %-1.7) — günün ilk 3 sektöründe | Yuksek skorlu aday | G\n📌 Risk yönetimi: Stop-Loss $26.70\n\n📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.\n\nSizce $CMCSA bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.\n\n⏰ Paylaşım saati: 23:00 - 24:00 (Kapanis Sonrasi)\n#CMCSA #Borsa #Yatirim\n— 30.12.2026",
+      "facts": {
+        "ticker": "CMCSA",
+        "entry": "27.33",
+        "target": "27.98",
+        "reason": "Iletisim sektörü güçlü (XLC %+4.9, momentum %-1.7) — günün ilk 3 sektöründe | Yuksek skorlu aday | Guclu temel gostergeler",
+        "rsi": "51.72",
+        "signal": "AL",
+        "stop": "26.70"
+      }
+    },
+    {
+      "ticker": "O",
+      "kind": "temettu",
+      "hook_text": "🚨 Herkes $GOOGL konuşurken biz $O'yi radarımıza aldık.\n   Realty Income\n\n📌 Güncel fiyat: $59.16 | Temettü getirisi: %5.56\n📌 Neden seçildi: Gayrimenkul sektörü güçlü (XLRE %+2.6, momentum %+0.3) — günün ilk 3 sektöründe | REIT'ler yasal ola\n📌 $1000 yalnızca temettüyle 24.0 yılda geri gelir\n\n📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.\n\nPortföyünüzde $O var mı? Temettü stratejinizi yazın 👇\n\n⏰ Paylaşım saati: 23:00 - 24:00 (Kapanis Sonrasi)\n#O #Temettu #Yatirim\n— 30.12.2026",
+      "facts": {
+        "ticker": "O",
+        "price": "59.16",
+        "company": "Realty Income",
+        "yield": "5.56",
+        "why": "Gayrimenkul sektörü güçlü (XLRE %+2.6, momentum %+0.3) — günün ilk 3 sektöründe | REIT'ler yasal olarak temettu odemek zorunda | Yuksek skorlu temettu adayi",
+        "stop": "56.79",
+        "payback": "24.0"
+      }
+    }
+  ],
+  "error_lessons": {
+    "rules": [
+      "ETİKET FAZLALIĞI: En fazla 5 etiket bırak.",
+      "TEKRAR EDEN ETİKET: Tekrar eden etiketi kaldır.",
+      "TÜRKÇE KARAKTER: Doğru Türkçe karakterleri kullan.",
+      "YAZIM: Yazımı düzelt."
+    ],
+    "last_errors": [
+      {
+        "type": "TÜRKÇE KARAKTER",
+        "severity": "UYARI",
+        "detail": "Türkçe karakter eksik: 'yatirim' → 'yatırım', 'temettu' → 'temettü', 'guclu' → 'güçlü', 'dusuk' → 'düşük'",
+        "fix": "Doğru Türkçe karakterleri kullan."
+      },
+      {
+        "type": "YAZIM",
+        "severity": "HATA",
+        "detail": "Yazım hatası: 'degildir' → 'değildir'",
+        "fix": "Yazımı düzelt."
+      },
+      {
+        "type": "ETİKET FAZLALIĞI",
+        "severity": "UYARI",
+        "detail": "6 etiket — spam görünümü, 3-5 ideal.",
+        "fix": "En fazla 5 etiket bırak."
+      },
+      {
+        "type": "TEKRAR EDEN ETİKET",
+        "severity": "HATA",
+        "detail": "Aynı etiket tekrarlanmış: #Temettu",
+        "fix": "Tekrar eden etiketi kaldır."
+      },
+      {
+        "type": "ETKİLEŞİM EKSİK",
+        "severity": "ÖNERİ",
+        "detail": "Soru yok — yanıt/etkileşim tetikleyicisi eksik.",
+        "fix": "Sonuna kısa bir soru ekle."
+      }
+    ],
+    "total_reviews": 3
+  },
+  "score": 100
+}

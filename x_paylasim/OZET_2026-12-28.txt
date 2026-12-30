@@ -1,0 +1,117 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2026-12-28 19:15
+============================================================
+
+------------------------------------------------------------
+🎯 HEDEF BILDIRIMLERI
+------------------------------------------------------------
+  ✅ HEDEF YAKALANDI! $GIS %1.81 kar getirdi (Giris: $30.93 -> Simdi: $31.49)
+  ✅ HEDEF YAKALANDI! $GIS %1.81 kar getirdi (Giris: $30.93 -> Simdi: $31.49)
+  ✅ HEDEF YAKALANDI! $GILD %1.45 kar getirdi (Giris: $163.33 -> Simdi: $165.70)
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2026-12-28.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2026-12-28.png
+
+METIN ICIERIK:
+2 HAFTADA %3 GETIRI HEDEFI
+
+Hisse: $UNH
+Giris Tarihi: 28.12.2026
+Giris Fiyati: $353.52
+Hedef Cikis: $361.28 (%3 kar)
+Cikis Tarihi: 11.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 45.37 | Sinyal: AL
+  20G Ort: $350.10 | 50G Ort: $373.61
+  - MACD pozitif yon (yukselis isareti)
+  - Fiyat 20 gunluk ortalamanin uzerinde
+
+RISK:
+  Volatilite: %36.55
+  Maks Dusus: %-26.73
+  Risk Seviyesi: YUKSEK
+
+RISK / GETIRI:
+  Stop-Loss: $344.89 (-%2.44)
+  Risk: $8.63/hisse | Odul: $7.76/hisse
+  Risk/Getiri: 1:0.9 ⚠️ ZAYIF
+
+KUR ETKISI:
+  USD/TRY: 51.6402
+  TL Getirisi: 400.73 TL
+
+Gerekce: Yuksek skorlu aday | Saglik sektoru kriz direcli, arastirma gelismeleri etkili | Guclu temel gostergeler
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #UNH
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2026-12-28.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2026-12-28.png
+
+METIN ICIERIK:
+GUNLUK TEMETTU HISSESI: $KO
+
+Sirket: Coca-Cola
+Sektor: Tuketici
+Temettu Getirisi: %2.25
+Guncel Fiyat: $95.10
+Yillik Temettu: $2.12/hisse
+
+NEDEN SECILDI:
+  Tuketici sektorunde guclu marka ve sadakat | Yuksek skorlu temettu adayi
+
+NEDEN IYI YATIRIM:
+  Istikrari temettu (%2.25) | Kabul edilebilir dagitim | Guvenli sektor
+
+$1000 YATIRIM (2 YIL):
+Hisse: 16.92 adet
+Toplam Getiri: $660.93 (%66.09)
+Cekilirse: $1,660.93
+
+GERI GETIRI SURESI:
+  Para 3.0 YILDA geri gelir
+  (Sadece temettu ile: 37.2 yil)
+  Yillik Gelir: $331.38
+
+RISK / GETIRI:
+  Stop-Loss: $91.30 (-%4.0)
+  Risk: $3.80/hisse | Odul: $4.02/hisse
+  Risk/Getiri: 1:1.06 ⚠️ ZAYIF
+
+VERGI (Turkiye):
+  Brut: $212.00
+  Net: $153.17
+
+KUR ETKISI:
+  USD/TRY: 51.6422
+  TL Getirisi: 34,131.88 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
+AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2026-12.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: data/dashboard/dashboard.html
+============================================================

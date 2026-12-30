@@ -1,0 +1,111 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2026-12-27 12:24
+============================================================
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2026-12-27.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2026-12-27.png
+
+METIN ICIERIK:
+2 HAFTADA %3 GETIRI HEDEFI
+
+Hisse: $META
+Giris Tarihi: 27.12.2026
+Giris Fiyati: $737.74
+Hedef Cikis: $756.82 (%3 kar)
+Cikis Tarihi: 10.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 78.48 | Sinyal: AL
+  20G Ort: $671.81 | 50G Ort: $648.50
+  - RSI asiri alim bolgesinde (dikkat)
+  - MACD pozitif yon (yukselis isareti)
+  - Fiyat 20 gunluk ortalamanin uzerinde
+
+RISK:
+  Volatilite: %43.68
+  Maks Dusus: %-28.73
+  Risk Seviyesi: COK YUKSEK
+
+RISK / GETIRI:
+  Stop-Loss: $719.30 (-%2.5)
+  Risk: $18.44/hisse | Odul: $19.08/hisse
+  Risk/Getiri: 1:1.03 ⚠️ ZAYIF
+
+KUR ETKISI:
+  USD/TRY: 51.6098
+  TL Getirisi: 984.71 TL
+
+Gerekce: Piyasada pozitif yon (+0.5%) | Yuksek skorlu aday | Teknoloji sektoru buyume trendinde, yapay zeka yatirimlari artiyor | Guclu temel gostergeler
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #META
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2026-12-27.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2026-12-27.png
+
+METIN ICIERIK:
+GUNLUK TEMETTU HISSESI: $LLY
+
+Sirket: Eli Lilly
+Sektor: Saglik
+Temettu Getirisi: %59.0
+Guncel Fiyat: $1,349.81
+Yillik Temettu: $7.96/hisse
+
+NEDEN SECILDI:
+  Saglik sektoru kriz direcli, istikrari temettu odemeleri | Yuksek skorlu temettu adayi
+
+NEDEN IYI YATIRIM:
+  Yuksek temettu getirisi (%59.0) | Saglikli dagitim orani | Guvenli sektor
+
+$1000 YATIRIM (2 YIL):
+Hisse: 1.32 adet
+Toplam Getiri: $796.93 (%79.69)
+Cekilirse: $1,796.93
+
+GERI GETIRI SURESI:
+  Para 2.5 YILDA geri gelir
+  (Sadece temettu ile: 126.9 yil)
+  Yillik Gelir: $398.81
+
+RISK / GETIRI:
+  Stop-Loss: $1,289.06 (-%4.5)
+  Risk: $60.75/hisse | Odul: $34.96/hisse
+  Risk/Getiri: 1:0.58 ⚠️ ZAYIF
+
+VERGI (Turkiye):
+  Brut: $796.00
+  Net: $575.11
+
+KUR ETKISI:
+  USD/TRY: 51.6098
+  TL Getirisi: 41,129.40 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
+AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2026-12.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: data/dashboard/dashboard.html
+============================================================

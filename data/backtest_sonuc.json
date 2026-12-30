@@ -1,0 +1,3346 @@
+{
+  "ok": true,
+  "generated_at": "2026-12-30T22:40:19",
+  "period_days": 365,
+  "strategy": {
+    "target_pct": 3.0,
+    "stop_pct": 2.4,
+    "max_hold_days": 10,
+    "sma_window": 20,
+    "rsi_max": 70.0
+  },
+  "stocks_tested": 20,
+  "total_trades": 371,
+  "total_wins": 178,
+  "win_rate": 48.0,
+  "avg_pct_per_trade": 0.18,
+  "avg_buy_hold_pct": 25.19,
+  "results": [
+    {
+      "ticker": "AAPL",
+      "trades": 14,
+      "wins": 8,
+      "win_rate": 57.1,
+      "avg_pct": 0.6,
+      "compounded_pct": 8.17,
+      "buy_hold_pct": 47.25,
+      "details": [
+        {
+          "entry_date": "2025-09-12",
+          "exit_date": "2025-09-16",
+          "entry": 233.03,
+          "exit": 240.02,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-10-20",
+          "exit_date": "2025-10-22",
+          "entry": 261.08,
+          "exit": 254.81,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-11-21",
+          "exit_date": "2025-11-25",
+          "entry": 270.55,
+          "exit": 278.66,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-29",
+          "exit_date": "2026-02-02",
+          "entry": 257.38,
+          "exit": 265.1,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-02-17",
+          "exit_date": "2026-02-24",
+          "entry": 263.21,
+          "exit": 271.11,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-04-01",
+          "exit_date": "2026-04-07",
+          "entry": 254.98,
+          "exit": 248.86,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-02",
+          "exit_date": "2026-07-13",
+          "entry": 308.13,
+          "exit": 317.37,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-19",
+          "exit_date": "2026-08-21",
+          "entry": 316.59,
+          "exit": 308.99,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-26",
+          "exit_date": "2026-09-01",
+          "entry": 313.21,
+          "exit": 322.61,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-30",
+          "exit_date": "2026-10-13",
+          "entry": 332.77,
+          "exit": 342.75,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-04",
+          "exit_date": "2026-11-06",
+          "entry": 349.24,
+          "exit": 340.86,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-11-09",
+          "exit_date": "2026-11-20",
+          "entry": 350.42,
+          "exit": 342.01,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-11-23",
+          "exit_date": "2026-12-08",
+          "entry": 349.08,
+          "exit": 354.05,
+          "pct": 1.42,
+          "reason": "SURE",
+          "pnl_1000": 14.24
+        },
+        {
+          "entry_date": "2026-12-24",
+          "exit_date": "2026-12-30",
+          "entry": 345.67,
+          "exit": 338.47,
+          "pct": -2.08,
+          "reason": "SURE",
+          "pnl_1000": -20.83
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "trades": 17,
+      "wins": 6,
+      "win_rate": 35.3,
+      "avg_pct": -0.46,
+      "compounded_pct": -8.02,
+      "buy_hold_pct": -10.37,
+      "details": [
+        {
+          "entry_date": "2025-09-12",
+          "exit_date": "2025-09-26",
+          "entry": 504.76,
+          "exit": 506.31,
+          "pct": 0.31,
+          "reason": "SURE",
+          "pnl_1000": 3.06
+        },
+        {
+          "entry_date": "2025-10-20",
+          "exit_date": "2025-10-27",
+          "entry": 511.58,
+          "exit": 526.93,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-12-08",
+          "exit_date": "2025-12-10",
+          "entry": 486.98,
+          "exit": 475.3,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-18",
+          "exit_date": "2026-01-02",
+          "entry": 480.0,
+          "exit": 468.48,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-07",
+          "exit_date": "2026-01-13",
+          "entry": 479.5,
+          "exit": 467.99,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-27",
+          "exit_date": "2026-01-29",
+          "entry": 476.63,
+          "exit": 465.19,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-03",
+          "exit_date": "2026-03-17",
+          "entry": 401.52,
+          "exit": 397.03,
+          "pct": -1.12,
+          "reason": "SURE",
+          "pnl_1000": -11.19
+        },
+        {
+          "entry_date": "2026-04-13",
+          "exit_date": "2026-04-15",
+          "entry": 382.08,
+          "exit": 393.54,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-15",
+          "exit_date": "2026-05-20",
+          "entry": 419.41,
+          "exit": 409.34,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-05-28",
+          "exit_date": "2026-05-29",
+          "entry": 425.37,
+          "exit": 438.13,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-02",
+          "exit_date": "2026-07-09",
+          "entry": 389.0,
+          "exit": 379.67,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-27",
+          "exit_date": "2026-07-29",
+          "entry": 387.62,
+          "exit": 399.25,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-11",
+          "exit_date": "2026-09-25",
+          "entry": 494.67,
+          "exit": 509.51,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-10-26",
+          "exit_date": "2026-10-29",
+          "entry": 531.57,
+          "exit": 518.82,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-11-04",
+          "exit_date": "2026-11-05",
+          "entry": 554.73,
+          "exit": 541.41,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-11-09",
+          "exit_date": "2026-11-10",
+          "entry": 544.13,
+          "exit": 531.07,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-12-23",
+          "exit_date": "2026-12-30",
+          "entry": 460.21,
+          "exit": 458.07,
+          "pct": -0.46,
+          "reason": "SURE",
+          "pnl_1000": -4.65
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "trades": 24,
+      "wins": 13,
+      "win_rate": 54.2,
+      "avg_pct": 0.53,
+      "compounded_pct": 12.42,
+      "buy_hold_pct": -25.33,
+      "details": [
+        {
+          "entry_date": "2025-08-25",
+          "exit_date": "2025-08-29",
+          "entry": 179.08,
+          "exit": 174.79,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-09-10",
+          "exit_date": "2025-09-17",
+          "entry": 176.61,
+          "exit": 172.38,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-09-18",
+          "exit_date": "2025-09-22",
+          "entry": 175.54,
+          "exit": 180.8,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-10-24",
+          "exit_date": "2025-10-27",
+          "entry": 185.52,
+          "exit": 191.08,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-11-10",
+          "exit_date": "2025-11-11",
+          "entry": 198.26,
+          "exit": 193.5,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-08",
+          "exit_date": "2025-12-11",
+          "entry": 184.82,
+          "exit": 180.39,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-19",
+          "exit_date": "2025-12-23",
+          "entry": 180.28,
+          "exit": 185.69,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-15",
+          "exit_date": "2026-01-20",
+          "entry": 186.32,
+          "exit": 181.84,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-23",
+          "exit_date": "2026-01-29",
+          "entry": 186.93,
+          "exit": 192.54,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-02-06",
+          "exit_date": "2026-02-09",
+          "entry": 184.68,
+          "exit": 190.22,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-02-18",
+          "exit_date": "2026-02-23",
+          "entry": 187.24,
+          "exit": 192.86,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-11",
+          "exit_date": "2026-03-13",
+          "entry": 185.31,
+          "exit": 180.86,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-06",
+          "exit_date": "2026-04-08",
+          "entry": 176.95,
+          "exit": 182.26,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-06",
+          "exit_date": "2026-05-07",
+          "entry": 207.03,
+          "exit": 213.24,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-01",
+          "exit_date": "2026-06-02",
+          "entry": 223.49,
+          "exit": 230.2,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-08",
+          "exit_date": "2026-07-09",
+          "entry": 203.57,
+          "exit": 198.68,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-03",
+          "exit_date": "2026-08-04",
+          "entry": 206.08,
+          "exit": 212.26,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-27",
+          "exit_date": "2026-08-28",
+          "entry": 227.36,
+          "exit": 221.91,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-31",
+          "exit_date": "2026-09-01",
+          "entry": 220.18,
+          "exit": 214.9,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-09-02",
+          "exit_date": "2026-09-04",
+          "entry": 223.8,
+          "exit": 230.52,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "trades": 15,
+      "wins": 8,
+      "win_rate": 53.3,
+      "avg_pct": 0.48,
+      "compounded_pct": 6.87,
+      "buy_hold_pct": 38.26,
+      "details": [
+        {
+          "entry_date": "2025-10-01",
+          "exit_date": "2025-10-10",
+          "entry": 244.08,
+          "exit": 238.22,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-15",
+          "exit_date": "2025-10-21",
+          "entry": 250.19,
+          "exit": 244.18,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-23",
+          "exit_date": "2026-01-07",
+          "entry": 313.5,
+          "exit": 322.9,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-11",
+          "exit_date": "2026-03-12",
+          "entry": 308.08,
+          "exit": 300.69,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-17",
+          "exit_date": "2026-03-19",
+          "entry": 310.3,
+          "exit": 302.85,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-06",
+          "exit_date": "2026-04-08",
+          "entry": 299.39,
+          "exit": 308.37,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-26",
+          "exit_date": "2026-05-29",
+          "entry": 388.1,
+          "exit": 378.78,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-01",
+          "exit_date": "2026-07-07",
+          "entry": 360.7,
+          "exit": 371.52,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-14",
+          "exit_date": "2026-07-15",
+          "entry": 359.0,
+          "exit": 369.77,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-31",
+          "exit_date": "2026-08-03",
+          "entry": 355.63,
+          "exit": 366.3,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-14",
+          "exit_date": "2026-09-16",
+          "entry": 349.12,
+          "exit": 340.74,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-09-24",
+          "exit_date": "2026-10-01",
+          "entry": 342.1,
+          "exit": 352.36,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-10-02",
+          "exit_date": "2026-10-08",
+          "entry": 343.24,
+          "exit": 353.53,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-30",
+          "exit_date": "2026-12-04",
+          "entry": 294.93,
+          "exit": 287.85,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-12-17",
+          "exit_date": "2026-12-21",
+          "entry": 279.92,
+          "exit": 288.32,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "trades": 24,
+      "wins": 7,
+      "win_rate": 29.2,
+      "avg_pct": -0.82,
+      "compounded_pct": -18.62,
+      "buy_hold_pct": 16.72,
+      "details": [
+        {
+          "entry_date": "2025-08-22",
+          "exit_date": "2025-09-02",
+          "entry": 228.84,
+          "exit": 223.35,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-09-04",
+          "exit_date": "2025-09-10",
+          "entry": 235.68,
+          "exit": 230.02,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-09-15",
+          "exit_date": "2025-09-23",
+          "entry": 231.43,
+          "exit": 225.88,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-08",
+          "exit_date": "2025-10-10",
+          "entry": 225.22,
+          "exit": 219.81,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-21",
+          "exit_date": "2025-10-22",
+          "entry": 222.03,
+          "exit": 216.7,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-23",
+          "exit_date": "2025-10-27",
+          "entry": 221.09,
+          "exit": 227.72,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-12-10",
+          "exit_date": "2025-12-12",
+          "entry": 231.78,
+          "exit": 226.22,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-23",
+          "exit_date": "2026-01-02",
+          "entry": 232.14,
+          "exit": 226.57,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-05",
+          "exit_date": "2026-01-06",
+          "entry": 233.06,
+          "exit": 240.05,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-23",
+          "exit_date": "2026-01-28",
+          "entry": 239.16,
+          "exit": 246.33,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-04",
+          "exit_date": "2026-03-09",
+          "entry": 216.82,
+          "exit": 211.62,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-16",
+          "exit_date": "2026-03-19",
+          "entry": 211.74,
+          "exit": 206.66,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-25",
+          "exit_date": "2026-03-27",
+          "entry": 211.71,
+          "exit": 206.63,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-01",
+          "exit_date": "2026-04-02",
+          "entry": 210.57,
+          "exit": 205.52,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-05-21",
+          "exit_date": "2026-06-01",
+          "entry": 268.46,
+          "exit": 262.02,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-01",
+          "exit_date": "2026-07-10",
+          "entry": 241.7,
+          "exit": 248.95,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-31",
+          "exit_date": "2026-08-03",
+          "entry": 271.58,
+          "exit": 279.73,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-21",
+          "exit_date": "2026-09-23",
+          "entry": 258.45,
+          "exit": 252.25,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-05",
+          "exit_date": "2026-10-07",
+          "entry": 251.4,
+          "exit": 258.94,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-10-19",
+          "exit_date": "2026-10-22",
+          "entry": 262.45,
+          "exit": 256.15,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "trades": 16,
+      "wins": 7,
+      "win_rate": 43.8,
+      "avg_pct": -0.04,
+      "compounded_pct": -1.17,
+      "buy_hold_pct": -8.35,
+      "details": [
+        {
+          "entry_date": "2025-09-09",
+          "exit_date": "2025-09-12",
+          "entry": 762.01,
+          "exit": 743.73,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-09-24",
+          "exit_date": "2025-09-26",
+          "entry": 757.51,
+          "exit": 739.33,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-20",
+          "exit_date": "2025-10-27",
+          "entry": 729.14,
+          "exit": 751.01,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-11-25",
+          "exit_date": "2025-12-04",
+          "entry": 633.58,
+          "exit": 652.59,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-05",
+          "exit_date": "2026-01-08",
+          "entry": 656.6,
+          "exit": 640.84,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-22",
+          "exit_date": "2026-01-26",
+          "entry": 645.47,
+          "exit": 664.84,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-04",
+          "exit_date": "2026-03-05",
+          "entry": 665.51,
+          "exit": 649.53,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-10",
+          "exit_date": "2026-03-12",
+          "entry": 651.89,
+          "exit": 636.25,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-08",
+          "exit_date": "2026-04-09",
+          "entry": 610.9,
+          "exit": 629.23,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-27",
+          "exit_date": "2026-06-01",
+          "entry": 633.69,
+          "exit": 618.48,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-03",
+          "exit_date": "2026-06-04",
+          "entry": 621.44,
+          "exit": 640.08,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-01",
+          "exit_date": "2026-07-02",
+          "entry": 611.96,
+          "exit": 597.27,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-26",
+          "exit_date": "2026-09-01",
+          "entry": 575.25,
+          "exit": 561.44,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-12",
+          "exit_date": "2026-10-13",
+          "entry": 742.39,
+          "exit": 764.66,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-13",
+          "exit_date": "2026-11-16",
+          "entry": 641.2,
+          "exit": 625.81,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-11-27",
+          "exit_date": "2026-12-01",
+          "entry": 628.48,
+          "exit": 647.33,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        }
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "trades": 17,
+      "wins": 8,
+      "win_rate": 47.1,
+      "avg_pct": 0.21,
+      "compounded_pct": 3.09,
+      "buy_hold_pct": 8.17,
+      "details": [
+        {
+          "entry_date": "2025-08-22",
+          "exit_date": "2025-09-05",
+          "entry": 289.24,
+          "exit": 297.91,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-09-09",
+          "exit_date": "2025-09-12",
+          "entry": 290.81,
+          "exit": 299.53,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-10-03",
+          "exit_date": "2025-10-10",
+          "entry": 302.7,
+          "exit": 295.44,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-27",
+          "exit_date": "2025-11-06",
+          "entry": 298.4,
+          "exit": 307.35,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-11-26",
+          "exit_date": "2025-12-04",
+          "entry": 301.83,
+          "exit": 310.88,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-12-10",
+          "exit_date": "2025-12-12",
+          "entry": 304.25,
+          "exit": 313.38,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-02-03",
+          "exit_date": "2026-02-05",
+          "entry": 310.29,
+          "exit": 302.85,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-02-18",
+          "exit_date": "2026-02-23",
+          "entry": 304.31,
+          "exit": 297.01,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-24",
+          "exit_date": "2026-03-27",
+          "entry": 288.17,
+          "exit": 281.25,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-31",
+          "exit_date": "2026-04-08",
+          "entry": 289.9,
+          "exit": 298.6,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-06",
+          "exit_date": "2026-05-07",
+          "entry": 311.93,
+          "exit": 304.45,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-05-22",
+          "exit_date": "2026-05-27",
+          "entry": 303.49,
+          "exit": 296.21,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-04",
+          "exit_date": "2026-06-12",
+          "entry": 307.96,
+          "exit": 317.2,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-03",
+          "exit_date": "2026-09-08",
+          "entry": 360.26,
+          "exit": 351.62,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-15",
+          "exit_date": "2026-10-29",
+          "entry": 335.53,
+          "exit": 345.6,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-09",
+          "exit_date": "2026-11-17",
+          "entry": 342.08,
+          "exit": 333.87,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-12-24",
+          "exit_date": "2026-12-30",
+          "entry": 311.5,
+          "exit": 307.89,
+          "pct": -1.16,
+          "reason": "SURE",
+          "pnl_1000": -11.59
+        }
+      ]
+    },
+    {
+      "ticker": "V",
+      "trades": 17,
+      "wins": 9,
+      "win_rate": 52.9,
+      "avg_pct": 0.51,
+      "compounded_pct": 8.38,
+      "buy_hold_pct": 30.5,
+      "details": [
+        {
+          "entry_date": "2025-08-20",
+          "exit_date": "2025-09-04",
+          "entry": 340.57,
+          "exit": 347.56,
+          "pct": 2.05,
+          "reason": "SURE",
+          "pnl_1000": 20.53
+        },
+        {
+          "entry_date": "2025-09-17",
+          "exit_date": "2025-09-23",
+          "entry": 342.82,
+          "exit": 334.59,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-01",
+          "exit_date": "2025-10-15",
+          "entry": 344.43,
+          "exit": 342.31,
+          "pct": -0.62,
+          "reason": "SURE",
+          "pnl_1000": -6.15
+        },
+        {
+          "entry_date": "2025-10-20",
+          "exit_date": "2025-11-03",
+          "entry": 341.05,
+          "exit": 332.86,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-11-25",
+          "exit_date": "2025-12-04",
+          "entry": 331.92,
+          "exit": 323.95,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-05",
+          "exit_date": "2025-12-11",
+          "entry": 328.65,
+          "exit": 338.51,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-02-06",
+          "exit_date": "2026-02-09",
+          "entry": 328.99,
+          "exit": 321.1,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-02-10",
+          "exit_date": "2026-02-13",
+          "entry": 326.28,
+          "exit": 318.45,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-08",
+          "exit_date": "2026-04-17",
+          "entry": 307.18,
+          "exit": 316.4,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-29",
+          "exit_date": "2026-06-02",
+          "entry": 325.15,
+          "exit": 317.35,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-09",
+          "exit_date": "2026-06-17",
+          "entry": 323.85,
+          "exit": 333.56,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-24",
+          "exit_date": "2026-07-28",
+          "entry": 354.42,
+          "exit": 365.06,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-11",
+          "exit_date": "2026-08-24",
+          "entry": 362.15,
+          "exit": 373.01,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-14",
+          "exit_date": "2026-09-21",
+          "entry": 374.59,
+          "exit": 365.6,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-05",
+          "exit_date": "2026-10-09",
+          "entry": 369.03,
+          "exit": 380.1,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-25",
+          "exit_date": "2026-12-07",
+          "entry": 424.39,
+          "exit": 437.12,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-12-18",
+          "exit_date": "2026-12-23",
+          "entry": 428.21,
+          "exit": 441.06,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        }
+      ]
+    },
+    {
+      "ticker": "JNJ",
+      "trades": 19,
+      "wins": 10,
+      "win_rate": 52.6,
+      "avg_pct": 0.32,
+      "compounded_pct": 5.63,
+      "buy_hold_pct": 51.8,
+      "details": [
+        {
+          "entry_date": "2025-09-11",
+          "exit_date": "2025-09-18",
+          "entry": 173.7,
+          "exit": 169.53,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-09-25",
+          "exit_date": "2025-09-30",
+          "entry": 172.95,
+          "exit": 178.14,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-11-11",
+          "exit_date": "2025-11-17",
+          "entry": 188.62,
+          "exit": 194.28,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-12-10",
+          "exit_date": "2025-12-15",
+          "entry": 202.26,
+          "exit": 208.33,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-12-24",
+          "exit_date": "2026-01-05",
+          "entry": 203.48,
+          "exit": 198.59,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-12",
+          "exit_date": "2026-01-14",
+          "entry": 205.38,
+          "exit": 211.54,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-10",
+          "exit_date": "2026-03-17",
+          "entry": 239.93,
+          "exit": 234.17,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-30",
+          "exit_date": "2026-04-07",
+          "entry": 238.73,
+          "exit": 233.0,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-08",
+          "exit_date": "2026-04-13",
+          "entry": 237.56,
+          "exit": 231.86,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-14",
+          "exit_date": "2026-04-16",
+          "entry": 236.38,
+          "exit": 230.7,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-05-13",
+          "exit_date": "2026-05-28",
+          "entry": 226.85,
+          "exit": 228.53,
+          "pct": 0.74,
+          "reason": "SURE",
+          "pnl_1000": 7.41
+        },
+        {
+          "entry_date": "2026-06-04",
+          "exit_date": "2026-06-05",
+          "entry": 225.92,
+          "exit": 232.7,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-23",
+          "exit_date": "2026-06-25",
+          "entry": 236.73,
+          "exit": 243.83,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-17",
+          "exit_date": "2026-07-21",
+          "entry": 250.55,
+          "exit": 244.54,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-22",
+          "exit_date": "2026-07-24",
+          "entry": 253.11,
+          "exit": 260.71,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-05",
+          "exit_date": "2026-08-18",
+          "entry": 255.05,
+          "exit": 262.71,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-17",
+          "exit_date": "2026-10-01",
+          "entry": 268.88,
+          "exit": 262.43,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-22",
+          "exit_date": "2026-10-29",
+          "entry": 266.28,
+          "exit": 274.27,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-24",
+          "exit_date": "2026-12-01",
+          "entry": 276.46,
+          "exit": 269.82,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        }
+      ]
+    },
+    {
+      "ticker": "PG",
+      "trades": 22,
+      "wins": 7,
+      "win_rate": 31.8,
+      "avg_pct": -0.67,
+      "compounded_pct": -14.2,
+      "buy_hold_pct": 15.85,
+      "details": [
+        {
+          "entry_date": "2025-09-11",
+          "exit_date": "2025-09-22",
+          "entry": 153.09,
+          "exit": 149.41,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-17",
+          "exit_date": "2025-10-24",
+          "entry": 146.11,
+          "exit": 150.49,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-10-31",
+          "exit_date": "2025-11-04",
+          "entry": 146.13,
+          "exit": 142.62,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-11-21",
+          "exit_date": "2025-11-24",
+          "entry": 146.66,
+          "exit": 143.14,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-11-25",
+          "exit_date": "2025-12-02",
+          "entry": 144.3,
+          "exit": 140.84,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-17",
+          "exit_date": "2025-12-19",
+          "entry": 143.64,
+          "exit": 140.19,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-24",
+          "exit_date": "2026-01-05",
+          "entry": 140.41,
+          "exit": 137.04,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-12",
+          "exit_date": "2026-01-22",
+          "entry": 139.41,
+          "exit": 143.6,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-04-09",
+          "exit_date": "2026-04-13",
+          "entry": 143.54,
+          "exit": 140.09,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-17",
+          "exit_date": "2026-04-21",
+          "entry": 143.8,
+          "exit": 140.35,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-23",
+          "exit_date": "2026-04-24",
+          "entry": 142.61,
+          "exit": 146.88,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-05",
+          "exit_date": "2026-05-15",
+          "entry": 142.88,
+          "exit": 139.45,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-05-27",
+          "exit_date": "2026-05-29",
+          "entry": 145.43,
+          "exit": 141.94,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-05",
+          "exit_date": "2026-06-15",
+          "entry": 144.5,
+          "exit": 148.83,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-02",
+          "exit_date": "2026-07-06",
+          "entry": 149.3,
+          "exit": 145.72,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-16",
+          "exit_date": "2026-07-21",
+          "entry": 149.39,
+          "exit": 145.8,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-22",
+          "exit_date": "2026-07-28",
+          "entry": 147.05,
+          "exit": 151.46,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-04",
+          "exit_date": "2026-08-07",
+          "entry": 147.04,
+          "exit": 143.51,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-24",
+          "exit_date": "2026-08-27",
+          "entry": 145.64,
+          "exit": 142.14,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-31",
+          "exit_date": "2026-09-15",
+          "entry": 144.17,
+          "exit": 145.71,
+          "pct": 1.07,
+          "reason": "SURE",
+          "pnl_1000": 10.68
+        }
+      ]
+    },
+    {
+      "ticker": "KO",
+      "trades": 16,
+      "wins": 8,
+      "win_rate": 50.0,
+      "avg_pct": 0.47,
+      "compounded_pct": 7.35,
+      "buy_hold_pct": 41.91,
+      "details": [
+        {
+          "entry_date": "2025-08-19",
+          "exit_date": "2025-08-28",
+          "entry": 67.42,
+          "exit": 65.8,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-01",
+          "exit_date": "2025-10-15",
+          "entry": 64.69,
+          "exit": 64.98,
+          "pct": 0.45,
+          "reason": "SURE",
+          "pnl_1000": 4.49
+        },
+        {
+          "entry_date": "2025-11-04",
+          "exit_date": "2025-11-07",
+          "entry": 66.51,
+          "exit": 68.51,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-12-15",
+          "exit_date": "2025-12-30",
+          "entry": 69.23,
+          "exit": 68.36,
+          "pct": -1.27,
+          "reason": "SURE",
+          "pnl_1000": -12.68
+        },
+        {
+          "entry_date": "2026-01-09",
+          "exit_date": "2026-01-23",
+          "entry": 68.78,
+          "exit": 70.85,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-04-02",
+          "exit_date": "2026-04-15",
+          "entry": 75.36,
+          "exit": 73.55,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-23",
+          "exit_date": "2026-04-28",
+          "entry": 74.92,
+          "exit": 77.17,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-09",
+          "exit_date": "2026-06-10",
+          "entry": 79.9,
+          "exit": 82.29,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-23",
+          "exit_date": "2026-06-26",
+          "entry": 79.39,
+          "exit": 81.77,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-27",
+          "exit_date": "2026-07-28",
+          "entry": 83.11,
+          "exit": 85.6,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-03",
+          "exit_date": "2026-09-18",
+          "entry": 87.8,
+          "exit": 87.76,
+          "pct": -0.04,
+          "reason": "SURE",
+          "pnl_1000": -0.38
+        },
+        {
+          "entry_date": "2026-09-22",
+          "exit_date": "2026-09-30",
+          "entry": 88.12,
+          "exit": 86.01,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-08",
+          "exit_date": "2026-10-13",
+          "entry": 87.29,
+          "exit": 89.9,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-24",
+          "exit_date": "2026-12-01",
+          "entry": 97.08,
+          "exit": 94.75,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-12-08",
+          "exit_date": "2026-12-10",
+          "entry": 97.05,
+          "exit": 94.72,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-12-28",
+          "exit_date": "2026-12-30",
+          "entry": 94.86,
+          "exit": 94.31,
+          "pct": -0.58,
+          "reason": "SURE",
+          "pnl_1000": -5.8
+        }
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "trades": 18,
+      "wins": 12,
+      "win_rate": 66.7,
+      "avg_pct": 1.28,
+      "compounded_pct": 25.13,
+      "buy_hold_pct": 56.99,
+      "details": [
+        {
+          "entry_date": "2025-08-20",
+          "exit_date": "2025-08-25",
+          "entry": 104.81,
+          "exit": 107.96,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-09-08",
+          "exit_date": "2025-09-12",
+          "entry": 106.09,
+          "exit": 109.27,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-09-23",
+          "exit_date": "2025-09-26",
+          "entry": 110.05,
+          "exit": 113.35,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-10-03",
+          "exit_date": "2025-10-16",
+          "entry": 109.38,
+          "exit": 106.75,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-22",
+          "exit_date": "2025-11-05",
+          "entry": 110.78,
+          "exit": 109.79,
+          "pct": -0.9,
+          "reason": "SURE",
+          "pnl_1000": -8.98
+        },
+        {
+          "entry_date": "2025-12-01",
+          "exit_date": "2025-12-09",
+          "entry": 113.62,
+          "exit": 117.03,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-12-17",
+          "exit_date": "2025-12-29",
+          "entry": 114.38,
+          "exit": 117.81,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-08",
+          "exit_date": "2026-01-13",
+          "entry": 119.74,
+          "exit": 123.33,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-11",
+          "exit_date": "2026-03-13",
+          "entry": 148.65,
+          "exit": 153.11,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-04-29",
+          "exit_date": "2026-05-04",
+          "entry": 151.68,
+          "exit": 148.04,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-05-12",
+          "exit_date": "2026-05-15",
+          "entry": 147.72,
+          "exit": 152.15,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-03",
+          "exit_date": "2026-06-09",
+          "entry": 150.6,
+          "exit": 146.98,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-07",
+          "exit_date": "2026-07-09",
+          "entry": 139.9,
+          "exit": 136.54,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-13",
+          "exit_date": "2026-07-17",
+          "entry": 142.68,
+          "exit": 146.96,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-31",
+          "exit_date": "2026-09-10",
+          "entry": 159.94,
+          "exit": 164.74,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-30",
+          "exit_date": "2026-10-08",
+          "entry": 161.73,
+          "exit": 166.58,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-12-08",
+          "exit_date": "2026-12-11",
+          "entry": 162.74,
+          "exit": 158.83,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-12-22",
+          "exit_date": "2026-12-29",
+          "entry": 158.67,
+          "exit": 163.43,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        }
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "trades": 15,
+      "wins": 7,
+      "win_rate": 46.7,
+      "avg_pct": -0.07,
+      "compounded_pct": -1.49,
+      "buy_hold_pct": 17.92,
+      "details": [
+        {
+          "entry_date": "2025-11-26",
+          "exit_date": "2025-12-03",
+          "entry": 319.1,
+          "exit": 328.67,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-12-26",
+          "exit_date": "2026-01-05",
+          "entry": 323.31,
+          "exit": 333.01,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-14",
+          "exit_date": "2026-01-20",
+          "entry": 326.36,
+          "exit": 318.53,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-02-25",
+          "exit_date": "2026-02-26",
+          "entry": 276.9,
+          "exit": 285.21,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-11",
+          "exit_date": "2026-03-12",
+          "entry": 280.09,
+          "exit": 273.37,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-16",
+          "exit_date": "2026-03-20",
+          "entry": 280.32,
+          "exit": 273.6,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-02",
+          "exit_date": "2026-04-07",
+          "entry": 272.24,
+          "exit": 280.41,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-27",
+          "exit_date": "2026-06-02",
+          "entry": 377.06,
+          "exit": 368.01,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-04",
+          "exit_date": "2026-06-08",
+          "entry": 389.3,
+          "exit": 400.97,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-28",
+          "exit_date": "2026-07-30",
+          "entry": 423.44,
+          "exit": 413.27,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-09-02",
+          "exit_date": "2026-09-09",
+          "entry": 394.67,
+          "exit": 385.2,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-05",
+          "exit_date": "2026-10-08",
+          "entry": 376.15,
+          "exit": 367.13,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-09",
+          "exit_date": "2026-10-13",
+          "entry": 376.87,
+          "exit": 388.18,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-16",
+          "exit_date": "2026-11-17",
+          "entry": 409.38,
+          "exit": 399.56,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-12-17",
+          "exit_date": "2026-12-30",
+          "entry": 349.16,
+          "exit": 349.87,
+          "pct": 0.2,
+          "reason": "SURE",
+          "pnl_1000": 2.04
+        }
+      ]
+    },
+    {
+      "ticker": "CAT",
+      "trades": 15,
+      "wins": 10,
+      "win_rate": 66.7,
+      "avg_pct": 1.2,
+      "compounded_pct": 19.02,
+      "buy_hold_pct": 40.07,
+      "details": [
+        {
+          "entry_date": "2025-08-22",
+          "exit_date": "2025-08-29",
+          "entry": 430.76,
+          "exit": 420.42,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-09-04",
+          "exit_date": "2025-09-11",
+          "entry": 415.48,
+          "exit": 427.95,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-11-25",
+          "exit_date": "2025-12-02",
+          "entry": 561.83,
+          "exit": 578.69,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-02",
+          "exit_date": "2026-01-05",
+          "entry": 593.36,
+          "exit": 611.17,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-24",
+          "exit_date": "2026-03-26",
+          "entry": 712.25,
+          "exit": 695.16,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-31",
+          "exit_date": "2026-04-01",
+          "entry": 704.13,
+          "exit": 725.25,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-26",
+          "exit_date": "2026-05-28",
+          "entry": 904.72,
+          "exit": 883.0,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-02",
+          "exit_date": "2026-06-04",
+          "entry": 905.97,
+          "exit": 933.15,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-11",
+          "exit_date": "2026-06-15",
+          "entry": 893.84,
+          "exit": 920.66,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-14",
+          "exit_date": "2026-08-17",
+          "entry": 854.54,
+          "exit": 880.17,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-11",
+          "exit_date": "2026-09-14",
+          "entry": 816.63,
+          "exit": 797.03,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-09-18",
+          "exit_date": "2026-10-01",
+          "entry": 807.07,
+          "exit": 831.28,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-30",
+          "exit_date": "2026-12-01",
+          "entry": 572.28,
+          "exit": 589.45,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-12-09",
+          "exit_date": "2026-12-10",
+          "entry": 574.87,
+          "exit": 561.07,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-12-17",
+          "exit_date": "2026-12-24",
+          "entry": 569.64,
+          "exit": 586.73,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "trades": 26,
+      "wins": 14,
+      "win_rate": 53.8,
+      "avg_pct": 0.51,
+      "compounded_pct": 13.01,
+      "buy_hold_pct": 29.25,
+      "details": [
+        {
+          "entry_date": "2025-08-27",
+          "exit_date": "2025-08-28",
+          "entry": 296.98,
+          "exit": 305.89,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-09-03",
+          "exit_date": "2025-09-05",
+          "entry": 299.09,
+          "exit": 308.07,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-10-08",
+          "exit_date": "2025-10-10",
+          "entry": 342.32,
+          "exit": 334.1,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-13",
+          "exit_date": "2025-10-14",
+          "entry": 353.42,
+          "exit": 344.93,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-23",
+          "exit_date": "2025-10-24",
+          "entry": 341.12,
+          "exit": 351.35,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-11-05",
+          "exit_date": "2025-11-07",
+          "entry": 355.67,
+          "exit": 347.14,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-11-10",
+          "exit_date": "2025-11-11",
+          "entry": 355.09,
+          "exit": 346.57,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-11-24",
+          "exit_date": "2025-11-26",
+          "entry": 374.48,
+          "exit": 385.71,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-12",
+          "exit_date": "2026-01-14",
+          "entry": 349.63,
+          "exit": 341.24,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-16",
+          "exit_date": "2026-01-20",
+          "entry": 349.14,
+          "exit": 340.76,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-02-06",
+          "exit_date": "2026-02-09",
+          "entry": 330.49,
+          "exit": 340.4,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-02-17",
+          "exit_date": "2026-02-24",
+          "entry": 330.11,
+          "exit": 322.19,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-02-25",
+          "exit_date": "2026-02-26",
+          "entry": 329.88,
+          "exit": 321.96,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-05",
+          "exit_date": "2026-03-06",
+          "entry": 330.34,
+          "exit": 340.25,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-04-07",
+          "exit_date": "2026-04-08",
+          "entry": 332.22,
+          "exit": 342.19,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-26",
+          "exit_date": "2026-05-29",
+          "entry": 419.8,
+          "exit": 432.4,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-08",
+          "exit_date": "2026-07-09",
+          "entry": 387.27,
+          "exit": 398.89,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-21",
+          "exit_date": "2026-07-22",
+          "entry": 385.09,
+          "exit": 396.64,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-30",
+          "exit_date": "2026-07-31",
+          "entry": 386.42,
+          "exit": 398.01,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-21",
+          "exit_date": "2026-09-24",
+          "entry": 361.99,
+          "exit": 353.3,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        }
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "trades": 22,
+      "wins": 7,
+      "win_rate": 31.8,
+      "avg_pct": -0.68,
+      "compounded_pct": -14.57,
+      "buy_hold_pct": 50.83,
+      "details": [
+        {
+          "entry_date": "2025-09-30",
+          "exit_date": "2025-10-01",
+          "entry": 178.22,
+          "exit": 173.94,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-08",
+          "exit_date": "2025-10-10",
+          "entry": 176.16,
+          "exit": 171.93,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-20",
+          "exit_date": "2025-10-22",
+          "entry": 174.21,
+          "exit": 170.03,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-11-24",
+          "exit_date": "2025-11-26",
+          "entry": 157.82,
+          "exit": 162.56,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-31",
+          "exit_date": "2026-04-07",
+          "entry": 191.24,
+          "exit": 196.98,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-02",
+          "exit_date": "2026-06-05",
+          "entry": 305.06,
+          "exit": 297.74,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-15",
+          "exit_date": "2026-06-16",
+          "entry": 310.23,
+          "exit": 302.78,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-18",
+          "exit_date": "2026-06-22",
+          "entry": 319.66,
+          "exit": 329.24,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-25",
+          "exit_date": "2026-06-26",
+          "entry": 308.71,
+          "exit": 301.31,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-06",
+          "exit_date": "2026-07-07",
+          "entry": 300.49,
+          "exit": 293.28,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-08",
+          "exit_date": "2026-07-09",
+          "entry": 298.33,
+          "exit": 307.28,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-14",
+          "exit_date": "2026-07-15",
+          "entry": 302.52,
+          "exit": 295.26,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-07",
+          "exit_date": "2026-08-11",
+          "entry": 284.69,
+          "exit": 277.86,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-14",
+          "exit_date": "2026-08-18",
+          "entry": 278.22,
+          "exit": 271.54,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-09-11",
+          "exit_date": "2026-09-14",
+          "entry": 267.39,
+          "exit": 260.98,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-09-18",
+          "exit_date": "2026-09-25",
+          "entry": 265.34,
+          "exit": 273.31,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-10-21",
+          "exit_date": "2026-10-22",
+          "entry": 283.27,
+          "exit": 276.47,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-23",
+          "exit_date": "2026-10-26",
+          "entry": 283.31,
+          "exit": 291.81,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-09",
+          "exit_date": "2026-11-10",
+          "entry": 295.73,
+          "exit": 288.63,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-12-01",
+          "exit_date": "2026-12-02",
+          "entry": 295.0,
+          "exit": 287.92,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        }
+      ]
+    },
+    {
+      "ticker": "PEP",
+      "trades": 16,
+      "wins": 12,
+      "win_rate": 75.0,
+      "avg_pct": 1.16,
+      "compounded_pct": 19.81,
+      "buy_hold_pct": -0.76,
+      "details": [
+        {
+          "entry_date": "2025-10-01",
+          "exit_date": "2025-10-06",
+          "entry": 136.11,
+          "exit": 132.84,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-10-09",
+          "exit_date": "2025-10-10",
+          "entry": 137.6,
+          "exit": 141.73,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-11-17",
+          "exit_date": "2025-12-02",
+          "entry": 140.57,
+          "exit": 141.31,
+          "pct": 0.53,
+          "reason": "SURE",
+          "pnl_1000": 5.28
+        },
+        {
+          "entry_date": "2025-12-08",
+          "exit_date": "2025-12-11",
+          "entry": 139.83,
+          "exit": 144.02,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-14",
+          "exit_date": "2026-01-29",
+          "entry": 140.11,
+          "exit": 144.31,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-03-30",
+          "exit_date": "2026-04-07",
+          "entry": 151.92,
+          "exit": 148.27,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-08",
+          "exit_date": "2026-04-16",
+          "entry": 149.96,
+          "exit": 154.46,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-04-23",
+          "exit_date": "2026-05-07",
+          "entry": 150.83,
+          "exit": 151.4,
+          "pct": 0.38,
+          "reason": "SURE",
+          "pnl_1000": 3.79
+        },
+        {
+          "entry_date": "2026-06-15",
+          "exit_date": "2026-06-17",
+          "entry": 143.17,
+          "exit": 139.73,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-02",
+          "exit_date": "2026-07-07",
+          "entry": 141.18,
+          "exit": 145.42,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-27",
+          "exit_date": "2026-07-28",
+          "entry": 136.85,
+          "exit": 140.95,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-11",
+          "exit_date": "2026-08-19",
+          "entry": 135.49,
+          "exit": 139.56,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-28",
+          "exit_date": "2026-09-11",
+          "entry": 138.1,
+          "exit": 134.78,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-14",
+          "exit_date": "2026-10-15",
+          "entry": 127.9,
+          "exit": 131.74,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-20",
+          "exit_date": "2026-11-25",
+          "entry": 139.05,
+          "exit": 143.22,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-12-18",
+          "exit_date": "2026-12-30",
+          "entry": 139.37,
+          "exit": 139.76,
+          "pct": 0.28,
+          "reason": "SURE",
+          "pnl_1000": 2.8
+        }
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "trades": 17,
+      "wins": 6,
+      "win_rate": 35.3,
+      "avg_pct": -0.42,
+      "compounded_pct": -7.41,
+      "buy_hold_pct": 23.71,
+      "details": [
+        {
+          "entry_date": "2025-09-04",
+          "exit_date": "2025-09-12",
+          "entry": 99.89,
+          "exit": 102.88,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-10-07",
+          "exit_date": "2025-10-09",
+          "entry": 102.17,
+          "exit": 99.72,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-11-20",
+          "exit_date": "2025-11-24",
+          "entry": 106.0,
+          "exit": 103.46,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-06",
+          "exit_date": "2026-01-08",
+          "entry": 113.39,
+          "exit": 110.67,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-09",
+          "exit_date": "2026-01-12",
+          "entry": 113.58,
+          "exit": 116.99,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-02-23",
+          "exit_date": "2026-03-05",
+          "entry": 124.77,
+          "exit": 121.77,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-13",
+          "exit_date": "2026-03-18",
+          "entry": 125.47,
+          "exit": 122.46,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-03-31",
+          "exit_date": "2026-04-09",
+          "entry": 123.5,
+          "exit": 127.21,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-12",
+          "exit_date": "2026-05-19",
+          "entry": 129.78,
+          "exit": 133.67,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-15",
+          "exit_date": "2026-06-17",
+          "entry": 120.29,
+          "exit": 117.4,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-23",
+          "exit_date": "2026-06-25",
+          "entry": 118.9,
+          "exit": 116.04,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-16",
+          "exit_date": "2026-07-20",
+          "entry": 114.45,
+          "exit": 111.7,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-07-28",
+          "exit_date": "2026-07-31",
+          "entry": 112.61,
+          "exit": 109.9,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-05",
+          "exit_date": "2026-08-12",
+          "entry": 111.85,
+          "exit": 115.2,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-09-14",
+          "exit_date": "2026-09-17",
+          "entry": 108.86,
+          "exit": 106.25,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-06",
+          "exit_date": "2026-10-08",
+          "entry": 106.99,
+          "exit": 110.2,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-12-24",
+          "exit_date": "2026-12-30",
+          "entry": 124.71,
+          "exit": 123.29,
+          "pct": -1.14,
+          "reason": "SURE",
+          "pnl_1000": -11.39
+        }
+      ]
+    },
+    {
+      "ticker": "HD",
+      "trades": 13,
+      "wins": 8,
+      "win_rate": 61.5,
+      "avg_pct": 0.92,
+      "compounded_pct": 12.19,
+      "buy_hold_pct": -14.24,
+      "details": [
+        {
+          "entry_date": "2025-12-03",
+          "exit_date": "2025-12-08",
+          "entry": 345.78,
+          "exit": 337.48,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-10",
+          "exit_date": "2025-12-11",
+          "entry": 341.42,
+          "exit": 351.66,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-08",
+          "exit_date": "2026-01-09",
+          "entry": 349.62,
+          "exit": 360.11,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-02-24",
+          "exit_date": "2026-02-25",
+          "entry": 373.85,
+          "exit": 364.88,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-08",
+          "exit_date": "2026-04-17",
+          "entry": 329.05,
+          "exit": 338.92,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-05-27",
+          "exit_date": "2026-06-01",
+          "entry": 311.13,
+          "exit": 303.66,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-06-03",
+          "exit_date": "2026-06-04",
+          "entry": 306.35,
+          "exit": 315.54,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-09",
+          "exit_date": "2026-07-16",
+          "entry": 334.05,
+          "exit": 344.07,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-28",
+          "exit_date": "2026-07-30",
+          "entry": 339.71,
+          "exit": 331.56,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-08-03",
+          "exit_date": "2026-08-04",
+          "entry": 335.33,
+          "exit": 345.39,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-08-19",
+          "exit_date": "2026-08-20",
+          "entry": 339.55,
+          "exit": 331.4,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-10-08",
+          "exit_date": "2026-10-15",
+          "entry": 293.54,
+          "exit": 302.34,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-11-23",
+          "exit_date": "2026-11-25",
+          "entry": 343.8,
+          "exit": 354.11,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        }
+      ]
+    },
+    {
+      "ticker": "LLY",
+      "trades": 28,
+      "wins": 11,
+      "win_rate": 39.3,
+      "avg_pct": -0.26,
+      "compounded_pct": -7.94,
+      "buy_hold_pct": 93.65,
+      "details": [
+        {
+          "entry_date": "2025-08-22",
+          "exit_date": "2025-08-25",
+          "entry": 706.36,
+          "exit": 689.41,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-08-26",
+          "exit_date": "2025-09-10",
+          "entry": 730.53,
+          "exit": 748.98,
+          "pct": 2.53,
+          "reason": "SURE",
+          "pnl_1000": 25.26
+        },
+        {
+          "entry_date": "2025-09-30",
+          "exit_date": "2025-10-01",
+          "entry": 757.3,
+          "exit": 780.02,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-10-22",
+          "exit_date": "2025-10-30",
+          "entry": 806.36,
+          "exit": 830.55,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2025-12-15",
+          "exit_date": "2025-12-16",
+          "entry": 1055.8,
+          "exit": 1030.46,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2025-12-18",
+          "exit_date": "2026-01-05",
+          "entry": 1050.52,
+          "exit": 1035.25,
+          "pct": -1.45,
+          "reason": "SURE",
+          "pnl_1000": -14.54
+        },
+        {
+          "entry_date": "2026-01-06",
+          "exit_date": "2026-01-07",
+          "entry": 1057.64,
+          "exit": 1089.37,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-01-12",
+          "exit_date": "2026-01-15",
+          "entry": 1074.5,
+          "exit": 1048.71,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-01-21",
+          "exit_date": "2026-01-26",
+          "entry": 1072.03,
+          "exit": 1046.3,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-02-04",
+          "exit_date": "2026-02-05",
+          "entry": 1100.46,
+          "exit": 1074.05,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-02-06",
+          "exit_date": "2026-02-09",
+          "entry": 1051.82,
+          "exit": 1083.37,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-02-23",
+          "exit_date": "2026-02-24",
+          "entry": 1053.95,
+          "exit": 1028.66,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-02-27",
+          "exit_date": "2026-03-02",
+          "entry": 1047.41,
+          "exit": 1022.27,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-01",
+          "exit_date": "2026-04-02",
+          "entry": 950.36,
+          "exit": 927.55,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-08",
+          "exit_date": "2026-04-13",
+          "entry": 949.15,
+          "exit": 926.37,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-17",
+          "exit_date": "2026-04-21",
+          "entry": 922.99,
+          "exit": 900.84,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-22",
+          "exit_date": "2026-04-24",
+          "entry": 917.47,
+          "exit": 895.45,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        },
+        {
+          "entry_date": "2026-04-30",
+          "exit_date": "2026-05-01",
+          "entry": 930.53,
+          "exit": 958.45,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-06-24",
+          "exit_date": "2026-06-26",
+          "entry": 1114.31,
+          "exit": 1147.74,
+          "pct": 3.0,
+          "reason": "HEDEF",
+          "pnl_1000": 30.0
+        },
+        {
+          "entry_date": "2026-07-17",
+          "exit_date": "2026-07-20",
+          "entry": 1176.0,
+          "exit": 1147.77,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
+        }
+      ]
+    }
+  ],
+  "claim": "Son 1 yılda 20 hissede toplam 371 işlem testedik: % 48.0 kazanma oranı, işlem başına ortalama %+0.18 (al-sat tut: %+25.19)."
+}

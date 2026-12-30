@@ -1,0 +1,90 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2026-12-22 21:51
+============================================================
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2026-12-22.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2026-12-22.png
+
+METIN ICIERIK:
+2 HAFTADA %3 GETIRI HEDEFI
+
+Hisse: $AAPL
+Giris Tarihi: 22.12.2026
+Giris Fiyati: $185.00
+Hedef Cikis: $190.55 (%3 kar)
+Cikis Tarihi: 05.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 41.99 | Sinyal: SAT
+  20G Ort: $344.51 | 50G Ort: $345.50
+  - MACD negatif yon (dusus isareti)
+  - Fiyat 20 gunluk ortalamanin altinda
+
+RISK:
+  Volatilite: %25.38
+  Maks Dusus: %-12.71
+  Risk Seviyesi: YUKSEK
+
+KUR ETKISI:
+  USD/TRY: 51.4608
+  TL Getirisi: 285.61 TL
+
+Gerekce: Gunluk tek-hisse analiz secimi. NASDAQ pozitif yonlede. Tarihsel ay/gun/donem analizine gore uygun.
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #AAPL
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2026-12-22.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2026-12-22.png
+
+METIN ICIERIK:
+TEMETTU GETIRISI: $VZ
+
+Sirket: Verizon Communications Inc.
+Temettu Getirisi: %5.84
+Guncel Fiyat: $50.37
+Yillik Temettu: $2.83/hisse
+
+$1000 YATIRIM (2 YIL):
+Hisse: 28.33 adet
+Toplam Getiri: $542.84 (%54.28)
+Cekilirse: $1,542.84
+
+VERGI (Turkiye):
+  Brut: $0.00
+  Net: $204.47
+
+SEKTOR: Iletisim Hizmetleri (12.31%)
+
+KUR ETKISI:
+  USD/TRY: 51.4608
+  TL Getirisi: 27,934.98 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
+AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2026-12.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: advanced/web_dashboard/dashboard.html
+============================================================

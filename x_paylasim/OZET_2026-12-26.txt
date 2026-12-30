@@ -1,0 +1,110 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2026-12-26 19:34
+============================================================
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2026-12-26.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2026-12-26.png
+
+METIN ICIERIK:
+2 HAFTADA %3 GETIRI HEDEFI
+
+Hisse: $PEP
+Giris Tarihi: 26.12.2026
+Giris Fiyati: $141.93
+Hedef Cikis: $144.77 (%3 kar)
+Cikis Tarihi: 09.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 58.3 | Sinyal: AL
+  20G Ort: $138.24 | 50G Ort: $137.76
+  - MACD pozitif yon (yukselis isareti)
+  - Fiyat 20 gunluk ortalamanin uzerinde
+
+RISK:
+  Volatilite: %22.36
+  Maks Dusus: %-25.22
+  Risk Seviyesi: ORTA
+
+RISK / GETIRI:
+  Stop-Loss: $139.12 (-%1.98)
+  Risk: $2.81/hisse | Odul: $2.84/hisse
+  Risk/Getiri: 1:1.01 ⚠️ ZAYIF
+
+KUR ETKISI:
+  USD/TRY: 51.6098
+  TL Getirisi: 146.57 TL
+
+Gerekce: Yuksek skorlu aday | Guclu temel gostergeler
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #PEP
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2026-12-26.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2026-12-26.png
+
+METIN ICIERIK:
+GUNLUK TEMETTU HISSESI: $GILD
+
+Sirket: Gilead Sciences
+Sektor: Saglik
+Temettu Getirisi: %2.01
+Guncel Fiyat: $163.33
+Yillik Temettu: $3.28/hisse
+
+NEDEN SECILDI:
+  Saglik sektoru kriz direcli, istikrari temettu odemeleri | Yuksek skorlu temettu adayi
+
+NEDEN IYI YATIRIM:
+  Istikrari temettu (%2.01) | Saglikli dagitim orani | Guvenli sektor
+
+$1000 YATIRIM (2 YIL):
+Hisse: 11.36 adet
+Toplam Getiri: $909.27 (%90.93)
+Cekilirse: $1,909.27
+
+GERI GETIRI SURESI:
+  Para 2.2 YILDA geri gelir
+  (Sadece temettu ile: 35.8 yil)
+  Yillik Gelir: $455.76
+
+RISK / GETIRI:
+  Stop-Loss: $155.38 (-%4.87)
+  Risk: $7.95/hisse | Odul: $6.55/hisse
+  Risk/Getiri: 1:0.82 ⚠️ ZAYIF
+
+VERGI (Turkiye):
+  Brut: $328.00
+  Net: $236.98
+
+KUR ETKISI:
+  USD/TRY: 51.6098
+  TL Getirisi: 46,927.24 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
+AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2026-12.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: data/dashboard/dashboard.html
+============================================================

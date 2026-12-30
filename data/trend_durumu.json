@@ -1,0 +1,171 @@
+{
+  "analyzed_at": "2026-12-30T23:27:52.987300",
+  "source_count": 60,
+  "trend_count": 11,
+  "top_trend": {
+    "topic": "GOOGL",
+    "kind": "HISSE",
+    "score": 128.0,
+    "mentions": 60,
+    "sources": [
+      "Google News - Kazanc",
+      "Google News - ABD Borsasi",
+      "Google News - Borsa"
+    ],
+    "sample_titles": [
+      "Borsa günü yükselişle tamamladı - TRT Haber",
+      "Borsa İstanbul'da yılbaşı işlem takvimi: Borsa İstanbul 3 gün kapalı kalacak - Cumhuriyet",
+      "31 Aralık (yarın) borsa açık mı, işlem yapılır mı? 31 Aralık 2026 Perşembe günü Borsa İstanbul tatil mi, yarım gün mü, saat kaçta açılacak? - Habertürk"
+    ],
+    "source_count": 3
+  },
+  "trends": [
+    {
+      "topic": "GOOGL",
+      "kind": "HISSE",
+      "score": 128.0,
+      "mentions": 60,
+      "sources": [
+        "Google News - Kazanc",
+        "Google News - ABD Borsasi",
+        "Google News - Borsa"
+      ],
+      "sample_titles": [
+        "Borsa günü yükselişle tamamladı - TRT Haber",
+        "Borsa İstanbul'da yılbaşı işlem takvimi: Borsa İstanbul 3 gün kapalı kalacak - Cumhuriyet",
+        "31 Aralık (yarın) borsa açık mı, işlem yapılır mı? 31 Aralık 2026 Perşembe günü Borsa İstanbul tatil mi, yarım gün mü, saat kaçta açılacak? - Habertürk"
+      ],
+      "source_count": 3
+    },
+    {
+      "topic": "KAZANC RAPORU",
+      "kind": "OLAY",
+      "score": 22.8,
+      "mentions": 19,
+      "sources": [
+        "Google News - Kazanc"
+      ],
+      "sample_titles": [
+        "Red Violet's 2027 Outlook: Identity Platform Sees Strong Revenue Growth and Customer Demand - Nasdaq",
+        "Court Orders CPR Business and Owner to Pay All Revenue to CA Customers for Falsely Advertising CPR Certificates As Accredited - Riverside County District Attorney",
+        "Missouri sports betting tax revenue falls short of first-year projections - The Missouri Times -"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "YAPAY ZEKA",
+      "kind": "OLAY",
+      "score": 10.01,
+      "mentions": 6,
+      "sources": [
+        "Google News - Kazanc",
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "U.S. stocks slide for third straight day as Wall Street rounds out final days of trading in 2026 - Pittsburgh Post-Gazette",
+        "Wall Street slumps as AI uncertainty flares - Reuters",
+        "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES - Yahoo Finance"
+      ],
+      "source_count": 2
+    },
+    {
+      "topic": "SERT DUSUS",
+      "kind": "OLAY",
+      "score": 6.63,
+      "mentions": 4,
+      "sources": [
+        "Google News - Kazanc",
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates - CNBC",
+        "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes - Investing.com",
+        "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters"
+      ],
+      "source_count": 2
+    },
+    {
+      "topic": "SERT YUKSELIS",
+      "kind": "OLAY",
+      "score": 5.2,
+      "mentions": 4,
+      "sources": [
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes - Investing.com",
+        "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES - Yahoo Finance",
+        "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "FAIZ KARARI",
+      "kind": "OLAY",
+      "score": 5.2,
+      "mentions": 4,
+      "sources": [
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes - Investing.com",
+        "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades - Eurasia Business News",
+        "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "YASAK/AMBARO",
+      "kind": "OLAY",
+      "score": 1.5,
+      "mentions": 1,
+      "sources": [
+        "Google News - Borsa"
+      ],
+      "sample_titles": [
+        "Piyasalar için sırada ne var? Analist hisse senetleri, döviz ve altın görünümünü paylaştı - Investing.com Türkiye"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "BB",
+      "kind": "HISSE",
+      "score": 1.3,
+      "mentions": 1,
+      "sources": [
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES - Yahoo Finance"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "NVDA",
+      "kind": "HISSE",
+      "score": 1.3,
+      "mentions": 1,
+      "sources": [
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES - Yahoo Finance"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "AMZN",
+      "kind": "HISSE",
+      "score": 1.2,
+      "mentions": 1,
+      "sources": [
+        "Google News - Kazanc"
+      ],
+      "sample_titles": [
+        "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue. - Barron's"
+      ],
+      "source_count": 1
+    }
+  ],
+  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa günü yükselişle tamamladı - TRT Haber\n  • Borsa İstanbul'da yılbaşı işlem takvimi: Borsa İstanbul 3 gün kapalı kalacak - Cumhuriyet\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (19 haber)\n  📰 YAPAY ZEKA (6 haber)\n  📰 SERT DUSUS (4 haber)\n\n#GOOGL #Borsa #X\n— 30.12.2026"
+}
