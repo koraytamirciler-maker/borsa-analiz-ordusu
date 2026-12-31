@@ -1,0 +1,53 @@
+name: Haftalık Eğitim + Rapor (Pazar 21:00)
+
+# Pazar 21:00 Europe/Istanbul = 18:00 UTC (kış saati UTC+3)
+# Botları haftalık eğitir: backtest + performans raporu + telefona bildirim
+on:
+  schedule:
+    - cron: "0 18 * * 0"
+  workflow_dispatch:
+
+concurrency:
+  group: borsa-ordu
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  egitim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Bağımlılıklar
+        run: pip install -r requirements.txt
+
+      - name: ntfy konusu (gizli - repoda yok)
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -n "$NTFY_TOPIC" ]; then
+            mkdir -p data
+            printf '%s' "$NTFY_TOPIC" > data/ntfy_konu.txt
+          fi
+
+      - name: Haftalık eğitim (backtest + performans raporu + bildirim)
+        env:
+          BULUT_OZET: "1"
+        run: python haftalik_gorev.py
+
+      - name: Sonuçları depoya kaydet
+        run: |
+          git config user.name "borsa-ordu-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "[haftalık] $(date -u +%Y-%m-%d) eğitim + rapor"
+          git pull --rebase origin main || true
+          git push

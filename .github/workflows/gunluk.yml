@@ -45,6 +45,11 @@ jobs:
           BULUT_OZET: "1"
         run: python x_paylasim_generator.py
 
+      - name: Haftalık düzen içeriği (takvim/karne/portföy/temettü)
+        env:
+          BULUT_OZET: "1"
+        run: python icerik_plani.py bugun
+
       - name: 21:00 özet bildirimi (ntfy)
         run: python bulut_ozet.py
 

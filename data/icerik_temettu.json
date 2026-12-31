@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-12-31T22:33:57.197237",
+  "stocks": [
+    {
+      "ticker": "VZ",
+      "price": 50.92,
+      "annual_div": 3.5,
+      "yield_pct": 6.88
+    },
+    {
+      "ticker": "T",
+      "price": 24.14,
+      "annual_div": 1.39,
+      "yield_pct": 5.76
+    },
+    {
+      "ticker": "PEP",
+      "price": 139.01,
+      "annual_div": 7.29,
+      "yield_pct": 5.24
+    },
+    {
+      "ticker": "CVX",
+      "price": 214.54,
+      "annual_div": 8.83,
+      "yield_pct": 4.12
+    },
+    {
+      "ticker": "PG",
+      "price": 172.37,
+      "annual_div": 5.38,
+      "yield_pct": 3.12
+    },
+    {
+      "ticker": "KO",
+      "price": 93.35,
+      "annual_div": 2.63,
+      "yield_pct": 2.82
+    },
+    {
+      "ticker": "JNJ",
+      "price": 256.59,
+      "annual_div": 6.62,
+      "yield_pct": 2.58
+    },
+    {
+      "ticker": "XOM",
+      "price": 162.87,
+      "annual_div": 4.16,
+      "yield_pct": 2.55
+    }
+  ]
+}

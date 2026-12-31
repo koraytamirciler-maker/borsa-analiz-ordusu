@@ -734,12 +734,13 @@ def _generate_tweet1() -> tuple[str, str, dict]:
 
     # Fallback: basit tweet
     if not tweet_text:
-        tweet_text = f"""2 HAFTADA %3 GETIRI HEDEFI
+        _pct = ((target_price / entry_price - 1) * 100) if entry_price else 0.0
+        tweet_text = f"""2 HAFTADA %{_pct:.1f} GETIRI HEDEFI
 
 Hisse: ${ticker}
 Giris Tarihi: {entry_date}
 Giris Fiyati: ${entry_price:,.2f}
-Hedef Cikis: ${target_price:,.2f} (%3 kar)
+Hedef Cikis: ${target_price:,.2f} (%{_pct:.1f} kar)
 Cikis Tarihi: {exit_date}
 
 Gerekce: {reason}

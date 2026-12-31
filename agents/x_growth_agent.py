@@ -246,6 +246,22 @@ class XGrowthAgent:
     # SECILEN HISSE ICIN TREND GIRIS CUMLESI
     # ------------------------------------------------------------------
     @staticmethod
+    def _truncate_words(text: str, limit: int = 100) -> str:
+        """Metni kelime ortasindan BOLMEZ - sinirda birakir + ... ekler.
+
+        Ornek hata oncesi: '92+ duzenli temettu od' (ortadan kesik)
+        Artik: 'Duzenli temettu odemecileri kontrol edilir...' (temiz)
+        """
+        t = " ".join((text or "").split())
+        if len(t) <= limit:
+            return t
+        cut = t[:limit]
+        # Son bosluga kadar geriye sar (kelimeyi bolme)
+        if " " in cut:
+            cut = cut.rsplit(" ", 1)[0]
+        return cut.rstrip(" ,;:-") + "..."
+
+    @staticmethod
     def _parse_stock_facts(tweet_text: str) -> Dict[str, Any]:
         """Tweet metninden GERCEK verileri cikarir (uydurma YOK)."""
         import re
@@ -308,19 +324,31 @@ class XGrowthAgent:
 
         lines = []
 
-        # --- GIRIS CUMLESI (dikkat ceken, trende bagli) ---
+        # --- GIRIS CUMLESI ---
+        # KURAL: Ayni giris cumlesi iki gun peşpeşe kullanilmez (robotluk yapmaz).
+        # Her gun farkli bir acilis doner.
+        OPENERS_STOCK = [
+            f"${ticker} bugün radarımıza girdi.",
+            f"${ticker} için bugün sinyal var.",
+            f"${ticker} — dikkat: teknik göstergeler işaret verdi.",
+            f"Günün seçimi: ${ticker}.",
+            f"${ticker} bugün gündemden sessiz yükseliyor.",
+        ]
+        OPENERS_TREND = [
+            f"Gündem ${trend_topic} iken, biz ${ticker}'ye bakıyoruz.",
+            f"${trend_topic} konuşuluyor — ama asıl fırsat ${ticker} olabilir.",
+        ]
+        day_seed = now.timetuple().tm_yday
         if trend_kind == "HISSE" and trend_topic and trend_topic != ticker:
-            lines.append(
-                f"🚨 Herkes ${trend_topic} konuşurken "
-                f"biz ${ticker}'yi radarımıza aldık."
-            )
+            opener = OPENERS_TREND[day_seed % len(OPENERS_TREND)]
         elif trend_kind == "OLAY" and trend_topic:
-            lines.append(
+            opener = (
                 f"🔥 ${ticker} günü ${trend_topic} fırtınasının "
                 f"içinde sessizce yükseliyor."
             )
         else:
-            lines.append(f"📡 Günün radarındaki hisse: ${ticker}")
+            opener = OPENERS_STOCK[day_seed % len(OPENERS_STOCK)]
+        lines.append(opener)
 
         company = facts.get("company", "")
         if company:
@@ -333,9 +361,17 @@ class XGrowthAgent:
             entry = facts.get("entry")
             target = facts.get("target")
             if entry and target:
+                # Gercek yuzde: metin grafige uymak zorunda
+                try:
+                    e = float(entry.replace(",", ""))
+                    t = float(target.replace(",", ""))
+                    pct = (t / e - 1) * 100 if e else 0.0
+                    pct_str = f"%{pct:.1f}"
+                except (ValueError, ZeroDivisionError):
+                    pct_str = "%?"
                 lines.append(
                     f"📌 Giriş: ${entry} → Hedef: ${target} "
-                    f"(%3 kar, 2 hafta)"
+                    f"({pct_str} kar, 2 hafta)"
                 )
             rsi = facts.get("rsi")
             signal = facts.get("signal")
@@ -343,7 +379,7 @@ class XGrowthAgent:
                 lines.append(f"📌 Teknik: RSI {rsi} ({signal})")
             reason = facts.get("reason") or facts.get("why")
             if reason:
-                lines.append(f"📌 Neden: {reason[:100]}")
+                lines.append(f"📌 Neden: {self._truncate_words(reason, 100)}")
             stop = facts.get("stop")
             if stop:
                 lines.append(
@@ -359,7 +395,9 @@ class XGrowthAgent:
                 )
             reason = facts.get("why") or facts.get("reason")
             if reason:
-                lines.append(f"📌 Neden seçildi: {reason[:100]}")
+                lines.append(
+                    f"📌 Neden seçildi: {self._truncate_words(reason, 100)}"
+                )
             payback = facts.get("payback")
             if payback:
                 lines.append(

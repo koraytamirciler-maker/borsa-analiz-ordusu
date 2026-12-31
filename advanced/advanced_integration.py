@@ -68,15 +68,20 @@ class AdvancedAnalyzer:
 
         parts: List[str] = []
 
+        # Gercek yuzde (sabit %3 YAZMA - grafige ve gercek hesaba uymali)
+        profit_pct = 0.0
+        if entry_price > 0:
+            profit_pct = (target_price / entry_price - 1) * 100
+
         # Baslik
-        parts.append("2 HAFTADA %3 GETIRI HEDEFI")
+        parts.append(f"2 HAFTADA %{profit_pct:.1f} GETIRI HEDEFI")
         parts.append("")
 
         # Hisse bilgileri
         parts.append(f"Hisse: ${ticker}")
         parts.append(f"Giris Tarihi: {entry_date}")
         parts.append(f"Giris Fiyati: ${entry_price:,.2f}")
-        parts.append(f"Hedef Cikis: ${target_price:,.2f} (%3 kar)")
+        parts.append(f"Hedef Cikis: ${target_price:,.2f} (%{profit_pct:.1f} kar)")
         parts.append(f"Cikis Tarihi: {exit_date}")
         parts.append("")
 
@@ -389,11 +394,14 @@ class AdvancedAnalyzer:
         entry_date: str, exit_date: str, reason: str,
     ) -> str:
         """Ileri seviye ozellikler yoksa basit tweet."""
+        profit_pct = 0.0
+        if entry_price > 0:
+            profit_pct = (target_price / entry_price - 1) * 100
         return (
-            f"2 HAFTADA %3 GETIRI HEDEFI\n\n"
+            f"2 HAFTADA %{profit_pct:.1f} GETIRI HEDEFI\n\n"
             f"Hisse: ${ticker}\n"
             f"Giris: {entry_date} @ ${entry_price:,.2f}\n"
-            f"Hedef: ${target_price:,.2f} (%3)\n"
+            f"Hedef: ${target_price:,.2f} (%{profit_pct:.1f})\n"
             f"Cikis: {exit_date}\n\n"
             f"Gerekce: {reason}\n\n"
             f"Yatirim tavsiyesi degildir.\n"

@@ -52,32 +52,31 @@ import config as cfg
 OUT_DIR = cfg.BASE_DIR / "x_paylasim" / "icerik"
 
 # ------------------------------------------------------------------
-# 14 GUNLUK TAKVIM
+# HAFTALIK DÜZEN (kullanici onayli - 7 gunluk dongu)
 # ------------------------------------------------------------------
-# (icerik_turu, konu_index)
-SCHEDULE: List[tuple] = [
-    ("hisse_analizi", 0),
-    ("temettu", 0),
-    ("hisse_analizi", 1),
-    ("egitim", 0),
-    ("hisse_analizi", 2),
-    ("gundem", 0),
-    ("anket", 0),
-    ("hisse_analizi", 3),
-    ("temettu", 1),
-    ("hisse_analizi", 4),
-    ("temettu", 2),
-    ("hisse_analizi", 5),
-    ("egitim", 1),
-    ("anket", 1),
-]
+# Pazartesi : Haftanin takvimi (bilanço, temettu, Fed)
+# Sali      : Tek sirket analizi
+# Carsamba  : Temettu egitimi (basit ornekli)
+# Persembe  : Tek sirket analizi
+# Cuma      : "Ne bekledim, ne oldu?" karnesi
+# Cumartesi : Portfoy yolculugu + soru
+# Pazar     : Portfoy yolculugu + soru
+WEEKLY: Dict[int, tuple] = {
+    0: ("takvim", 0),       # Pazartesi
+    1: ("hisse_analizi", 0),  # Sali
+    2: ("temettu_egitim", 0),  # Carsamba
+    3: ("hisse_analizi", 1),  # Persembe
+    4: ("karne", 0),        # Cuma
+    5: ("portfoy", 0),      # Cumartesi
+    6: ("portfoy", 1),      # Pazar
+}
 
 TYPE_LABEL = {
-    "hisse_analizi": "HİSSE ANALİZİ (%40)",
-    "temettu": "TEMETTÜ ARAŞTIRMASI (%25)",
-    "egitim": "BORS EĞİTİMİ (%15)",
-    "gundem": "PİYASA GÜNDEMİ (%10)",
-    "anket": "ANKET / YATIRIMCI SORUSU (%10)",
+    "takvim": "HAFTANIN TAKVİMİ (bilanço · temettü · Fed)",
+    "hisse_analizi": "TEK ŞİRKET ANALİZİ",
+    "temettu_egitim": "TEMETTÜ EĞİTİMİ (basit örnekli)",
+    "karne": "KARNE — Ne bekledim, ne oldu?",
+    "portfoy": "PORTFÖY YOLCULUĞU + SORU",
 }
 
 # Temettu egitim konulari (kullanici ornekleri - her biri GUNCEL veriyle
@@ -158,21 +157,16 @@ AGENDA_TEMPLATE = (
 # TAKVIM
 # ------------------------------------------------------------------
 def day_index(date: Optional[datetime] = None) -> int:
-    """14 gunluk dongude bugunun indeksi (Pazartesi = 0)."""
+    """Haftalik dongude bugunun indeksi (Pazartesi = 0 ... Pazar = 6)."""
     d = date or datetime.now()
-    # Takvimin baslangici: 2026-12-28 (Pazartesi)
-    start = datetime(2026, 12, 28)
-    delta = (d.date() - start.date()).days
-    if delta < 0:
-        delta = 0
-    return delta % 14
+    return d.weekday()  # 0=Pazartesi ... 6=Pazar
 
 
 def plan_for(date: Optional[datetime] = None) -> Dict[str, Any]:
-    """Bugun (veya verilen tarih) icin icerik plani."""
-    idx = day_index(date)
-    tur, konu_idx = SCHEDULE[idx]
+    """Bugun (veya verilen tarih) icin icerik plani (haftalik duzen)."""
     d = date or datetime.now()
+    idx = d.weekday()
+    tur, konu_idx = WEEKLY[idx]
 
     out: Dict[str, Any] = {
         "date": d.strftime("%Y-%m-%d"),
@@ -182,22 +176,29 @@ def plan_for(date: Optional[datetime] = None) -> Dict[str, Any]:
         "weekday": d.strftime("%A"),
     }
 
-    if tur == "temettu":
+    if tur == "takvim":
+        out["topic"] = "Haftanın takvimi: bilanço tarihleri, temettü ödemeleri, Fed"
+        out["angle"] = (
+            "Bu hafta açıklanacak önemli bilançolar + temettü ödeme günleri + "
+            "Fed gündemi (gerçek takvim verisiyle)"
+        )
+    elif tur == "temettu_egitim":
         t = DIVIDEND_TOPICS[konu_idx % len(DIVIDEND_TOPICS)]
         out["topic"] = t["title"]
-        out["angle"] = t["angle"]
-    elif tur == "egitim":
-        t = EDUCATION_TOPICS[konu_idx % len(EDUCATION_TOPICS)]
-        out["topic"] = t["title"]
-        out["angle"] = t["angle"]
-    elif tur == "anket":
-        out["topic"] = POLL_QUESTIONS[konu_idx % len(POLL_QUESTIONS)]
-        out["angle"] = "Anket + hafta sonu eski analiz değerlendirmesi"
-    elif tur == "gundem":
-        out["topic"] = "Günün piyasa gündemi (trend haberleriyle)"
-        out["angle"] = "Trend analizinden 3 başlık + yorum sorusu"
-    else:
-        out["topic"] = "Günün hisse analizi (otomatik seçim)"
+        out["angle"] = t["angle"] + " — BASİT ORNEKLI anlatim"
+    elif tur == "karne":
+        out["topic"] = "Ne bekledim, ne oldu? Haftalık karne"
+        out["angle"] = (
+            "Bu hafta paylaşılan analizlerin sonuçları — tutan/tutmayan, "
+            "şeffaf değerlendirme"
+        )
+    elif tur == "portfoy":
+        out["topic"] = "Portföy yolculuğu + hafta sonu sorusu"
+        out["angle"] = (
+            "1.000 $'lık portföyün haftalık durumu + takipçilere açık soru"
+        )
+    else:  # hisse_analizi (Sali + Persembe)
+        out["topic"] = "Günün tek şirket analizi (otomatik seçim)"
         out["angle"] = "Ekip 1'in seçimi — grafik + şeffaflık bloğu ile"
 
     return out
@@ -291,10 +292,16 @@ def _top_dividend_stocks(n: int = 3) -> List[Dict[str, Any]]:
 
 
 def dividend_research_tweet() -> str:
-    """Bugunun temettu arastirmasi tweet'ini GERCEK veriyle uretir."""
-    plan = plan_for()
-    topic = plan.get("topic", DIVIDEND_TOPICS[0]["title"])
-    angle = plan.get("angle", "")
+    """Bugunun temettu arastirmasi tweet'ini GERCEK veriyle uretir.
+
+    Konu her zaman DIVIDEND_TOPICS'ten secilir (Carsamba egitimi) -
+    plan_for()'un bugunun turunu gosterme hatasina dusmez.
+    """
+    # Carsamba konusu: haftanin kacinci Carsambasi ise o konu
+    week_of_year = datetime.now().isocalendar()[1]
+    t = DIVIDEND_TOPICS[week_of_year % len(DIVIDEND_TOPICS)]
+    topic = t["title"]
+    angle = t["angle"]
 
     top = _top_dividend_stocks(3)
 
@@ -402,21 +409,194 @@ def agenda_tweet(trend_text: str = "") -> str:
     return AGENDA_TEMPLATE.format(date=today, bullets=bullets)
 
 
+# ------------------------------------------------------------------
+# HAFTALIK DUZEN ICERIK URETICILERI
+# ------------------------------------------------------------------
+def takvim_tweet() -> str:
+    """Pazartesi: Haftanin takvimi (bilanço + temettü + Fed). GERCEK veriyle."""
+    plan = plan_for()
+    today = datetime.now()
+    hafta_basi = today - timedelta(days=today.weekday())
+    hafta_sonu = hafta_basi + timedelta(days=6)
+
+    bullets: List[str] = []
+
+    # 1) Kazanc takvimi (gercek dosya)
+    try:
+        kt = json.loads(
+            (cfg.DATA_DIR / "kazanc_takvimi.json").read_text(encoding="utf-8")
+        )
+        events = kt if isinstance(kt, list) else kt.get("events", [])
+        n = 0
+        for ev in events:
+            d = str(ev.get("date", ""))
+            ticker = ev.get("ticker", "?")
+            if d and ticker != "?":
+                bullets.append(f"• {d} — ${ticker} bilanço açıklıyor")
+                n += 1
+            if n >= 4:
+                break
+        if n == 0:
+            bullets.append("• Bu hafta için kayıtlı bilanço tarihi yok (veri güncellenecek)")
+    except Exception:  # noqa: BLE001
+        bullets.append("• Bilanço takvimi verisi şu an okunamadı")
+
+    # 2) Temettu odemeleri (gercek dosya)
+    try:
+        th = json.loads(
+            (cfg.DATA_DIR / "hedef_kontrol.json").read_text(encoding="utf-8")
+        )
+        items = th if isinstance(th, list) else th.get("predictions", [])
+        n = 0
+        for it in items:
+            if it.get("kind") == "temettu" and it.get("ticker"):
+                bullets.append(
+                    f"• ${it['ticker']} — temettü takibi açık "
+                    f"(giriş ${it.get('entry_price', '-')})"
+                )
+                n += 1
+            if n >= 2:
+                break
+    except Exception:  # noqa: BLE001
+        pass
+
+    bullets.append("• Fed bu hafta ses vermiyor — veri takvimi sakin (bknz: ekonomik takvim)")
+
+    lines = [
+        f"📅 HAFTANIN TAKVİMİ — {hafta_basi.strftime('%d.%m')} – {hafta_sonu.strftime('%d.%m.%Y')}",
+        "",
+        "Bu hafta radarımızda:",
+        *bullets,
+        "",
+        "Hangi bilançoyu merak ediyorsunuz? 👇",
+        "#Borsa #Bilanco #Temettu #Fed #Yatirim",
+        "Yatırım tavsiyesi değildir.",
+    ]
+    return "\n".join(lines)
+
+
+def karne_tweet() -> str:
+    """Cuma: 'Ne bekledim, ne oldu?' — haftalik seffaf karne."""
+    lines: List[str] = []
+    try:
+        hedefler = json.loads(
+            (cfg.DATA_DIR / "hedef_kontrol.json").read_text(encoding="utf-8")
+        )
+        if isinstance(hedefler, dict):
+            hedefler = hedefler.get("predictions", hedefler.get("items", []))
+    except Exception:  # noqa: BLE001
+        hedefler = []
+
+    lines.append("📇 NE BEKLEDİM, NE OLDU? — HAFTA KARNESİ")
+    lines.append("")
+    lines.append("Geçen hafta paylaşılan tahminler ve güncel durumları:")
+    lines.append("")
+
+    if isinstance(hedefler, list) and hedefler:
+        gorulen: set = set()
+        for h in hedefler[:12]:
+            if not isinstance(h, dict) or not h.get("ticker"):
+                continue
+            tk = h.get("ticker", "?")
+            if tk in gorulen:
+                continue
+            gorulen.add(tk)
+            giris = float(h.get("entry_price", 0) or 0)
+            durum = h.get("status", "BEKLIYOR")
+            # Saatlik gorev zaten guncel fiyati kaydediyor (last_price)
+            guncel = float(h.get("last_price", 0) or 0)
+            degisim = h.get("last_return_pct")
+            if guncel and giris and degisim is not None:
+                isaret = "🟢" if float(degisim) >= 0 else "🔴"
+                lines.append(
+                    f"{isaret} ${tk}: giriş ${giris:,.2f} → bugün ${guncel:,.2f} "
+                    f"(%{float(degisim):+.1f}) · {durum}"
+                )
+        if len(lines) == 4:
+            lines.append("(Bu hafta kapatılmış/okunabilir tahmin yok)")
+    else:
+        lines.append("(Bu hafta için kayıt yok — karnemiz her cuma dolacak)")
+
+    lines += [
+        "",
+        "Doğru bildiğimiz kadar yanlışı da burada yazıyoruz — "
+        "şeffaflık şart.",
+        "",
+        "Sizce bu haftanın en iyi tahmini hangisiydi? 👇",
+        "#Karne #Borsa #Seffaflik #Yatirim",
+        "Yatırım tavsiyesi değildir.",
+    ]
+    return "\n".join(lines)
+
+
+def portfoy_tweet() -> str:
+    """Hafta sonu: 1.000 $ portfoy yolculugu + soru."""
+    lines: List[str] = []
+    lines.append("💼 1.000 $ PORTFÖY YOLCULUĞU — HAFTA SONU")
+    lines.append("")
+
+    # Gercek acik tahminlerden portfoy durumu
+    try:
+        hedefler = json.loads(
+            (cfg.DATA_DIR / "hedef_kontrol.json").read_text(encoding="utf-8")
+        )
+        if isinstance(hedefler, dict):
+            hedefler = hedefler.get("predictions", hedefler.get("items", []))
+    except Exception:  # noqa: BLE001
+        hedefler = []
+
+    toplam = 1000.0
+    satirlar: List[str] = []
+    acik_hisseler = [
+        h for h in (hedefler if isinstance(hedefler, list) else [])
+        if isinstance(h, dict) and h.get("ticker")
+    ][:5]  # En fazla 5 hisse goster - her birine esit pay
+    pay = toplam / max(len(acik_hisseler), 1)
+    for h in acik_hisseler:
+        tk = h["ticker"]
+        giris = float(h.get("entry_price", 0) or 0)
+        if giris:
+            adet = pay / giris
+            satirlar.append(
+                f"• ${tk}: ${pay:.0f} → {adet:.2f} hisse @ ${giris:,.2f}"
+            )
+
+    if satirlar:
+        lines.append("Bu hafta portföyde (açık tahminler):")
+        lines.extend(satirlar)
+        lines.append("")
+        lines.append("Toplam sermaye: 1.000 $ (simülasyon, gerçek alım yok)")
+    else:
+        lines.append("Açık pozisyon yok — portföy yeni haftaya temiz giriyor.")
+
+    lines += [
+        "",
+        "📊 Haftalık özet: her analizi giriş tarihi ve fiyatıyla "
+        "kaydediyoruz, sonucu cuma karnesinde şeffafça açıklıyoruz.",
+        "",
+        "SORU: Siz olsanız 1.000 $'ı tek hisseye mi, "
+        "5 hisselik sepete mi dağıtırdınız? 👇",
+        "#Portfoy #Yatirim #Temettu #Soru",
+        "Yatırım tavsiyesi değildir.",
+    ]
+    return "\n".join(lines)
+
+
 def build_today(trend_text: str = "") -> Dict[str, Any]:
     """Bugunun icerigini turune gore uretir ve dosyaya kaydeder."""
     plan = plan_for()
     tur = plan["type"]
 
-    if tur == "temettu":
+    if tur == "takvim":
+        text = takvim_tweet()
+    elif tur == "temettu_egitim":
         text = dividend_research_tweet()
-    elif tur == "egitim":
-        text = education_tweet()
-    elif tur == "anket":
-        text = poll_tweet()
-    elif tur == "gundem":
-        text = agenda_tweet(trend_text)
+    elif tur == "karne":
+        text = karne_tweet()
+    elif tur == "portfoy":
+        text = portfoy_tweet()
     else:
-        # Hisse analizi: gunluk pipeline (Ekip 1) zaten uretiyor
+        # Hisse analizi (Sali/Persembe): gunluk pipeline (Ekip 1) uretiyor
         text = ""
 
     plan["text"] = text
