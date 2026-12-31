@@ -1,0 +1,56 @@
+name: Bunu Paylaş Bildirimleri (09:00 · 16:30 · 21:30)
+
+# Sabit saat pencereleri (Europe/Istanbul = UTC+3 kış):
+#   09:00 İST = 06:00 UTC -> haftalık plan metni (plan günleri)
+#   16:30 İST = 13:30 UTC -> temettü tweet'i (dün akşamki)
+#   21:30 İST = 18:30 UTC -> günün taze borsa analizi
+# Kullanıcı sadece kopyala-yapıştır yapar; düzenleme gerekmez.
+on:
+  schedule:
+    - cron: "0 6 * * *"
+    - cron: "30 13 * * *"
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: borsa-ordu
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  paylas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Bağımlılıklar
+        run: pip install -r requirements.txt
+
+      - name: ntfy konusu (gizli - repoda yok)
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -n "$NTFY_TOPIC" ]; then
+            mkdir -p data
+            printf '%s' "$NTFY_TOPIC" > data/ntfy_konu.txt
+          fi
+
+      - name: Saati belirle (06:00=09 İST, 13:30=16 İST, 18:30=21 İST)
+        id: slot
+        run: |
+          case "$(date -u +%H%M)" in
+            0600) echo "deger=09" >> "$GITHUB_OUTPUT" ;;
+            1330) echo "deger=16" >> "$GITHUB_OUTPUT" ;;
+            *)    echo "deger=21" >> "$GITHUB_OUTPUT" ;;
+          esac
+
+      - name: "BUNU PAYLAŞ bildirimi (hazır metin + grafik)"
+        run: python paylas_bildirimi.py ${{ steps.slot.outputs.deger }}

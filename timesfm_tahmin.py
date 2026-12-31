@@ -166,6 +166,119 @@ def _dosyayi_oku() -> List[Dict[str, Any]]:
         return []
 
 
+def _sonuc_satiri(k: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    """Tek tahmini gercek fiyatla karsilastirir (kayitli sonuc)."""
+    tk = k.get("ticker", "?")
+    tahmin_yuzde = float(k.get("forecast_pct", 0) or 0)
+    baslangic = float(k.get("last_price", 0) or 0)
+    if not baslangic:
+        return None
+    try:
+        gercek = _gercek_fiyatlar(tk)[-1]
+    except Exception:  # noqa: BLE001
+        return None
+    gercek_yuzde = (gercek / baslangic - 1) * 100
+    if tahmin_yuzde > 0.05:
+        tuttu: Optional[bool] = gercek_yuzde > 0.05
+    elif tahmin_yuzde < -0.05:
+        tuttu = gercek_yuzde < -0.05
+    else:
+        tuttu = None  # yon tahmini yok - sayilmaz
+    return {
+        "forecast_date": k.get("date", ""),
+        "ticker": tk,
+        "forecast_pct": tahmin_yuzde,
+        "actual_pct": round(gercek_yuzde, 2),
+        "last_price_now": round(gercek, 4),
+        "correct": tuttu,
+    }
+
+
+def _sonuclari_kaydet(sonuclar: List[Dict[str, Any]]) -> None:
+    """Gunluk karsilastirma sonuclarini biriktirir (gelistirme dongusu)."""
+    path = cfg.DATA_DIR / "timesfm_takip.json"
+    try:
+        mevcut = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(mevcut, list):
+            mevcut = []
+    except Exception:  # noqa: BLE001
+        mevcut = []
+    gorulen = {(s.get("forecast_date"), s.get("ticker")) for s in mevcut}
+    for s in sonuclar:
+        key = (s.get("forecast_date"), s.get("ticker"))
+        if key not in gorulen:
+            mevcut.append(s)
+            gorulen.add(key)
+    path.write_text(
+        json.dumps(mevcut[-400:], ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+
+def basari_orani() -> tuple:
+    """(dogru_sayisi, toplam_sayisi) - yon tahminlerinde."""
+    path = cfg.DATA_DIR / "timesfm_takip.json"
+    try:
+        veri = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return (0, 0)
+    degerlendirilen = [v for v in veri if v.get("correct") is not None]
+    dogru = sum(1 for v in degerlendirilen if v["correct"])
+    return (dogru, len(degerlendirilen))
+
+
+def gunluk_satiri() -> str:
+    """HER GUN icin: 1+ gun onceki tahminleri karsilastirir, kaydeder
+    ve dogruluk oranini ekler (gelistirme dongusu - "ne dedi, oldu mu")."""
+    kayitlar = _dosyayi_oku()
+    if not kayitlar:
+        return ""
+
+    bugun = datetime.now()
+    aday: List[Dict[str, Any]] = []
+    for k in kayitlar:
+        try:
+            tarih = datetime.strptime(k.get("date", ""), "%Y-%m-%d")
+        except ValueError:
+            continue
+        gecen = (bugun - tarih).days
+        if 1 <= gecen <= 30:
+            aday.append(k)
+    if not aday:
+        return ""
+
+    sonuclar: List[Dict[str, Any]] = []
+    for k in aday:
+        s = _sonuc_satiri(k)
+        if s:
+            sonuclar.append(s)
+    if not sonuclar:
+        return ""
+
+    _sonuclari_kaydet(sonuclar)
+    dogru, toplam = basari_orani()
+
+    satirlar: List[str] = []
+    for s in sonuclar[-3:]:
+        isaret = "✅" if s["correct"] else (
+            "❌" if s["correct"] is False else "➖")
+        satirlar.append(
+            f"{isaret} ${s['ticker']}: TimesFM %{s['forecast_pct']:+.1f} "
+            f"demişti → gerçekleşen %{s['actual_pct']:+.1f}"
+        )
+    basari = (
+        f"📈 Doğruluk: %{round(dogru / toplam * 100)} "
+        f"({dogru}/{toplam} yön tahmini)"
+        if toplam else ""
+    )
+    return (
+        "🤖 TIMESFM GÜNLÜK TAKİBİ (Google açık kaynak model):\n"
+        + "\n".join(satirlar)
+        + (f"\n{basari}" if basari else "")
+        + "\nNot: Tahmin kesinlik değildir — geliştirme için ölçüyoruz."
+    )
+
+
 def karne_satiri() -> str:
     """Cuma karnesi icin TimesFM takip satiri (Turkce).
 
@@ -262,6 +375,9 @@ if __name__ == "__main__":
     if "--karne" in sys.argv:
         satir = karne_satiri()
         print(satir if satir else "(takip edilecek kayitli tahmin yok)")
+    elif "--takip" in sys.argv:
+        satir = gunluk_satiri()
+        print(satir if satir else "(karsilastirilacak eski tahmin yok)")
     else:
         tickerler = _acik_hisseler()
         if not tickerler:
@@ -270,3 +386,7 @@ if __name__ == "__main__":
         print(f"TimesFM tahmini ({len(tickerler)} hisse, {HORIZON} gün):")
         sonuclar = tahmin_et_ve_kaydet(tickerler)
         print(f"Kayıt: {DOSYA.name} ({len(sonuclar)} tahmin)")
+        # Gunluk karsilastirma + gelistirme istatistigi (her gun)
+        takip = gunluk_satiri()
+        if takip:
+            print("\n" + takip)

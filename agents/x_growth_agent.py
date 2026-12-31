@@ -339,15 +339,37 @@ class XGrowthAgent:
             f"${trend_topic} konuşuluyor — ama asıl fırsat ${ticker} olabilir.",
         ]
         day_seed = now.timetuple().tm_yday
+        # Once gunun TAZE trend kanca paketini dene (populer kaynak
+        # taramasi + 30 gunluk tekrar hafizasi - trend_yazi_ajan)
+        opener: Optional[str] = None
+        try:
+            from trend_yazi_ajan import bugunun_paketi, kanca_kaydet
+
+            paket = bugunun_paketi()
+            if paket:
+                kancalar = paket.get("kancalar") or {}
+                if trend_kind == "HISSE" and trend_topic and \
+                        trend_topic != ticker:
+                    adaylar = kancalar.get("trend") or []
+                elif trend_kind == "OLAY" and trend_topic:
+                    adaylar = []
+                else:
+                    adaylar = kancalar.get("stok") or []
+                if adaylar:
+                    opener = adaylar[day_seed % len(adaylar)]
+                    kanca_kaydet(opener)   # 30 gun tekrar hafizasina yaz
+        except Exception:  # noqa: BLE001
+            opener = None
+
         if trend_kind == "HISSE" and trend_topic and trend_topic != ticker:
-            opener = OPENERS_TREND[day_seed % len(OPENERS_TREND)]
+            opener = opener or OPENERS_TREND[day_seed % len(OPENERS_TREND)]
         elif trend_kind == "OLAY" and trend_topic:
             opener = (
                 f"🔥 ${ticker} günü ${trend_topic} fırtınasının "
                 f"içinde sessizce yükseliyor."
             )
         else:
-            opener = OPENERS_STOCK[day_seed % len(OPENERS_STOCK)]
+            opener = opener or OPENERS_STOCK[day_seed % len(OPENERS_STOCK)]
         lines.append(opener)
 
         company = facts.get("company", "")

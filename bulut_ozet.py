@@ -175,36 +175,31 @@ def build_message() -> tuple[str, str]:
                     bas = bas[:80].rsplit(" ", 1)[0] + "…"
                 parts.append(f"• [{kat}] {bas}")
             parts.append(
-                "💡 Hazır fikirler ve tam rapor: yarın 09:00 "
+                "💡 Hazır fikirler ve tam rapor: 11:00 "
                 "bildiriminde gelecek."
             )
     except Exception:  # noqa: BLE001
         pass
 
-    # ---------- 3) HAZIR (kopyala-yapistir) ----------
-    parts.append("")
-    parts.append("—— HAZIR TWEET (kopyala-yapıştır) ——")
+    # ---------- 2d) TIMESFM GUNLUK TAKIP (Google acik kaynak) ----------
+    try:
+        from timesfm_tahmin import gunluk_satiri
 
-    if icerik and not t1:
-        # Haftalik duzen gunu: tek icerik metni yeterli
-        metin = _temiz_tweet(icerik)
-        # Baslik satirlarini cikar (dosya basligi = ==== satiri)
-        metin = re.sub(r"^.*\n={10,}\n", "", metin).strip()
-        parts.append(metin)
-        if icerik_dosya:
-            grafik = icerik_dosya.parent / (
-                icerik_dosya.name.replace("icerik_", "grafik_").replace(".txt", ".png")
-            )
-            if grafik.exists():
-                parts.append(f"\n📎 Grafik: {grafik.name}")
-    else:
-        if t1:
-            parts.append("📋 1. TWEET (borsa):")
-            parts.append(_temiz_tweet(t1))
+        tfm = gunluk_satiri()
+        if tfm:
             parts.append("")
-        if t2:
-            parts.append("📋 2. TWEET (temettü):")
-            parts.append(_temiz_tweet(t2))
+            parts.append(tfm)
+    except Exception:  # noqa: BLE001
+        pass
+
+    # ---------- 3) PAYLASIM TAKVIMI (metinler BUNU PAYLAS bildirimlerinde) ----------
+    parts.append("")
+    parts.append("—— 📌 PAYLAŞIM TAKVİMİ (hepsi hazır gelir) ——")
+    parts.append("• 09:00 → ✅ BUNU PAYLAŞ: haftalık plan metni (plan günleri)")
+    parts.append("• 16:30 → ✅ BUNU PAYLAŞ: temettü tweet'i + grafik")
+    parts.append("• 21:30 → ✅ BUNU PAYLAŞ: günün taze analizi + grafik")
+    if icerik_dosya:
+        parts.append(f"📄 Bugün üretildi: {icerik_dosya.name}")
 
     # Grafik hatirlatmasi
     g1 = X_PAYLASIM / "tweet_1_borsa" / f"grafik_1_{today}.png"

@@ -344,8 +344,8 @@ def raporu_kaydet(metin: str) -> Path:
 def bildir(sabah: bool = False) -> bool:
     """Telefona arastirma raporu gonderir (grafikli, tam Turkce)."""
     if sabah:
-        # 09:00 paylasim penceresi disinda gonderme
-        if datetime.now().hour != 9:
+        # 11:00 yorum/etkilesim penceresi disinda gonderme
+        if datetime.now().hour != 11:
             return False
 
     from advanced.telefon_bildirim import send_push
@@ -382,9 +382,9 @@ if __name__ == "__main__":
     elif "--sabah" in sys.argv:
         ok = bildir(sabah=True)
         print(
-            "Sabah bildirimi: gönderildi"
+            "Araştırma raporu: gönderildi"
             if ok
-            else "Bu saatte gönderim yok (09:00'da tekrar dene)"
+            else "Bu saatte gönderim yok (11:00'de tekrar dene)"
         )
     else:
         metin = rapor_uret()
