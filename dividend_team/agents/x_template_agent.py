@@ -77,6 +77,10 @@ class XTemplateAgent(BaseDividendAgent):
         )
 
     def _template_stock_pick(self, pick: Dict[str, Any]) -> str:
+        fiyat = float(pick.get("current_price", pick.get("price_usd", 0)) or 0)
+        # Gercek yuzde: hedef fiyattan hesaplanir (asla sabit %3 yazilmaz)
+        hedef = fiyat * 1.03
+        kar_yuzde = (hedef / fiyat - 1) * 100 if fiyat else 0.0
         lines = [
             "═══════════════════════════════════════════",
             "💰 TEMETTU HISSE SINYALI",
@@ -86,12 +90,12 @@ class XTemplateAgent(BaseDividendAgent):
             f"Sirket: {pick.get('name', '-')}",
             f"Temettu Getirisi: %{pick.get('dividend_yield', 0)}",
             f"Temettu Buyumesi: {pick.get('dividend_growth_years', 0)} yil",
-            f"Guncel Fiyat: ${pick.get('current_price', pick.get('price_usd', 0)):,.2f}",
+            f"Guncel Fiyat: ${fiyat:,.2f}",
             f"Yillik Temettu: ${pick.get('annual_dividend', pick.get('annual_dividend_usd', 0)):,.2f} / hisse",
             "",
             "📊 $1000 ORNEK YATIRIM (2 haftalik cikis):",
-            f"  Giris Fiyati: ${pick.get('current_price', pick.get('price_usd', 0)):,.2f}",
-            f"  Hedef Cikis: ${round(pick.get('current_price', pick.get('price_usd', 0)) * 1.03, 2):,.2f} (%3 kar)",
+            f"  Giris Fiyati: ${fiyat:,.2f}",
+            f"  Hedef Cikis: ${hedef:,.2f} (%{kar_yuzde:.1f} kar)",
             f"  Cikis Tarihi: {(datetime.now().fromordinal(datetime.now().toordinal()) if False else datetime.now()).strftime('%d.%m.%Y')} -> 2 hafta sonra",
             "",
             "⚠️ Bu YTD degil, belirli tarih araligi analizidir.",

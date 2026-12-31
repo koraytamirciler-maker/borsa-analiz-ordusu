@@ -94,16 +94,18 @@ def send_push(
     tags: Any = "chart_with_upwards_trend",
     priority: int = 3,
     timeout: int = 10,
+    image: Optional[str] = None,
 ) -> bool:
     """
     Telefona bulut uzerinden bildirim gonderir.
 
     Parametreler:
     - title:    Baslik (max ~70 karakter onerilir)
-    - message:  Icerik
+    - message:  Icerik (TAM TURKCE)
     - tags:     Emoji etiketi (ntfy emoji kodu) - string VEYA liste
     - priority: 1=dusuk, 3=normal, 5=yuksek (acil)
     - timeout:  HTTP zaman asimi (saniye)
+    - image:    Grafik dosyasi yolu (png/jpg) - bildirime ek olarak gonderilir
 
     Donen: True = gonderildi, False = basarisiz
     """
@@ -120,20 +122,44 @@ def send_push(
     if isinstance(tags, (list, tuple)):
         tags = ",".join(str(t) for t in tags if t)
 
-    # ntfy HTTP basliklari (UTF-8)
-    headers = {
-        "Title": title.encode("utf-8"),
-        "Tags": tags.encode("ascii", "ignore") or b"chart_with_upwards_trend",
-        "Priority": str(priority).encode("ascii"),
-        "Content-Type": "text/plain; charset=utf-8",
-    }
+    # --- GRAFIK EKLI bildirim: govde = resim, metin query parametresi ---
+    img_path = Path(image) if image else None
+    if img_path is not None and img_path.exists():
+        import mimetypes
+        from urllib.parse import quote
 
-    req = urllib.request.Request(
-        url,
-        data=message.encode("utf-8"),
-        headers=headers,
-        method="POST",
-    )
+        q = (
+            f"?title={quote(title)}"
+            f"&message={quote(message)}"
+            f"&tags={quote(str(tags))}"
+            f"&priority={priority}"
+        )
+        headers = {
+            "Filename": img_path.name.encode("utf-8"),
+            "Content-Type": (
+                mimetypes.guess_type(img_path.name)[0] or "image/png"
+            ).encode("ascii"),
+        }
+        req = urllib.request.Request(
+            url + q,
+            data=img_path.read_bytes(),
+            headers=headers,
+            method="POST",
+        )
+    else:
+        # --- Duz metin bildirimi ---
+        headers = {
+            "Title": title.encode("utf-8"),
+            "Tags": tags.encode("ascii", "ignore") or b"chart_with_upwards_trend",
+            "Priority": str(priority).encode("ascii"),
+            "Content-Type": "text/plain; charset=utf-8",
+        }
+        req = urllib.request.Request(
+            url,
+            data=message.encode("utf-8"),
+            headers=headers,
+            method="POST",
+        )
 
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:

@@ -296,7 +296,7 @@ def _send_phone_push(target_results: dict, realization_results: dict,
 
     parts.append("2 paylaşım hazır → x_paylasim/ klasörü")
 
-    baslik = "Borsa Ajan Sistemi - Günlik Rapor"
+    baslik = "Borsa Ajan Sistemi - Günlük Rapor"
     metin = "\n".join(parts)
 
     ok = send_push(

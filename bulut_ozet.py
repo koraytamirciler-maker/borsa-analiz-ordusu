@@ -147,6 +147,40 @@ def build_message() -> tuple[str, str]:
         parts.append("")
         parts.append(plan_satir)
 
+    # ---------- 2b) X ZAMAN PLANI (hangi saatte ne yapilacak) ----------
+    try:
+        from x_zaman_plani import build_kisa_hatirlatma
+
+        _, x_plan = build_kisa_hatirlatma()
+        if x_plan:
+            parts.append("")
+            parts.append("—— X PLANI (bugün ne, hangi saatte) ——")
+            parts.append(x_plan)
+    except Exception:  # noqa: BLE001
+        pass
+
+    # ---------- 2c) ARAŞTIRMA (gunun konulari + hazir fikir) ----------
+    try:
+        from icerik_aramaci import haberleri_topla, gunun_konulari, \
+            KATEGORI_TR
+
+        konular = gunun_konulari(haberleri_topla(), limit=3)
+        if konular:
+            parts.append("")
+            parts.append("—— 🔍 ARAŞTIRMA (günün konuları) ——")
+            for k in konular:
+                kat = KATEGORI_TR.get(k.get("kategori", "genel"), "PİYASA")
+                bas = k["title"]
+                if len(bas) > 80:
+                    bas = bas[:80].rsplit(" ", 1)[0] + "…"
+                parts.append(f"• [{kat}] {bas}")
+            parts.append(
+                "💡 Hazır fikirler ve tam rapor: yarın 09:00 "
+                "bildiriminde gelecek."
+            )
+    except Exception:  # noqa: BLE001
+        pass
+
     # ---------- 3) HAZIR (kopyala-yapistir) ----------
     parts.append("")
     parts.append("—— HAZIR TWEET (kopyala-yapıştır) ——")
@@ -194,23 +228,57 @@ def main() -> int:
 
     from advanced.telefon_bildirim import send_push, get_subscribe_url
 
+    # Bugunun grafigi (bildirime ek olarak gonderilir)
+    today = datetime.now().strftime("%Y-%m-%d")
+    gorseller = [
+        str(g)
+        for g in (
+            X_PAYLASIM / "tweet_1_borsa" / f"grafik_1_{today}.png",
+            X_PAYLASIM / "tweet_2_temettu" / f"grafik_2_{today}.png",
+        )
+        if g.exists()
+    ]
+
     # ntfy mesaj limiti ~4KB: uzun tweet metinleri tasinabilir
     if len(msg.encode("utf-8")) > 3900:
-        # ilk blogu (ozet+plan) tut, metinleri ayrica 2. bildirim olarak gonder
+        # 1. bildirim: ozet + plan + arastirma
+        # 2. bildirim: hazir tweet 1
+        # 3. bildirim: hazir tweet 2 (varsa)
         kesim = msg.find("—— HAZIR TWEET")
         ozet = msg[:kesim] if kesim > 0 else msg[:2000]
         hazir = msg[kesim:] if kesim > 0 else ""
-        ok = send_push(title, ozet, tags="bar_chart", priority=4)
+
+        ok = send_push(title, ozet, tags="bar_chart", priority=4,
+                       image=gorseller[0] if gorseller else None)
+
         if hazir:
+            # Hazir tweetleri 2. TWEET basindan bol
+            i2 = hazir.find("📋 2. TWEET")
+            t1_part = hazir[:i2] if i2 > 0 else hazir
+            t2_part = hazir[i2:] if i2 > 0 else ""
+
             ok2 = send_push(
-                f"{title} · Hazır Tweet",
-                hazir[:3900],
+                f"{title} · Hazır Tweet 1",
+                t1_part[:3900],
                 tags="clipboard",
                 priority=4,
+                image=gorseller[0] if gorseller else None,
             )
             ok = ok and ok2
+            if t2_part:
+                ok3 = send_push(
+                    f"{title} · Hazır Tweet 2",
+                    t2_part[:3900],
+                    tags="clipboard",
+                    priority=4,
+                    image=gorseller[1] if len(gorseller) > 1 else (
+                        gorseller[0] if gorseller else None
+                    ),
+                )
+                ok = ok and ok3
     else:
-        ok = send_push(title, msg, tags="bar_chart", priority=4)
+        ok = send_push(title, msg, tags="bar_chart", priority=4,
+                       image=gorseller[0] if gorseller else None)
 
     print(f"Bildirim gonderildi: {ok}")
     print(f"Abonelik: {get_subscribe_url()}")

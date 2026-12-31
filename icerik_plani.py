@@ -517,6 +517,17 @@ def karne_tweet() -> str:
     else:
         lines.append("(Bu hafta için kayıt yok — karnemiz her cuma dolacak)")
 
+    # TimesFM takibi (Google acik kaynak model - haftalik tahmin vs gercek)
+    try:
+        from timesfm_tahmin import karne_satiri
+
+        tfm_satir = karne_satiri()
+        if tfm_satir:
+            lines.append("")
+            lines.append(tfm_satir)
+    except Exception:  # noqa: BLE001
+        pass
+
     lines += [
         "",
         "Doğru bildiğimiz kadar yanlışı da burada yazıyoruz — "

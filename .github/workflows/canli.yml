@@ -42,6 +42,12 @@ jobs:
       - name: Saatlik güncelleme (fiyat/hedef/alarm/X/trend)
         run: python saatlik_guncelleme.py
 
+      - name: X zaman hatırlatması (paylaşım/yorum/RT - doğru saatte)
+        run: python x_zaman_plani.py --saatlik
+
+      - name: Sabah araştırma raporu (09:00 - hazır paylaşım fikirleri)
+        run: python icerik_aramaci.py --sabah
+
       - name: Durumu kaydet
         run: |
           git config user.name "borsa-ordu-bot"
