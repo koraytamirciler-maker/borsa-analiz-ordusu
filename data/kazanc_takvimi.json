@@ -548,5 +548,48 @@
     "earnings": null,
     "fetched_at": "2026-12-31T21:38:46",
     "checked_for_days": 30
+  },
+  "CL": {
+    "earnings": {
+      "date": "29.01.2027",
+      "days_until": 29
+    },
+    "fetched_at": "2026-12-31T19:25:27",
+    "checked_for_days": 30
+  },
+  "SO": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T19:25:28",
+    "checked_for_days": 30
+  },
+  "KMB": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T19:25:28",
+    "checked_for_days": 30
+  },
+  "WELL": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T19:26:50",
+    "checked_for_days": 30
+  },
+  "CCI": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T19:26:50",
+    "checked_for_days": 30
+  },
+  "SPG": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T19:26:51",
+    "checked_for_days": 30
+  },
+  "EXR": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T19:26:51",
+    "checked_for_days": 30
+  },
+  "PSA": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T19:26:51",
+    "checked_for_days": 30
   }
 }

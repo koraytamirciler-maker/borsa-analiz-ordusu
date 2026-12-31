@@ -1,7 +1,7 @@
 {
-  "analyzed_at": "2026-12-31T19:06:34.143157",
+  "analyzed_at": "2026-12-31T19:27:07.218418",
   "source_count": 60,
-  "trend_count": 10,
+  "trend_count": 9,
   "top_trend": {
     "topic": "GOOGL",
     "kind": "HISSE",
@@ -9,8 +9,8 @@
     "mentions": 60,
     "sources": [
       "Google News - Borsa",
-      "Google News - Kazanc",
-      "Google News - ABD Borsasi"
+      "Google News - ABD Borsasi",
+      "Google News - Kazanc"
     ],
     "sample_titles": [
       "Borsa günü yükselişle tamamladı - Anadolu Ajansı",
@@ -27,8 +27,8 @@
       "mentions": 60,
       "sources": [
         "Google News - Borsa",
-        "Google News - Kazanc",
-        "Google News - ABD Borsasi"
+        "Google News - ABD Borsasi",
+        "Google News - Kazanc"
       ],
       "sample_titles": [
         "Borsa günü yükselişle tamamladı - Anadolu Ajansı",
@@ -43,8 +43,8 @@
       "score": 32.89,
       "mentions": 21,
       "sources": [
-        "Google News - Kazanc",
-        "Google News - ABD Borsasi"
+        "Google News - ABD Borsasi",
+        "Google News - Kazanc"
       ],
       "sample_titles": [
         "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
@@ -56,12 +56,12 @@
     {
       "topic": "YAPAY ZEKA",
       "kind": "OLAY",
-      "score": 22.56,
-      "mentions": 11,
+      "score": 26.56,
+      "mentions": 13,
       "sources": [
         "Google News - Borsa",
-        "Google News - Kazanc",
-        "Google News - ABD Borsasi"
+        "Google News - ABD Borsasi",
+        "Google News - Kazanc"
       ],
       "sample_titles": [
         "PİYASAYA BAKIŞ- Borsa yılın son işlem gününü yükselişle tamamladı - Foreks.com",
@@ -86,19 +86,20 @@
       "source_count": 1
     },
     {
-      "topic": "SERT YUKSELIS",
+      "topic": "SERT DUSUS",
       "kind": "OLAY",
-      "score": 5.2,
-      "mentions": 4,
+      "score": 4.94,
+      "mentions": 3,
       "sources": [
-        "Google News - ABD Borsasi"
+        "Google News - ABD Borsasi",
+        "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
-        "What is the \"Santa Claus rally\"? - Marketplace.org",
-        "Wall Street Braces for Final Trading Day of 2026 as Oil Prices Jump 5% - TipRanks"
+        "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day - AP News",
+        "Stocks drop as AI uncertainty mounts - Reuters",
+        "All talk, no plan by city council on revenue shortfall - Vero News"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "topic": "YASAK/AMBARO",
@@ -116,19 +117,19 @@
       "source_count": 1
     },
     {
-      "topic": "SERT DUSUS",
+      "topic": "SERT YUKSELIS",
       "kind": "OLAY",
-      "score": 3.25,
-      "mentions": 2,
+      "score": 3.9,
+      "mentions": 3,
       "sources": [
-        "Google News - Kazanc",
         "Google News - ABD Borsasi"
       ],
       "sample_titles": [
-        "Stocks drop as AI uncertainty mounts - Reuters",
-        "All talk, no plan by city council on revenue shortfall - Vero News"
+        "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
+        "What is the \"Santa Claus rally\"? - Marketplace.org",
+        "Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "topic": "NIO",
@@ -140,19 +141,6 @@
       ],
       "sample_titles": [
         "Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
-      ],
-      "source_count": 1
-    },
-    {
-      "topic": "IPO",
-      "kind": "OLAY",
-      "score": 1.2,
-      "mentions": 1,
-      "sources": [
-        "Google News - Kazanc"
-      ],
-      "sample_titles": [
-        "5 Interesting Learnings from Figma at $1.5 Billion in Revenue: 43% Growth, 131% NRR, and a Stock Below Its $33 IPO Price - www.saastr.com"
       ],
       "source_count": 1
     },
@@ -170,5 +158,5 @@
       "source_count": 1
     }
   ],
-  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa günü yükselişle tamamladı - Anadolu Ajansı\n  • Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (21 haber)\n  📰 YAPAY ZEKA (11 haber)\n  📰 FAIZ KARARI (4 haber)\n\n#GOOGL #Borsa #X\n— 31.12.2026"
+  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa günü yükselişle tamamladı - Anadolu Ajansı\n  • Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (21 haber)\n  📰 YAPAY ZEKA (13 haber)\n  📰 FAIZ KARARI (4 haber)\n\n#GOOGL #Borsa #X\n— 31.12.2026"
 }

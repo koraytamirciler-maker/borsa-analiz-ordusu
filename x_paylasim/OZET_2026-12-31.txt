@@ -1,101 +1,109 @@
 ============================================================
 X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
-Tarih: 2026-12-31 21:32
+Tarih: 2026-12-31 19:19
 ============================================================
 
 ------------------------------------------------------------
 TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
 ------------------------------------------------------------
-METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2026-12-31.txt
-GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2026-12-31.png
+METIN DOSYASI:  /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/x_paylasim/tweet_1_borsa/tweet_1_2026-12-31.txt
+GRAFIK DOSYASI: /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/x_paylasim/tweet_1_borsa/grafik_1_2026-12-31.png
 
 METIN ICIERIK:
 2 HAFTADA %3 GETIRI HEDEFI
 
-Hisse: $CVX
+Hisse: $MRK
 Giris Tarihi: 31.12.2026
-Giris Fiyati: $214.54
-Hedef Cikis: $219.97 (%3 kar)
+Giris Fiyati: $136.88
+Hedef Cikis: $139.88 (%3 kar)
 Cikis Tarihi: 14.01.2027
 
 TEKNIK GOSTERGELER:
-  RSI: 54.87 | Sinyal: AL
-  20G Ort: $206.76 | 50G Ort: $212.85
+  RSI: 44.07 | Sinyal: TUT
+  20G Ort: $138.50 | 50G Ort: $141.14
   - MACD pozitif yon (yukselis isareti)
-  - Fiyat 20 gunluk ortalamanin uzerinde
+  - Fiyat 20 gunluk ortalamanin altinda
 
 RISK:
-  Volatilite: %25.68
-  Maks Dusus: %-20.81
+  Volatilite: %29.54
+  Maks Dusus: %-14.61
   Risk Seviyesi: YUKSEK
 
 RISK / GETIRI:
-  Stop-Loss: $210.17 (-%2.04)
-  Risk: $4.37/hisse | Odul: $5.43/hisse
-  Risk/Getiri: 1:1.24 👍 KABUL
+  Stop-Loss: $133.94 (-%2.15)
+  Risk: $2.94/hisse | Odul: $3.00/hisse
+  Risk/Getiri: 1:1.02 ⚠️ ZAYIF
 
 KUR ETKISI:
-  USD/TRY: 51.8320
-  TL Getirisi: 281.45 TL
+  USD/TRY: 51.8330
+  TL Getirisi: 155.50 TL
 
-Gerekce: Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Yuksek skorlu aday | Enerji fiyatlari yukselis trendinde | Guclu temel gostergeler
+Gerekce: Yuksek skorlu aday | Saglik sektoru kriz direcli, arastirma gelismeleri etkili | Guclu temel gostergeler
 
 KAZANMA ORANI: %0.0 (0/0)
 
 YTD degil, belirli tarih araligi analizi.
 Yatirim tavsiyesi degildir.
 
-#NASDAQ #Borsa #Yatirim #CVX
+#NASDAQ #Borsa #Yatirim #MRK
 
 KANIT (backtest, gerçek veri):
 📊 Son 365 günde 20 hisse, 371 işlem → işlem başına %+0.18 (kazanma %48.0)
 Al-sat tut: %+25.19 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
 Yatırım tavsiyesi değildir.
 
+ŞEFFAFLIK — bu analiz nasıl hesaplandı:
+📅 1) Analiz tarihi: 31.12.2026 · Kullanılan fiyat: $136.88 (4 kaynaklı teyitli fiyat)
+🎯 2) Hedef $139.88 = giriş $136.88 × 1.022 (%+2.2) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
+🛡 3-4) ⚠️ Risk: stop-loss $133.94 (-%2.15) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: ZAYIF
+📅 5) Değerlendirme tarihi: 14.01.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+
+Yatırım tavsiyesi değildir.
+
 ------------------------------------------------------------
 TWEET 2 (Aksam) - TEMETTU GETIRISI
 ------------------------------------------------------------
-METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2026-12-31.txt
-GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2026-12-31.png
+METIN DOSYASI:  /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/x_paylasim/tweet_2_temettu/tweet_2_2026-12-31.txt
+GRAFIK DOSYASI: /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/x_paylasim/tweet_2_temettu/grafik_2_2026-12-31.png
 
 METIN ICIERIK:
-GUNLUK TEMETTU HISSESI: $COP
+GUNLUK TEMETTU HISSESI: $AMT
 
-Sirket: ConocoPhillips
-Sektor: Enerji
-Temettu Getirisi: %2.68
-Guncel Fiyat: $139.02
-Yillik Temettu: $3.72/hisse
+Sirket: American Tower
+Sektor: Gayrimenkul
+Temettu Getirisi: %3.67
+Guncel Fiyat: $195.35
+Yillik Temettu: $7.16/hisse
 
 NEDEN SECILDI:
-  Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Enerji sirketleri istikrari nakit akisi saglar | Yuksek skorlu temettu adayi
+  Günün trend konusu 'FAIZ KARARI' bu sektörü hareketlendiriyor | Gayrimenkul sektörü güçlü (XLRE %+1.1, momentum %-2.0) — günün ilk 3 sektöründe | REIT'ler yasal olarak temettu odemek zorunda | Yuksek skorlu temettu adayi
 
 NEDEN IYI YATIRIM:
-  Iyi temettu getirisi (%2.68) | Saglikli dagitim orani
+  Iyi temettu getirisi (%3.67)
 
 $1000 YATIRIM (2 YIL):
-Hisse: 10.98 adet
-Toplam Getiri: $585.46 (%58.55)
-Cekilirse: $1,585.46
+Hisse: 5.92 adet
+Toplam Getiri: $217.71 (%21.77)
+Cekilirse: $1,217.71
 
 GERI GETIRI SURESI ($1000):
-  Sadece temettu ile: 49.8 YILDA amorti olur
-  Temettu geri yatirilirsa: 34.9 YILDA amorti olur
-  Yillik temettu geliri: $20.07
-  10 yilda birikim: $1,220 (geri yatirimla, baslangictan)
+  Sadece temettu ile: 36.4 YILDA amorti olur
+  Temettu geri yatirilirsa: 25.6 YILDA amorti olur
+  Yillik temettu geliri: $27.49
+  10 yilda birikim: $1,312 (geri yatirimla, baslangictan)
 
 RISK / GETIRI:
-  Stop-Loss: $132.74 (-%4.52)
-  Risk: $6.28/hisse | Odul: $6.50/hisse
-  Risk/Getiri: 1:1.04 ⚠️ ZAYIF
+  Stop-Loss: $186.43 (-%4.57)
+  Risk: $8.92/hisse | Odul: $11.07/hisse
+  Risk/Getiri: 1:1.24 👍 KABUL
 
 VERGI (Turkiye):
-  Brut: $372.00
-  Net: $268.77
+  Brut: $716.00
+  Net: $517.31
 
 KUR ETKISI:
-  USD/TRY: 51.8252
-  TL Getirisi: 30,341.58 TL
+  USD/TRY: 51.8313
+  TL Getirisi: 11,284.19 TL
 
 Vergi sonrasi net gelir de hesaplandi.
 Yatirim tavsiyesi degildir.
@@ -107,11 +115,19 @@ KANIT (backtest, gerçek veri):
 Al-sat tut: %+25.19 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
 Yatırım tavsiyesi değildir.
 
+ŞEFFAFLIK — bu analiz nasıl hesaplandı:
+📅 1) Analiz tarihi: 31.12.2026 · Kullanılan fiyat: $195.35 (4 kaynaklı teyitli fiyat)
+🎯 2) Hedef $199.26 = giriş $195.35 × 1.020 (%+2.0) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
+🛡 3-4) ⚠️ Risk: stop-loss $186.43 (-%4.57) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: KABUL
+📅 5) Değerlendirme tarihi: 30.01.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+
+Yatırım tavsiyesi değildir.
+
 ------------------------------------------------------------
 ILERI SEVIYE
 ------------------------------------------------------------
-DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
-AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2026-12.txt
+DASHBOARD:     /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/data/dashboard/dashboard.html
+AYLIK RAPOR:   /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/data/aylik_raporlar/aylik_rapor_2026-12.txt
 
 ============================================================
 PAYLASIM ONERISI:

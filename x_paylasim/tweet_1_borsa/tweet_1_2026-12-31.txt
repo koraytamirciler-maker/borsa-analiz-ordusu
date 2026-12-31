@@ -1,62 +1,70 @@
 2 HAFTADA %3 GETIRI HEDEFI
 
-Hisse: $CVX
+Hisse: $MRK
 Giris Tarihi: 31.12.2026
-Giris Fiyati: $214.54
-Hedef Cikis: $219.97 (%3 kar)
+Giris Fiyati: $136.88
+Hedef Cikis: $139.88 (%3 kar)
 Cikis Tarihi: 14.01.2027
 
 TEKNIK GOSTERGELER:
-  RSI: 54.87 | Sinyal: AL
-  20G Ort: $206.76 | 50G Ort: $212.85
+  RSI: 44.07 | Sinyal: TUT
+  20G Ort: $138.50 | 50G Ort: $141.14
   - MACD pozitif yon (yukselis isareti)
-  - Fiyat 20 gunluk ortalamanin uzerinde
+  - Fiyat 20 gunluk ortalamanin altinda
 
 RISK:
-  Volatilite: %25.68
-  Maks Dusus: %-20.81
+  Volatilite: %29.54
+  Maks Dusus: %-14.61
   Risk Seviyesi: YUKSEK
 
 RISK / GETIRI:
-  Stop-Loss: $210.17 (-%2.04)
-  Risk: $4.37/hisse | Odul: $5.43/hisse
-  Risk/Getiri: 1:1.24 👍 KABUL
+  Stop-Loss: $133.94 (-%2.15)
+  Risk: $2.94/hisse | Odul: $3.00/hisse
+  Risk/Getiri: 1:1.02 ⚠️ ZAYIF
 
 KUR ETKISI:
-  USD/TRY: 51.8320
-  TL Getirisi: 281.45 TL
+  USD/TRY: 51.8330
+  TL Getirisi: 155.50 TL
 
-Gerekce: Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Yuksek skorlu aday | Enerji fiyatlari yukselis trendinde | Guclu temel gostergeler
+Gerekce: Yuksek skorlu aday | Saglik sektoru kriz direcli, arastirma gelismeleri etkili | Guclu temel gostergeler
 
 KAZANMA ORANI: %0.0 (0/0)
 
 YTD degil, belirli tarih araligi analizi.
 Yatirim tavsiyesi degildir.
 
-#NASDAQ #Borsa #Yatirim #CVX
+#NASDAQ #Borsa #Yatirim #MRK
 
 KANIT (backtest, gerçek veri):
 📊 Son 365 günde 20 hisse, 371 işlem → işlem başına %+0.18 (kazanma %48.0)
 Al-sat tut: %+25.19 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
 Yatırım tavsiyesi değildir.
 
+ŞEFFAFLIK — bu analiz nasıl hesaplandı:
+📅 1) Analiz tarihi: 31.12.2026 · Kullanılan fiyat: $136.88 (4 kaynaklı teyitli fiyat)
+🎯 2) Hedef $139.88 = giriş $136.88 × 1.022 (%+2.2) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
+🛡 3-4) ⚠️ Risk: stop-loss $133.94 (-%2.15) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: ZAYIF
+📅 5) Değerlendirme tarihi: 14.01.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+
+Yatırım tavsiyesi değildir.
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🎯 $CVX İÇİN HAZIR TREND GİRİŞ CÜMLESİ
+🎯 $MRK İÇİN HAZIR TREND GİRİŞ CÜMLESİ
    (kopyala-yapıştır — gerçek verilerle)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🚨 Herkes $GOOGL konuşurken biz $CVX'yi radarımıza aldık.
+🚨 Herkes $GOOGL konuşurken biz $MRK'yi radarımıza aldık.
 
-📌 Giriş: $214.54 → Hedef: $219.97 (%3 kar, 2 hafta)
-📌 Teknik: RSI 54.87 (AL)
-📌 Neden: Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Yuksek skorlu aday | Ene
-📌 Risk yönetimi: Stop-Loss $210.17
+📌 Giriş: $136.88 → Hedef: $139.88 (%3 kar, 2 hafta)
+📌 Teknik: RSI 44.07 (TUT)
+📌 Neden: Yuksek skorlu aday | Saglik sektoru kriz direcli, arastirma gelismeleri etkili | Guclu temel gosterg
+📌 Risk yönetimi: Stop-Loss $133.94
 
 📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.
 
-Sizce $CVX bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
+Sizce $MRK bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
 
 ⏰ Paylaşım saati: 21:30 - 23:00 (Guc Saati (Kapanisa dogru))
-#CVX #Borsa #Yatirim
+#MRK #Borsa #Yatirim
 — 31.12.2026
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -86,7 +94,7 @@ Sizce bu hareket kalıcı mı, yoksa kısa vadeli mi? 👇 Yorumlarda tartışal
 
 💡 İpucu: Bu tweet'i 21:30 - 23:00 arasında paylaş — Guc Saati (Kapanisa dogru).
 #GOOGL #Borsa #Yatirim
-— 31.12.2026 21:38
+— 31.12.2026 19:27
 ───────────────────────────────────────────────────────
 
 💡 İPUÇLARI:

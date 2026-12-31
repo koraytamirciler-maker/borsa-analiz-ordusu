@@ -38,5 +38,10 @@
     "sector": "Enerji",
     "date": "2026-12-31",
     "source": "temettu"
+  },
+  {
+    "sector": "Gayrimenkul",
+    "date": "2026-12-31",
+    "source": "temettu"
   }
 ]
