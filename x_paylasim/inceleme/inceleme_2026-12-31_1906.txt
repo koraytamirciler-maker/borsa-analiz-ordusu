@@ -1,0 +1,56 @@
+X İnceleme Botu - @koraygetiri
+==================================================
+🔔 Yeni paylaşım tespit edildi! (toplam None tweet)
+🐛 0 hata, 0 uyarı bulundu:
+• Paylaşım 1: Soru yok — yanıt/etkileşim tetikleyicisi eksik.
+• Paylaşım 2: Soru yok — yanıt/etkileşim tetikleyicisi eksik.
+• Paylaşım 2: Emoji yok — akışta kaybolma riski.
+• Paylaşım 3: Soru yok — yanıt/etkileşim tetikleyicisi eksik.
+Detay: x_paylasim/inceleme/ klasörü
+Dersler kaydedildi → yazı ajanı eğitildi ✓
+
+Detayli hatalar:
+[
+  {
+    "type": "ETKİLEŞİM EKSİK",
+    "severity": "ÖNERİ",
+    "detail": "Paylaşım 1: Soru yok — yanıt/etkileşim tetikleyicisi eksik.",
+    "fix": "Sonuna kısa bir soru ekle."
+  },
+  {
+    "type": "ETKİLEŞİM EKSİK",
+    "severity": "ÖNERİ",
+    "detail": "Paylaşım 2: Soru yok — yanıt/etkileşim tetikleyicisi eksik.",
+    "fix": "Sonuna kısa bir soru ekle."
+  },
+  {
+    "type": "GÖRSEL İLGİ",
+    "severity": "ÖNERİ",
+    "detail": "Paylaşım 2: Emoji yok — akışta kaybolma riski.",
+    "fix": "1-3 emoji ekle (📊🔥💡)."
+  },
+  {
+    "type": "ETKİLEŞİM EKSİK",
+    "severity": "ÖNERİ",
+    "detail": "Paylaşım 3: Soru yok — yanıt/etkileşim tetikleyicisi eksik.",
+    "fix": "Sonuna kısa bir soru ekle."
+  },
+  {
+    "type": "ETKİLEŞİM EKSİK",
+    "severity": "ÖNERİ",
+    "detail": "Paylaşım 4: Soru yok — yanıt/etkileşim tetikleyicisi eksik.",
+    "fix": "Sonuna kısa bir soru ekle."
+  },
+  {
+    "type": "ETKİLEŞİM EKSİK",
+    "severity": "ÖNERİ",
+    "detail": "Paylaşım 5: Soru yok — yanıt/etkileşim tetikleyicisi eksik.",
+    "fix": "Sonuna kısa bir soru ekle."
+  },
+  {
+    "type": "GÖRSEL İLGİ",
+    "severity": "ÖNERİ",
+    "detail": "Paylaşım 5: Emoji yok — akışta kaybolma riski.",
+    "fix": "1-3 emoji ekle (📊🔥💡)."
+  }
+]
