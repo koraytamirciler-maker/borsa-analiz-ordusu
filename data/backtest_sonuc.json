@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-30T22:40:19",
+  "generated_at": "2026-12-31T19:39:39",
   "period_days": 365,
   "strategy": {
     "target_pct": 3.0,
@@ -10,20 +10,20 @@
     "rsi_max": 70.0
   },
   "stocks_tested": 20,
-  "total_trades": 371,
-  "total_wins": 178,
-  "win_rate": 48.0,
-  "avg_pct_per_trade": 0.18,
-  "avg_buy_hold_pct": 25.19,
+  "total_trades": 370,
+  "total_wins": 176,
+  "win_rate": 47.6,
+  "avg_pct_per_trade": 0.17,
+  "avg_buy_hold_pct": 24.28,
   "results": [
     {
       "ticker": "AAPL",
       "trades": 14,
       "wins": 8,
       "win_rate": 57.1,
-      "avg_pct": 0.6,
-      "compounded_pct": 8.17,
-      "buy_hold_pct": 47.25,
+      "avg_pct": 0.57,
+      "compounded_pct": 7.82,
+      "buy_hold_pct": 46.56,
       "details": [
         {
           "entry_date": "2025-09-12",
@@ -144,12 +144,12 @@
         },
         {
           "entry_date": "2026-12-24",
-          "exit_date": "2026-12-30",
+          "exit_date": "2026-12-31",
           "entry": 345.67,
-          "exit": 338.47,
-          "pct": -2.08,
-          "reason": "SURE",
-          "pnl_1000": -20.83
+          "exit": 337.37,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
         }
       ]
     },
@@ -158,9 +158,9 @@
       "trades": 17,
       "wins": 6,
       "win_rate": 35.3,
-      "avg_pct": -0.46,
-      "compounded_pct": -8.02,
-      "buy_hold_pct": -10.37,
+      "avg_pct": -0.5,
+      "compounded_pct": -8.66,
+      "buy_hold_pct": -9.7,
       "details": [
         {
           "entry_date": "2025-09-12",
@@ -308,12 +308,12 @@
         },
         {
           "entry_date": "2026-12-23",
-          "exit_date": "2026-12-30",
+          "exit_date": "2026-12-31",
           "entry": 460.21,
-          "exit": 458.07,
-          "pct": -0.46,
+          "exit": 454.94,
+          "pct": -1.15,
           "reason": "SURE",
-          "pnl_1000": -4.65
+          "pnl_1000": -11.45
         }
       ]
     },
@@ -324,7 +324,7 @@
       "win_rate": 54.2,
       "avg_pct": 0.53,
       "compounded_pct": 12.42,
-      "buy_hold_pct": -25.33,
+      "buy_hold_pct": -23.38,
       "details": [
         {
           "entry_date": "2025-08-25",
@@ -515,7 +515,7 @@
       "win_rate": 53.3,
       "avg_pct": 0.48,
       "compounded_pct": 6.87,
-      "buy_hold_pct": 38.26,
+      "buy_hold_pct": 39.4,
       "details": [
         {
           "entry_date": "2025-10-01",
@@ -661,7 +661,7 @@
       "win_rate": 29.2,
       "avg_pct": -0.82,
       "compounded_pct": -18.62,
-      "buy_hold_pct": 16.72,
+      "buy_hold_pct": 18.01,
       "details": [
         {
           "entry_date": "2025-08-22",
@@ -852,7 +852,7 @@
       "win_rate": 43.8,
       "avg_pct": -0.04,
       "compounded_pct": -1.17,
-      "buy_hold_pct": -8.35,
+      "buy_hold_pct": -6.8,
       "details": [
         {
           "entry_date": "2025-09-09",
@@ -1005,9 +1005,9 @@
       "trades": 17,
       "wins": 8,
       "win_rate": 47.1,
-      "avg_pct": 0.21,
-      "compounded_pct": 3.09,
-      "buy_hold_pct": 8.17,
+      "avg_pct": 0.14,
+      "compounded_pct": 1.8,
+      "buy_hold_pct": 7.49,
       "details": [
         {
           "entry_date": "2025-08-22",
@@ -1155,12 +1155,12 @@
         },
         {
           "entry_date": "2026-12-24",
-          "exit_date": "2026-12-30",
+          "exit_date": "2026-12-31",
           "entry": 311.5,
-          "exit": 307.89,
-          "pct": -1.16,
-          "reason": "SURE",
-          "pnl_1000": -11.59
+          "exit": 304.02,
+          "pct": -2.4,
+          "reason": "STOP",
+          "pnl_1000": -24.0
         }
       ]
     },
@@ -1171,7 +1171,7 @@
       "win_rate": 52.9,
       "avg_pct": 0.51,
       "compounded_pct": 8.38,
-      "buy_hold_pct": 30.5,
+      "buy_hold_pct": 28.22,
       "details": [
         {
           "entry_date": "2025-08-20",
@@ -1335,7 +1335,7 @@
       "win_rate": 52.6,
       "avg_pct": 0.32,
       "compounded_pct": 5.63,
-      "buy_hold_pct": 51.8,
+      "buy_hold_pct": 49.36,
       "details": [
         {
           "entry_date": "2025-09-11",
@@ -1515,9 +1515,9 @@
       "trades": 22,
       "wins": 7,
       "win_rate": 31.8,
-      "avg_pct": -0.67,
-      "compounded_pct": -14.2,
-      "buy_hold_pct": 15.85,
+      "avg_pct": -0.71,
+      "compounded_pct": -15.05,
+      "buy_hold_pct": 12.76,
       "details": [
         {
           "entry_date": "2025-09-11",
@@ -1703,22 +1703,13 @@
     },
     {
       "ticker": "KO",
-      "trades": 16,
+      "trades": 15,
       "wins": 8,
-      "win_rate": 50.0,
-      "avg_pct": 0.47,
-      "compounded_pct": 7.35,
-      "buy_hold_pct": 41.91,
+      "win_rate": 53.3,
+      "avg_pct": 0.6,
+      "compounded_pct": 8.87,
+      "buy_hold_pct": 38.46,
       "details": [
-        {
-          "entry_date": "2025-08-19",
-          "exit_date": "2025-08-28",
-          "entry": 67.42,
-          "exit": 65.8,
-          "pct": -2.4,
-          "reason": "STOP",
-          "pnl_1000": -24.0
-        },
         {
           "entry_date": "2025-10-01",
           "exit_date": "2025-10-15",
@@ -1847,12 +1838,12 @@
         },
         {
           "entry_date": "2026-12-28",
-          "exit_date": "2026-12-30",
+          "exit_date": "2026-12-31",
           "entry": 94.86,
-          "exit": 94.31,
-          "pct": -0.58,
+          "exit": 93.35,
+          "pct": -1.59,
           "reason": "SURE",
-          "pnl_1000": -5.8
+          "pnl_1000": -15.9
         }
       ]
     },
@@ -2032,11 +2023,11 @@
     {
       "ticker": "UNH",
       "trades": 15,
-      "wins": 7,
-      "win_rate": 46.7,
-      "avg_pct": -0.07,
-      "compounded_pct": -1.49,
-      "buy_hold_pct": 17.92,
+      "wins": 6,
+      "win_rate": 40.0,
+      "avg_pct": -0.09,
+      "compounded_pct": -1.9,
+      "buy_hold_pct": 19.07,
       "details": [
         {
           "entry_date": "2025-11-26",
@@ -2166,12 +2157,12 @@
         },
         {
           "entry_date": "2026-12-17",
-          "exit_date": "2026-12-30",
+          "exit_date": "2026-12-31",
           "entry": 349.16,
-          "exit": 349.87,
-          "pct": 0.2,
+          "exit": 348.39,
+          "pct": -0.22,
           "reason": "SURE",
-          "pnl_1000": 2.04
+          "pnl_1000": -2.21
         }
       ]
     },
@@ -2182,7 +2173,7 @@
       "win_rate": 66.7,
       "avg_pct": 1.2,
       "compounded_pct": 19.02,
-      "buy_hold_pct": 40.07,
+      "buy_hold_pct": 37.62,
       "details": [
         {
           "entry_date": "2025-08-22",
@@ -2328,7 +2319,7 @@
       "win_rate": 53.8,
       "avg_pct": 0.51,
       "compounded_pct": 13.01,
-      "buy_hold_pct": 29.25,
+      "buy_hold_pct": 32.56,
       "details": [
         {
           "entry_date": "2025-08-27",
@@ -2519,7 +2510,7 @@
       "win_rate": 31.8,
       "avg_pct": -0.68,
       "compounded_pct": -14.57,
-      "buy_hold_pct": 50.83,
+      "buy_hold_pct": 48.03,
       "details": [
         {
           "entry_date": "2025-09-30",
@@ -2706,11 +2697,11 @@
     {
       "ticker": "PEP",
       "trades": 16,
-      "wins": 12,
-      "win_rate": 75.0,
-      "avg_pct": 1.16,
-      "compounded_pct": 19.81,
-      "buy_hold_pct": -0.76,
+      "wins": 11,
+      "win_rate": 68.8,
+      "avg_pct": 1.13,
+      "compounded_pct": 19.21,
+      "buy_hold_pct": -2.94,
       "details": [
         {
           "entry_date": "2025-10-01",
@@ -2849,12 +2840,12 @@
         },
         {
           "entry_date": "2026-12-18",
-          "exit_date": "2026-12-30",
+          "exit_date": "2026-12-31",
           "entry": 139.37,
-          "exit": 139.76,
-          "pct": 0.28,
+          "exit": 139.07,
+          "pct": -0.22,
           "reason": "SURE",
-          "pnl_1000": 2.8
+          "pnl_1000": -2.15
         }
       ]
     },
@@ -2863,9 +2854,9 @@
       "trades": 17,
       "wins": 6,
       "win_rate": 35.3,
-      "avg_pct": -0.42,
-      "compounded_pct": -7.41,
-      "buy_hold_pct": 23.71,
+      "avg_pct": -0.43,
+      "compounded_pct": -7.62,
+      "buy_hold_pct": 22.71,
       "details": [
         {
           "entry_date": "2025-09-04",
@@ -3013,12 +3004,12 @@
         },
         {
           "entry_date": "2026-12-24",
-          "exit_date": "2026-12-30",
+          "exit_date": "2026-12-31",
           "entry": 124.71,
-          "exit": 123.29,
-          "pct": -1.14,
+          "exit": 123.01,
+          "pct": -1.36,
           "reason": "SURE",
-          "pnl_1000": -11.39
+          "pnl_1000": -13.63
         }
       ]
     },
@@ -3029,7 +3020,7 @@
       "win_rate": 61.5,
       "avg_pct": 0.92,
       "compounded_pct": 12.19,
-      "buy_hold_pct": -14.24,
+      "buy_hold_pct": -18.58,
       "details": [
         {
           "entry_date": "2025-12-03",
@@ -3157,7 +3148,7 @@
       "win_rate": 39.3,
       "avg_pct": -0.26,
       "compounded_pct": -7.94,
-      "buy_hold_pct": 93.65,
+      "buy_hold_pct": 89.7,
       "details": [
         {
           "entry_date": "2025-08-22",
@@ -3342,5 +3333,5 @@
       ]
     }
   ],
-  "claim": "Son 1 yılda 20 hissede toplam 371 işlem testedik: % 48.0 kazanma oranı, işlem başına ortalama %+0.18 (al-sat tut: %+25.19)."
+  "claim": "Son 1 yılda 20 hissede toplam 370 işlem testedik: % 47.6 kazanma oranı, işlem başına ortalama %+0.17 (al-sat tut: %+24.28)."
 }
