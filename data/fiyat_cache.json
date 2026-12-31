@@ -169,27 +169,27 @@
     "timestamp": "2026-12-31T19:20:11.826393"
   },
   "GOOGL": {
-    "price": 279.83,
-    "change_percent": -1.19,
+    "price": 280.44,
+    "change_percent": -0.98,
     "sources": {
       "yahoo": {
-        "price": 279.8409118652344,
-        "change": -0.7832214229187942
+        "price": 280.44000244140625,
+        "change": -0.5708156076022477
       },
       "yahoo_api": {
-        "price": 279.841,
-        "change": -1.9992995972684304
+        "price": 280.44,
+        "change": -1.7895289791630236
       },
       "yahoo_v8": {
-        "price": 279.81,
-        "change": -0.79
+        "price": 280.45,
+        "change": -0.57
       }
     },
     "verified": true,
     "source_count": 3,
-    "min_price": 279.81,
-    "max_price": 279.84,
-    "timestamp": "2026-12-31T19:40:11.965452"
+    "min_price": 280.44,
+    "max_price": 280.45,
+    "timestamp": "2026-12-31T20:06:08.509766"
   },
   "NVDA": {
     "price": 134.02,
@@ -629,27 +629,27 @@
     "timestamp": "2026-12-31T19:43:55.151115"
   },
   "MRK": {
-    "price": 136.78,
-    "change_percent": -0.52,
+    "price": 136.84,
+    "change_percent": -0.48,
     "sources": {
       "yahoo": {
-        "price": 136.77609252929688,
-        "change": -0.30896824225530245
+        "price": 136.83009338378906,
+        "change": -0.2696090179890228
       },
       "yahoo_api": {
-        "price": 136.776,
-        "change": -0.9443800695249145
+        "price": 136.83,
+        "change": -0.9052723059096175
       },
       "yahoo_v8": {
-        "price": 136.776,
-        "change": -0.31
+        "price": 136.85,
+        "change": -0.26
       }
     },
     "verified": true,
     "source_count": 3,
-    "min_price": 136.78,
-    "max_price": 136.78,
-    "timestamp": "2026-12-31T19:43:44.350664"
+    "min_price": 136.83,
+    "max_price": 136.85,
+    "timestamp": "2026-12-31T20:05:57.883307"
   },
   "SYY": {
     "price": 77.37,
@@ -744,26 +744,26 @@
     "timestamp": "2026-12-31T19:44:37.799490"
   },
   "AMT": {
-    "price": 195.4,
-    "change_percent": -1.37,
+    "price": 195.51,
+    "change_percent": -1.32,
     "sources": {
       "yahoo": {
-        "price": 195.39999389648438,
-        "change": -0.6911977273430512
+        "price": 195.50999450683594,
+        "change": -0.6352917436966954
       },
       "yahoo_api": {
-        "price": 195.4,
-        "change": -2.732838867041655
+        "price": 195.51,
+        "change": -2.6780825327293525
       },
       "yahoo_v8": {
-        "price": 195.4,
-        "change": -0.69
+        "price": 195.51,
+        "change": -0.64
       }
     },
     "verified": true,
     "source_count": 3,
-    "min_price": 195.4,
-    "max_price": 195.4,
-    "timestamp": "2026-12-31T19:44:58.970107"
+    "min_price": 195.51,
+    "max_price": 195.51,
+    "timestamp": "2026-12-31T20:05:47.109009"
   }
 }

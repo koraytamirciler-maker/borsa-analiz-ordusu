@@ -11,9 +11,11 @@
     "status": "BEKLIYOR",
     "hit_1pct": false,
     "hit_target": false,
-    "max_price": 195.35,
+    "max_price": 195.51,
     "registered_at": "2026-12-31T19:27:03.570872",
-    "checked_at": null
+    "checked_at": "2026-12-31T20:05:57.884678",
+    "last_price": 195.51,
+    "last_return_pct": 0.08
   },
   {
     "id": 42,
@@ -29,6 +31,8 @@
     "hit_target": false,
     "max_price": 136.88,
     "registered_at": "2026-12-31T19:27:03.571463",
-    "checked_at": null
+    "checked_at": "2026-12-31T20:05:57.884714",
+    "last_price": 136.84,
+    "last_return_pct": -0.03
   }
 ]

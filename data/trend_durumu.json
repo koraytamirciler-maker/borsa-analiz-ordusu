@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2026-12-31T19:27:07.218418",
+  "analyzed_at": "2026-12-31T20:06:39.690473",
   "source_count": 60,
   "trend_count": 9,
   "top_trend": {
@@ -8,9 +8,9 @@
     "score": 128.0,
     "mentions": 60,
     "sources": [
-      "Google News - Borsa",
       "Google News - ABD Borsasi",
-      "Google News - Kazanc"
+      "Google News - Kazanc",
+      "Google News - Borsa"
     ],
     "sample_titles": [
       "Borsa günü yükselişle tamamladı - Anadolu Ajansı",
@@ -26,9 +26,9 @@
       "score": 128.0,
       "mentions": 60,
       "sources": [
-        "Google News - Borsa",
         "Google News - ABD Borsasi",
-        "Google News - Kazanc"
+        "Google News - Kazanc",
+        "Google News - Borsa"
       ],
       "sample_titles": [
         "Borsa günü yükselişle tamamladı - Anadolu Ajansı",
@@ -49,19 +49,19 @@
       "sample_titles": [
         "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
         "Sales tax revenue up 1.75% in four largest NWA cities - Talk Business & Politics",
-        "Countdown to Jefferies (JEF) Q4 Earnings: A Look at Estimates Beyond Revenue and EPS - Nasdaq"
+        "Will Plexus (PLXS) Beat Estimates Again in Its Next Earnings Report? - Nasdaq"
       ],
       "source_count": 2
     },
     {
       "topic": "YAPAY ZEKA",
       "kind": "OLAY",
-      "score": 26.56,
-      "mentions": 13,
+      "score": 22.56,
+      "mentions": 11,
       "sources": [
-        "Google News - Borsa",
         "Google News - ABD Borsasi",
-        "Google News - Kazanc"
+        "Google News - Kazanc",
+        "Google News - Borsa"
       ],
       "sample_titles": [
         "PİYASAYA BAKIŞ- Borsa yılın son işlem gününü yükselişle tamamladı - Foreks.com",
@@ -86,16 +86,30 @@
       "source_count": 1
     },
     {
+      "topic": "SERT YUKSELIS",
+      "kind": "OLAY",
+      "score": 5.2,
+      "mentions": 4,
+      "sources": [
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
+        "What is the \"Santa Claus rally\"? - Marketplace.org",
+        "Wall Street Braces for Final Trading Day of 2026 as Oil Prices Jump 5% - TipRanks"
+      ],
+      "source_count": 1
+    },
+    {
       "topic": "SERT DUSUS",
       "kind": "OLAY",
-      "score": 4.94,
-      "mentions": 3,
+      "score": 3.25,
+      "mentions": 2,
       "sources": [
         "Google News - ABD Borsasi",
         "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day - AP News",
         "Stocks drop as AI uncertainty mounts - Reuters",
         "All talk, no plan by city council on revenue shortfall - Vero News"
       ],
@@ -104,30 +118,14 @@
     {
       "topic": "YASAK/AMBARO",
       "kind": "OLAY",
-      "score": 4.5,
-      "mentions": 3,
+      "score": 3.0,
+      "mentions": 2,
       "sources": [
         "Google News - Borsa"
       ],
       "sample_titles": [
         "Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com",
-        "Yabancı yatırımcı Borsa İstanbul'da alımlarını üçüncü haftaya taşıdı: 613 milyon dolarlık alım - T24",
         "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı - Bloomberght"
-      ],
-      "source_count": 1
-    },
-    {
-      "topic": "SERT YUKSELIS",
-      "kind": "OLAY",
-      "score": 3.9,
-      "mentions": 3,
-      "sources": [
-        "Google News - ABD Borsasi"
-      ],
-      "sample_titles": [
-        "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
-        "What is the \"Santa Claus rally\"? - Marketplace.org",
-        "Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
       ],
       "source_count": 1
     },
@@ -158,5 +156,5 @@
       "source_count": 1
     }
   ],
-  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa günü yükselişle tamamladı - Anadolu Ajansı\n  • Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (21 haber)\n  📰 YAPAY ZEKA (13 haber)\n  📰 FAIZ KARARI (4 haber)\n\n#GOOGL #Borsa #X\n— 31.12.2026"
+  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa günü yükselişle tamamladı - Anadolu Ajansı\n  • Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (21 haber)\n  📰 YAPAY ZEKA (11 haber)\n  📰 FAIZ KARARI (4 haber)\n\n#GOOGL #Borsa #X\n— 31.12.2026"
 }
