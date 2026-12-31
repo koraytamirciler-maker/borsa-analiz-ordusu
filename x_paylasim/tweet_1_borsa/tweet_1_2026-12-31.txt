@@ -1,58 +1,63 @@
 2 HAFTADA %3 GETIRI HEDEFI
 
-Hisse: $CMCSA
-Giris Tarihi: 30.12.2026
-Giris Fiyati: $27.33
-Hedef Cikis: $27.98 (%3 kar)
-Cikis Tarihi: 13.01.2027
+Hisse: $CVX
+Giris Tarihi: 31.12.2026
+Giris Fiyati: $214.54
+Hedef Cikis: $219.97 (%3 kar)
+Cikis Tarihi: 14.01.2027
 
 TEKNIK GOSTERGELER:
-  RSI: 51.72 | Sinyal: AL
-  20G Ort: $26.33 | 50G Ort: $25.05
+  RSI: 54.87 | Sinyal: AL
+  20G Ort: $206.76 | 50G Ort: $212.85
   - MACD pozitif yon (yukselis isareti)
   - Fiyat 20 gunluk ortalamanin uzerinde
 
 RISK:
-  Volatilite: %33.56
-  Maks Dusus: %-33.76
+  Volatilite: %25.68
+  Maks Dusus: %-20.81
   Risk Seviyesi: YUKSEK
 
 RISK / GETIRI:
-  Stop-Loss: $26.70 (-%2.31)
-  Risk: $0.63/hisse | Odul: $0.65/hisse
-  Risk/Getiri: 1:1.03 ⚠️ ZAYIF
+  Stop-Loss: $210.17 (-%2.04)
+  Risk: $4.37/hisse | Odul: $5.43/hisse
+  Risk/Getiri: 1:1.24 👍 KABUL
 
 KUR ETKISI:
-  USD/TRY: 51.6986
-  TL Getirisi: 33.60 TL
+  USD/TRY: 51.8320
+  TL Getirisi: 281.45 TL
 
-Gerekce: Iletisim sektörü güçlü (XLC %+4.9, momentum %-1.7) — günün ilk 3 sektöründe | Yuksek skorlu aday | Guclu temel gostergeler
+Gerekce: Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Yuksek skorlu aday | Enerji fiyatlari yukselis trendinde | Guclu temel gostergeler
 
 KAZANMA ORANI: %0.0 (0/0)
 
 YTD degil, belirli tarih araligi analizi.
 Yatirim tavsiyesi degildir.
 
-#NASDAQ #Borsa #Yatirim #CMCSA
+#NASDAQ #Borsa #Yatirim #CVX
+
+KANIT (backtest, gerçek veri):
+📊 Son 365 günde 20 hisse, 371 işlem → işlem başına %+0.18 (kazanma %48.0)
+Al-sat tut: %+25.19 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
+Yatırım tavsiyesi değildir.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🎯 $CMCSA İÇİN HAZIR TREND GİRİŞ CÜMLESİ
+🎯 $CVX İÇİN HAZIR TREND GİRİŞ CÜMLESİ
    (kopyala-yapıştır — gerçek verilerle)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🚨 Herkes $GOOGL konuşurken biz $CMCSA'yi radarımıza aldık.
+🚨 Herkes $GOOGL konuşurken biz $CVX'yi radarımıza aldık.
 
-📌 Giriş: $27.33 → Hedef: $27.98 (%3 kar, 2 hafta)
-📌 Teknik: RSI 51.72 (AL)
-📌 Neden: Iletisim sektörü güçlü (XLC %+4.9, momentum %-1.7) — günün ilk 3 sektöründe | Yuksek skorlu aday | G
-📌 Risk yönetimi: Stop-Loss $26.70
+📌 Giriş: $214.54 → Hedef: $219.97 (%3 kar, 2 hafta)
+📌 Teknik: RSI 54.87 (AL)
+📌 Neden: Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Yuksek skorlu aday | Ene
+📌 Risk yönetimi: Stop-Loss $210.17
 
 📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.
 
-Sizce $CMCSA bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
+Sizce $CVX bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
 
-⏰ Paylaşım saati: 23:00 - 24:00 (Kapanis Sonrasi)
-#CMCSA #Borsa #Yatirim
-— 30.12.2026
+⏰ Paylaşım saati: 21:30 - 23:00 (Guc Saati (Kapanisa dogru))
+#CVX #Borsa #Yatirim
+— 31.12.2026
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 
@@ -60,8 +65,8 @@ Sizce $CMCSA bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
 ⚡ PAYLASIM BILGISI (X Buyume Ajani)
 =======================================================
 
-⏰ EN UYGUN PAYLASIM SAATI: 23:00 - 24:00
-   (Kapanis Sonrasi)
+⏰ EN UYGUN PAYLASIM SAATI: 21:30 - 23:00
+   (Guc Saati (Kapanisa dogru))
 
 📝 ONEERILEN FORMAT: Dikkat Ceken Acilis
    Trend bir hisse/haber oldugunda
@@ -74,18 +79,18 @@ Sizce $CMCSA bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
 🚨 $GOOGL hakkında herkes konuşuyor.
 
 📊 60 farklı haberde geçti (3 bağımsız kaynak)
-  → Borsa günü yükselişle tamamladı - TRT Haber
-  → Borsa İstanbul'da yılbaşı işlem takvimi: Borsa İstanbul 3 gün kapalı kalacak - C
+  → Borsa günü yükselişle tamamladı - Anadolu Ajansı
+  → Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com
 
 Sizce bu hareket kalıcı mı, yoksa kısa vadeli mi? 👇 Yorumlarda tartışalım.
 
-💡 İpucu: Bu tweet'i 23:00 - 24:00 arasında paylaş — Kapanis Sonrasi.
+💡 İpucu: Bu tweet'i 21:30 - 23:00 arasında paylaş — Guc Saati (Kapanisa dogru).
 #GOOGL #Borsa #Yatirim
-— 30.12.2026 23:05
+— 31.12.2026 21:38
 ───────────────────────────────────────────────────────
 
 💡 İPUÇLARI:
-  • Bu tweet'i 23:00 - 24:00 arasında paylaş
+  • Bu tweet'i 21:30 - 23:00 arasında paylaş
   • Sonuna soru ekle → yorum artar, algoritma öne çıkarır
   • 3-5 etiket ideal: #Borsa #NASDAQ #Temettu
   • Grafikle paylaş → %300 daha fazla görüntülenme

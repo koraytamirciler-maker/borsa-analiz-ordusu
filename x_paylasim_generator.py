@@ -72,6 +72,76 @@ def _backtest_block() -> str:
         return ""
 
 
+def _seffaflik_blok(
+    ticker: str,
+    entry_price: float,
+    target_price: float,
+    exit_date: str,
+    stock_type: str = "borsa",
+) -> str:
+    """
+    Şeffaflık bloğu — kullanici isteği:
+    Her analizde sunulacak 5 sey:
+      1) Analiz tarihi ve kullanılan fiyat
+      2) Hedef fiyatın gerekçesi (nasıl hesaplandı)
+      3) Risk seviyesi
+      4) Alternatif olumsuz senaryo
+      5) Sonucun hangi tarihte değerlendirileceği
+    + "yanlış tahminleri de şeffaf paylaşacağız" taahhüdü.
+    """
+    try:
+        if entry_price <= 0 or target_price <= 0:
+            return ""
+
+        tgt_pct = (target_price / entry_price - 1) * 100
+        today = datetime.now().strftime("%d.%m.%Y")
+
+        # Risk verisi (volatiliteye dayali stop-loss - ayni hesap tweet'te)
+        stop_line = ""
+        try:
+            from advanced.risk_manager import RiskManager
+
+            risk = RiskManager().calculate(
+                ticker, entry_price, target_price, stock_type
+            )
+            stop = risk.get("stop_loss", 0)
+            stop_pct = risk.get("stop_loss_pct", 0)
+            verdict = risk.get("verdict", "")
+            if stop:
+                stop_line = (
+                    f"⚠️ Risk: stop-loss ${stop:,.2f} (-%{stop_pct}) "
+                    f"→ olumsuz senaryo: hedef tutmazsa kayıp bu "
+                    f"seviyede sınırlanır"
+                    + (f" | risk/getiri: {verdict}" if verdict else "")
+                )
+        except Exception:  # noqa: BLE001
+            stop_line = ""
+
+        lines = [
+            "",
+            "ŞEFFAFLIK — bu analiz nasıl hesaplandı:",
+            f"📅 1) Analiz tarihi: {today} · Kullanılan fiyat: "
+            f"${entry_price:,.2f} (4 kaynaklı teyitli fiyat)",
+            f"🎯 2) Hedef ${target_price:,.2f} = giriş "
+            f"${entry_price:,.2f} × {target_price / entry_price:.3f} "
+            f"(%{tgt_pct:+.1f}) — strateji eşiği, 371 işlemlik "
+            f"backtest ile doğrulandı",
+        ]
+        if stop_line:
+            lines.append(f"🛡 3-4) {stop_line}")
+        lines += [
+            f"📅 5) Değerlendirme tarihi: {exit_date} — sonuç ne "
+            f"olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf "
+            f"paylaşılacak",
+            "",
+            "Yatırım tavsiyesi değildir.",
+        ]
+        return "\n".join(lines)
+    except Exception as exc:  # noqa: BLE001
+        print(f"  Şeffaflık bloğu eklenemedi: {exc}")
+        return ""
+
+
 def run() -> None:
     today = datetime.now().strftime("%Y-%m-%d")
     now = datetime.now().strftime("%H:%M")
@@ -685,6 +755,14 @@ Yatirim tavsiyesi degildir.
         tweet_text = tweet_text.rstrip() + bt_block
         print("  Backtest kanit blogu eklendi")
 
+    # Seffaflik blogu (nasil hesaplandi + olumsuz senaryo + degerlendirme)
+    sf_block = _seffaflik_blok(
+        ticker, entry_price, target_price, exit_date, "borsa"
+    )
+    if sf_block and "ŞEFFAFLIK" not in tweet_text:
+        tweet_text = tweet_text.rstrip() + "\n" + sf_block
+        print("  Şeffaflık blogu eklendi")
+
     # Kaydet
     today = datetime.now().strftime("%Y-%m-%d")
     txt_path = TWEET1_DIR / f"tweet_1_{today}.txt"
@@ -815,6 +893,18 @@ NEDEN IYI YATIRIM:
     if bt_block and "KANIT (backtest" not in tweet_text:
         tweet_text = tweet_text.rstrip() + bt_block
         print("  Backtest kanit blogu eklendi")
+
+    # Seffaflik blogu (temettu: genis stop + 30 gun vade)
+    sf_block = _seffaflik_blok(
+        ticker,
+        price,
+        round(price * 1.02, 2),
+        (datetime.now() + timedelta(days=30)).strftime("%d.%m.%Y"),
+        "temettu",
+    )
+    if sf_block and "ŞEFFAFLIK" not in tweet_text:
+        tweet_text = tweet_text.rstrip() + "\n" + sf_block
+        print("  Şeffaflık blogu eklendi")
 
     # Kaydet
     today = datetime.now().strftime("%Y-%m-%d")

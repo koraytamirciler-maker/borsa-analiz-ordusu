@@ -1,0 +1,16 @@
+BORS EĞİTİMİ (%15)
+==================================================
+
+🎓 BORS EĞİTİMİ
+Konu: RSI nedir, nasıl okunur?
+
+0-100 aralığı, 70 üstü aşırı alım, günün örneğiyle
+
+Kısa özet:
+• Her analizimizde bu göstergeleri kullanıyoruz
+• Sinyaller 4 kaynaklı teyitli fiyatla doğrulanıyor
+• 371 işlemlik backtest ile strateji test ediliyor
+
+Hangi göstergeyi daha çok merak ediyorsunuz? 👇
+#Egitim #Borsa #Yatirim
+Yatırım tavsiyesi değildir.

@@ -1,17 +1,17 @@
 ============================================================
 AYLIK PERFORMANS RAPORU - 2026-12
-Olusturma: 30.12.2026 23:05
+Olusturma: 31.12.2026 21:38
 ============================================================
 
 ------------------------------------------------------------
 1. KAZANMA ORANI
 ------------------------------------------------------------
-Toplam Tahmin:    31
+Toplam Tahmin:    32
 Kontrol Edilen:   0
 Kazanan:          0
 Kaybeden:         0
 KAZANMA ORANI:    %0.0
-Bekleyen:         31
+Bekleyen:         32
 
 ------------------------------------------------------------
 2. PORTFOY DURUMU
@@ -24,31 +24,31 @@ K/Z:                  $0.00 (%0.0)
 ------------------------------------------------------------
 3. SEKTOR ANALIZI (En Guclu 5)
 ------------------------------------------------------------
-  1. Iletisim Hizmetleri (XLC): +4.85% | Momentum: +-1.76%
-  2. Gayrimenkul (XLRE): +2.57% | Momentum: +0.32%
-  3. Enerji (XLE): +1.23% | Momentum: +1.82%
-  4. Teknoloji (XLK): +1.78% | Momentum: +-0.16%
-  5. Sanayi (XLI): +0.58% | Momentum: +0.55%
+  1. Enerji (XLE): +1.44% | Momentum: +1.88%
+  2. Iletisim Hizmetleri (XLC): +3.96% | Momentum: +-2.92%
+  3. Gayrimenkul (XLRE): +1.12% | Momentum: +-1.98%
+  4. Teknoloji (XLK): +0.55% | Momentum: +-2.59%
+  5. Saglik (XLV): -1.81% | Momentum: -0.28%
 
-  En Guclu Sektor: Iletisim Hizmetleri (XLC)
+  En Guclu Sektor: Enerji (XLE)
 
 ------------------------------------------------------------
 4. USD/TRY KUR ETKISI
 ------------------------------------------------------------
-Guncel Kur:           51.6977
-Kur Degisimi:         %27.15
+Guncel Kur:           51.8252
+Kur Degisimi:         %27.47
 Yatirim (USD):        $10,000
-Yatirim (TL):         516,977 TL
+Yatirim (TL):         518,252 TL
 USD Getirisi:         $0.00 (%0.0)
 TL Getirisi:          0.00 TL
-Toplam (yaklasik):    %27.15
+Toplam (yaklasik):    %27.47
 
 ============================================================
 OZET
 ============================================================
 Kazanma Orani: %0.0
 Portfoy Getirisi: %0.0
-Kur Etkisi: %27.15
+Kur Etkisi: %27.47
 
 Bu rapor otomatik olusturulmustur.
 Yatirim tavsiyesi degildir.

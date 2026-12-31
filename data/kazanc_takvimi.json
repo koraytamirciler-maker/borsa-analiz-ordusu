@@ -492,5 +492,61 @@
     },
     "fetched_at": "2026-12-30T23:13:58",
     "checked_for_days": 30
+  },
+  "EMR": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T21:34:35",
+    "checked_for_days": 30
+  },
+  "DUK": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T21:34:36",
+    "checked_for_days": 30
+  },
+  "MDT": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T21:34:36",
+    "checked_for_days": 30
+  },
+  "MPC": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T21:38:42",
+    "checked_for_days": 30
+  },
+  "TMUS": {
+    "earnings": {
+      "date": "28.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-31T21:38:42",
+    "checked_for_days": 30
+  },
+  "COP": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T21:38:43",
+    "checked_for_days": 30
+  },
+  "OKE": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T21:38:44",
+    "checked_for_days": 30
+  },
+  "PSX": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T21:38:44",
+    "checked_for_days": 30
+  },
+  "VLO": {
+    "earnings": {
+      "date": "28.01.2027",
+      "days_until": 28
+    },
+    "fetched_at": "2026-12-31T21:38:45",
+    "checked_for_days": 30
+  },
+  "ET": {
+    "earnings": null,
+    "fetched_at": "2026-12-31T21:38:46",
+    "checked_for_days": 30
   }
 }

@@ -48,4 +48,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -m "[saatlik] $(date -u +%Y-%m-%d %H:%M) güncelleme"
+          git pull --rebase origin main || true
           git push

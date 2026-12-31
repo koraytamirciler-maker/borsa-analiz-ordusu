@@ -1,0 +1,121 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2026-12-31 21:32
+============================================================
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2026-12-31.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2026-12-31.png
+
+METIN ICIERIK:
+2 HAFTADA %3 GETIRI HEDEFI
+
+Hisse: $CVX
+Giris Tarihi: 31.12.2026
+Giris Fiyati: $214.54
+Hedef Cikis: $219.97 (%3 kar)
+Cikis Tarihi: 14.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 54.87 | Sinyal: AL
+  20G Ort: $206.76 | 50G Ort: $212.85
+  - MACD pozitif yon (yukselis isareti)
+  - Fiyat 20 gunluk ortalamanin uzerinde
+
+RISK:
+  Volatilite: %25.68
+  Maks Dusus: %-20.81
+  Risk Seviyesi: YUKSEK
+
+RISK / GETIRI:
+  Stop-Loss: $210.17 (-%2.04)
+  Risk: $4.37/hisse | Odul: $5.43/hisse
+  Risk/Getiri: 1:1.24 👍 KABUL
+
+KUR ETKISI:
+  USD/TRY: 51.8320
+  TL Getirisi: 281.45 TL
+
+Gerekce: Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Yuksek skorlu aday | Enerji fiyatlari yukselis trendinde | Guclu temel gostergeler
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #CVX
+
+KANIT (backtest, gerçek veri):
+📊 Son 365 günde 20 hisse, 371 işlem → işlem başına %+0.18 (kazanma %48.0)
+Al-sat tut: %+25.19 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
+Yatırım tavsiyesi değildir.
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2026-12-31.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2026-12-31.png
+
+METIN ICIERIK:
+GUNLUK TEMETTU HISSESI: $COP
+
+Sirket: ConocoPhillips
+Sektor: Enerji
+Temettu Getirisi: %2.68
+Guncel Fiyat: $139.02
+Yillik Temettu: $3.72/hisse
+
+NEDEN SECILDI:
+  Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Enerji sirketleri istikrari nakit akisi saglar | Yuksek skorlu temettu adayi
+
+NEDEN IYI YATIRIM:
+  Iyi temettu getirisi (%2.68) | Saglikli dagitim orani
+
+$1000 YATIRIM (2 YIL):
+Hisse: 10.98 adet
+Toplam Getiri: $585.46 (%58.55)
+Cekilirse: $1,585.46
+
+GERI GETIRI SURESI ($1000):
+  Sadece temettu ile: 49.8 YILDA amorti olur
+  Temettu geri yatirilirsa: 34.9 YILDA amorti olur
+  Yillik temettu geliri: $20.07
+  10 yilda birikim: $1,220 (geri yatirimla, baslangictan)
+
+RISK / GETIRI:
+  Stop-Loss: $132.74 (-%4.52)
+  Risk: $6.28/hisse | Odul: $6.50/hisse
+  Risk/Getiri: 1:1.04 ⚠️ ZAYIF
+
+VERGI (Turkiye):
+  Brut: $372.00
+  Net: $268.77
+
+KUR ETKISI:
+  USD/TRY: 51.8252
+  TL Getirisi: 30,341.58 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+KANIT (backtest, gerçek veri):
+📊 Son 365 günde 20 hisse, 371 işlem → işlem başına %+0.18 (kazanma %48.0)
+Al-sat tut: %+25.19 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
+Yatırım tavsiyesi değildir.
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
+AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2026-12.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: data/dashboard/dashboard.html
+============================================================

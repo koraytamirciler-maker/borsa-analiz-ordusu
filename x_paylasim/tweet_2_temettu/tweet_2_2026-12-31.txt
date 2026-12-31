@@ -1,64 +1,69 @@
-GUNLUK TEMETTU HISSESI: $O
+GUNLUK TEMETTU HISSESI: $COP
 
-Sirket: Realty Income
-Sektor: Gayrimenkul
-Temettu Getirisi: %5.56
-Guncel Fiyat: $59.16
-Yillik Temettu: $3.29/hisse
+Sirket: ConocoPhillips
+Sektor: Enerji
+Temettu Getirisi: %2.68
+Guncel Fiyat: $139.02
+Yillik Temettu: $3.72/hisse
 
 NEDEN SECILDI:
-  Gayrimenkul sektörü güçlü (XLRE %+2.6, momentum %+0.3) — günün ilk 3 sektöründe | REIT'ler yasal olarak temettu odemek zorunda | Yuksek skorlu temettu adayi
+  Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Enerji sirketleri istikrari nakit akisi saglar | Yuksek skorlu temettu adayi
 
 NEDEN IYI YATIRIM:
-  Yuksek temettu getirisi (%5.56) | Saglikli dagitim orani
+  Iyi temettu getirisi (%2.68) | Saglikli dagitim orani
 
 $1000 YATIRIM (2 YIL):
-Hisse: 21.04 adet
-Toplam Getiri: $344.75 (%34.48)
-Cekilirse: $1,344.75
+Hisse: 10.98 adet
+Toplam Getiri: $585.46 (%58.55)
+Cekilirse: $1,585.46
 
 GERI GETIRI SURESI ($1000):
-  Sadece temettu ile: 24.0 YILDA amorti olur
-  Temettu geri yatirilirsa: 17.0 YILDA amorti olur
-  Yillik temettu geliri: $41.71
-  10 yilda birikim: $1,505 (geri yatirimla, baslangictan)
+  Sadece temettu ile: 49.8 YILDA amorti olur
+  Temettu geri yatirilirsa: 34.9 YILDA amorti olur
+  Yillik temettu geliri: $20.07
+  10 yilda birikim: $1,220 (geri yatirimla, baslangictan)
 
 RISK / GETIRI:
-  Stop-Loss: $56.79 (-%4.01)
-  Risk: $2.37/hisse | Odul: $4.47/hisse
-  Risk/Getiri: 1:1.89 ✅ IDEAL
+  Stop-Loss: $132.74 (-%4.52)
+  Risk: $6.28/hisse | Odul: $6.50/hisse
+  Risk/Getiri: 1:1.04 ⚠️ ZAYIF
 
 VERGI (Turkiye):
-  Brut: $329.00
-  Net: $237.70
+  Brut: $372.00
+  Net: $268.77
 
 KUR ETKISI:
-  USD/TRY: 51.6977
-  TL Getirisi: 17,822.78 TL
+  USD/TRY: 51.8252
+  TL Getirisi: 30,341.58 TL
 
 Vergi sonrasi net gelir de hesaplandi.
 Yatirim tavsiyesi degildir.
 
 #Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
 
+KANIT (backtest, gerçek veri):
+📊 Son 365 günde 20 hisse, 371 işlem → işlem başına %+0.18 (kazanma %48.0)
+Al-sat tut: %+25.19 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
+Yatırım tavsiyesi değildir.
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🎯 $O İÇİN HAZIR TREND GİRİŞ CÜMLESİ
+🎯 $COP İÇİN HAZIR TREND GİRİŞ CÜMLESİ
    (kopyala-yapıştır — gerçek verilerle)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🚨 Herkes $GOOGL konuşurken biz $O'yi radarımıza aldık.
-   Realty Income
+🚨 Herkes $GOOGL konuşurken biz $COP'yi radarımıza aldık.
+   ConocoPhillips
 
-📌 Güncel fiyat: $59.16 | Temettü getirisi: %5.56
-📌 Neden seçildi: Gayrimenkul sektörü güçlü (XLRE %+2.6, momentum %+0.3) — günün ilk 3 sektöründe | REIT'ler yasal ola
-📌 $1000 yalnızca temettüyle 24.0 yılda geri gelir
+📌 Güncel fiyat: $139.02 | Temettü getirisi: %2.68
+📌 Neden seçildi: Enerji sektörü güçlü (XLE %+1.4, momentum %+1.9) — günün ilk 3 sektöründe | Enerji sirketleri istikr
+📌 $1000 yalnızca temettüyle 49.8 yılda geri gelir
 
 📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.
 
-Portföyünüzde $O var mı? Temettü stratejinizi yazın 👇
+Portföyünüzde $COP var mı? Temettü stratejinizi yazın 👇
 
-⏰ Paylaşım saati: 23:00 - 24:00 (Kapanis Sonrasi)
-#O #Temettu #Yatirim
-— 30.12.2026
+⏰ Paylaşım saati: 21:30 - 23:00 (Guc Saati (Kapanisa dogru))
+#COP #Temettu #Yatirim
+— 31.12.2026
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 
@@ -66,8 +71,8 @@ Portföyünüzde $O var mı? Temettü stratejinizi yazın 👇
 ⚡ PAYLASIM BILGISI (X Buyume Ajani)
 =======================================================
 
-⏰ EN UYGUN PAYLASIM SAATI: 23:00 - 24:00
-   (Kapanis Sonrasi)
+⏰ EN UYGUN PAYLASIM SAATI: 21:30 - 23:00
+   (Guc Saati (Kapanisa dogru))
 
 📝 ONEERILEN FORMAT: Dikkat Ceken Acilis
    Trend bir hisse/haber oldugunda
@@ -80,18 +85,18 @@ Portföyünüzde $O var mı? Temettü stratejinizi yazın 👇
 🚨 $GOOGL hakkında herkes konuşuyor.
 
 📊 60 farklı haberde geçti (3 bağımsız kaynak)
-  → Borsa günü yükselişle tamamladı - TRT Haber
-  → Borsa İstanbul'da yılbaşı işlem takvimi: Borsa İstanbul 3 gün kapalı kalacak - C
+  → Borsa günü yükselişle tamamladı - Anadolu Ajansı
+  → Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com
 
 Sizce bu hareket kalıcı mı, yoksa kısa vadeli mi? 👇 Yorumlarda tartışalım.
 
-💡 İpucu: Bu tweet'i 23:00 - 24:00 arasında paylaş — Kapanis Sonrasi.
+💡 İpucu: Bu tweet'i 21:30 - 23:00 arasında paylaş — Guc Saati (Kapanisa dogru).
 #GOOGL #Borsa #Yatirim
-— 30.12.2026 23:05
+— 31.12.2026 21:38
 ───────────────────────────────────────────────────────
 
 💡 İPUÇLARI:
-  • Bu tweet'i 23:00 - 24:00 arasında paylaş
+  • Bu tweet'i 21:30 - 23:00 arasında paylaş
   • Sonuna soru ekle → yorum artar, algoritma öne çıkarır
   • 3-5 etiket ideal: #Borsa #NASDAQ #Temettu
   • Grafikle paylaş → %300 daha fazla görüntülenme
