@@ -1,21 +1,21 @@
 {
-  "analyzed_at": "2027-01-01T08:27:14.561620",
+  "analyzed_at": "2027-01-01T17:29:58.247430",
   "source_count": 60,
-  "trend_count": 9,
+  "trend_count": 10,
   "top_trend": {
     "topic": "GOOGL",
     "kind": "HISSE",
     "score": 128.0,
     "mentions": 60,
     "sources": [
-      "Google News - ABD Borsasi",
       "Google News - Kazanc",
-      "Google News - Borsa"
+      "Google News - Borsa",
+      "Google News - ABD Borsasi"
     ],
     "sample_titles": [
       "1 OCAK (BUGÜN) BORSA AÇIK MI, TATİL Mİ? 1 Ocak 2027 Borsa İstanbul çalışma saatleri: Yılbaşında Borsa İstanbul çalışıyor mu, işlem yapılıyor mu? - Habertürk",
-      "Borsa günü yükselişle tamamladı - Anadolu Ajansı",
-      "Işık Ökte’den 2027 borsa tahmini: 4 şartı sıraladı - Paratic Haber"
+      "Yeni Yıl İndirimi: Ocak’ın yapay zeka hisse önerileri yayında, %55 indirimle erişin - Investing.com Türkiye",
+      "Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e"
     ],
     "source_count": 3
   },
@@ -26,48 +26,64 @@
       "score": 128.0,
       "mentions": 60,
       "sources": [
-        "Google News - ABD Borsasi",
         "Google News - Kazanc",
-        "Google News - Borsa"
+        "Google News - Borsa",
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
         "1 OCAK (BUGÜN) BORSA AÇIK MI, TATİL Mİ? 1 Ocak 2027 Borsa İstanbul çalışma saatleri: Yılbaşında Borsa İstanbul çalışıyor mu, işlem yapılıyor mu? - Habertürk",
-        "Borsa günü yükselişle tamamladı - Anadolu Ajansı",
-        "Işık Ökte’den 2027 borsa tahmini: 4 şartı sıraladı - Paratic Haber"
+        "Yeni Yıl İndirimi: Ocak’ın yapay zeka hisse önerileri yayında, %55 indirimle erişin - Investing.com Türkiye",
+        "Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e"
       ],
       "source_count": 3
     },
     {
       "topic": "KAZANC RAPORU",
       "kind": "OLAY",
-      "score": 22.8,
-      "mentions": 19,
+      "score": 24.0,
+      "mentions": 20,
       "sources": [
         "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Sales tax revenue up 1.75% in four largest NWA cities - Talk Business & Politics",
-        "Georgia AD: Revenue Is ‘Something We Discuss Daily’ - Front Office Sports",
-        "Macau Gaming Revenue Falls for Seventh Month, Capping Bad Year - Bloomberg"
+        "Non-revenue water: Tackling water loss one ‘district’ at a time - San Antonio Water System",
+        "Signet (SIG) Down 12.1% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
+        "Acuity (AYI) Q1 Earnings on the Horizon: Analysts' Insights on Key Performance Measures - Nasdaq"
       ],
       "source_count": 1
     },
     {
       "topic": "YAPAY ZEKA",
       "kind": "OLAY",
-      "score": 20.64,
+      "score": 20.32,
       "mentions": 10,
       "sources": [
-        "Google News - ABD Borsasi",
         "Google News - Kazanc",
-        "Google News - Borsa"
+        "Google News - Borsa",
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
-        "PİYASAYA BAKIŞ- Borsa yılın son işlem gününü yükselişle tamamladı - Foreks.com",
-        "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance",
-        "US stocks stumble to end 2026, down for fourth straight day - Reuters"
+        "Yeni Yıl İndirimi: Ocak’ın yapay zeka hisse önerileri yayında, %55 indirimle erişin - Investing.com Türkiye",
+        "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% - CNBC",
+        "U.S. stock futures steady after Wall Street’s third straight decline - Yahoo Finance"
       ],
       "source_count": 3
+    },
+    {
+      "topic": "FAIZ KARARI",
+      "kind": "OLAY",
+      "score": 7.02,
+      "mentions": 4,
+      "sources": [
+        "Google News - Borsa",
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "Yeni Yıl İndirimi: Ocak’ın yapay zeka hisse önerileri yayında, %55 indirimle erişin - Investing.com Türkiye",
+        "Is the stock market open on New Year's Eve and New Year's Day? Trading hours heading into 2027. - Yahoo Finance",
+        "World shares stay down after hawkish Fed minutes, oil drops - Reuters"
+      ],
+      "source_count": 2
     },
     {
       "topic": "SERT YUKSELIS",
@@ -75,30 +91,15 @@
       "score": 6.63,
       "mentions": 4,
       "sources": [
-        "Google News - ABD Borsasi",
-        "Google News - Kazanc"
-      ],
-      "sample_titles": [
-        "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
-        "What is the \"Santa Claus rally\"? - Marketplace.org",
-        "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day - The Motley Fool"
-      ],
-      "source_count": 2
-    },
-    {
-      "topic": "FAIZ KARARI",
-      "kind": "OLAY",
-      "score": 5.2,
-      "mentions": 4,
-      "sources": [
+        "Google News - Kazanc",
         "Google News - ABD Borsasi"
       ],
       "sample_titles": [
-        "Wall St futures subdued as AI jitters persist; Fed minutes on tap - Yahoo Finance",
-        "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes - WSJ",
-        "World shares stay down after hawkish Fed minutes, oil drops - Reuters"
+        "Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
+        "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
+        "What is the \"Santa Claus rally\"? - Marketplace.org"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "topic": "SERT DUSUS",
@@ -106,44 +107,45 @@
       "score": 3.25,
       "mentions": 2,
       "sources": [
-        "Google News - ABD Borsasi",
-        "Google News - Kazanc"
+        "Google News - Kazanc",
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
         "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-        "Macau Gaming Revenue Falls for Seventh Month, Capping Bad Year - Bloomberg"
+        "Macau Gaming Revenue Falls for Seventh Month, Capping Bad Year - Bloomberg.com"
       ],
       "source_count": 2
     },
     {
-      "topic": "YASAK/AMBARO",
-      "kind": "OLAY",
-      "score": 3.0,
-      "mentions": 2,
-      "sources": [
-        "Google News - Borsa"
-      ],
-      "sample_titles": [
-        "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı - Bloomberght",
-        "Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com"
-      ],
-      "source_count": 1
-    },
-    {
       "topic": "NVDA",
       "kind": "HISSE",
-      "score": 1.5,
-      "mentions": 1,
+      "score": 2.4,
+      "mentions": 2,
       "sources": [
-        "Google News - Borsa"
+        "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Nvidia ve Anthropic’in Ötesinde: 2027’de Takip Edilmesi Gereken 6 Hisse - Investing.com Türkiye"
+        "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - 24/7 Wall St.",
+        "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - Yahoo Finance"
       ],
       "source_count": 1
     },
     {
-      "topic": "AMC",
+      "topic": "T",
+      "kind": "HISSE",
+      "score": 2.4,
+      "mentions": 2,
+      "sources": [
+        "Google News - Kazanc"
+      ],
+      "sample_titles": [
+        "Will AT&T (T) Beat Estimates Again in Its Next Earnings Report? - Yahoo Finance",
+        "Will T-Mobile (TMUS) Beat Estimates Again in Its Next Earnings Report? - Yahoo Finance"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "NIO",
       "kind": "HISSE",
       "score": 1.2,
       "mentions": 1,
@@ -151,10 +153,23 @@
         "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Georgia AD: Revenue Is ‘Something We Discuss Daily’ - Front Office Sports"
+        "Non-revenue water: Tackling water loss one ‘district’ at a time - San Antonio Water System"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "AMD",
+      "kind": "HISSE",
+      "score": 1.2,
+      "mentions": 1,
+      "sources": [
+        "Google News - Kazanc"
+      ],
+      "sample_titles": [
+        "Snowflake (SNOW) Up 10.3% Since Last Earnings Report: Can It Continue? - Yahoo Finance"
       ],
       "source_count": 1
     }
   ],
-  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • 1 OCAK (BUGÜN) BORSA AÇIK MI, TATİL Mİ? 1 Ocak 2027 Borsa İstanbul çalışma saatleri: Yılba\n  • Borsa günü yükselişle tamamladı - Anadolu Ajansı\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (19 haber)\n  📰 YAPAY ZEKA (10 haber)\n  📰 SERT YUKSELIS (4 haber)\n\n#GOOGL #Borsa #X\n— 01.01.2027"
+  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • 1 OCAK (BUGÜN) BORSA AÇIK MI, TATİL Mİ? 1 Ocak 2027 Borsa İstanbul çalışma saatleri: Yılba\n  • Yeni Yıl İndirimi: Ocak’ın yapay zeka hisse önerileri yayında, %55 indirimle erişin - Inve\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (20 haber)\n  📰 YAPAY ZEKA (10 haber)\n  📰 FAIZ KARARI (4 haber)\n\n#GOOGL #Borsa #X\n— 01.01.2027"
 }
