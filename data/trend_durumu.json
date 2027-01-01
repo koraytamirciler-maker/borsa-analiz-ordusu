@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2027-01-01T23:22:22.296442",
+  "analyzed_at": "2027-01-01T23:45:00.756636",
   "source_count": 60,
   "trend_count": 11,
   "top_trend": {
@@ -8,9 +8,9 @@
     "score": 128.0,
     "mentions": 60,
     "sources": [
-      "Google News - ABD Borsasi",
       "Google News - Borsa",
-      "Google News - Kazanc"
+      "Google News - Kazanc",
+      "Google News - ABD Borsasi"
     ],
     "sample_titles": [
       "Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e",
@@ -26,9 +26,9 @@
       "score": 128.0,
       "mentions": 60,
       "sources": [
-        "Google News - ABD Borsasi",
         "Google News - Borsa",
-        "Google News - Kazanc"
+        "Google News - Kazanc",
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
         "Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e",
@@ -55,11 +55,11 @@
     {
       "topic": "YAPAY ZEKA",
       "kind": "OLAY",
-      "score": 17.81,
-      "mentions": 11,
+      "score": 19.5,
+      "mentions": 12,
       "sources": [
-        "Google News - ABD Borsasi",
-        "Google News - Kazanc"
+        "Google News - Kazanc",
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
         "US stocks stumble to end 2026, down for fourth straight day - Reuters",
@@ -74,8 +74,8 @@
       "score": 6.63,
       "mentions": 4,
       "sources": [
-        "Google News - ABD Borsasi",
-        "Google News - Kazanc"
+        "Google News - Kazanc",
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
         "Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
@@ -90,8 +90,8 @@
       "score": 3.25,
       "mentions": 2,
       "sources": [
-        "Google News - ABD Borsasi",
-        "Google News - Kazanc"
+        "Google News - Kazanc",
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
         "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer. - The Motley Fool",
@@ -127,19 +127,6 @@
       "source_count": 1
     },
     {
-      "topic": "SERT DUSUS",
-      "kind": "OLAY",
-      "score": 1.2,
-      "mentions": 1,
-      "sources": [
-        "Google News - Kazanc"
-      ],
-      "sample_titles": [
-        "Macau Gaming Revenue Falls for Seventh Month, Capping Bad Year - Bloomberg"
-      ],
-      "source_count": 1
-    },
-    {
       "topic": "META",
       "kind": "HISSE",
       "score": 1.2,
@@ -149,6 +136,19 @@
       ],
       "sample_titles": [
         "Meta (META) Stock Looks Like A Bargain On Earnings - Yahoo Finance"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "SERT DUSUS",
+      "kind": "OLAY",
+      "score": 1.2,
+      "mentions": 1,
+      "sources": [
+        "Google News - Kazanc"
+      ],
+      "sample_titles": [
+        "Macau Gaming Revenue Falls for Seventh Month, Capping Bad Year - Bloomberg"
       ],
       "source_count": 1
     },
@@ -166,5 +166,5 @@
       "source_count": 1
     }
   ],
-  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e\n  • Borsa güne yükselişle başladı - Anadolu Ajansı\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (20 haber)\n  📰 YAPAY ZEKA (11 haber)\n  📰 SERT YUKSELIS (4 haber)\n\n#GOOGL #Borsa #X\n— 01.01.2027"
+  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e\n  • Borsa güne yükselişle başladı - Anadolu Ajansı\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (20 haber)\n  📰 YAPAY ZEKA (12 haber)\n  📰 SERT YUKSELIS (4 haber)\n\n#GOOGL #Borsa #X\n— 01.01.2027"
 }

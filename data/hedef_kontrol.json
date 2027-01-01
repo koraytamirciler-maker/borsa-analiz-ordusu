@@ -13,7 +13,7 @@
     "hit_target": false,
     "max_price": 195.84,
     "registered_at": "2026-12-31T19:27:03.570872",
-    "checked_at": "2027-01-01T23:18:52.748578",
+    "checked_at": "2027-01-01T23:44:18.191895",
     "last_price": 195.84,
     "last_return_pct": 0.25
   },
@@ -31,7 +31,7 @@
     "hit_target": false,
     "max_price": 137.39,
     "registered_at": "2026-12-31T19:27:03.571463",
-    "checked_at": "2027-01-01T23:19:03.915133",
+    "checked_at": "2027-01-01T23:44:18.191922",
     "last_price": 137.39,
     "last_return_pct": 0.37
   },
@@ -49,7 +49,9 @@
     "hit_target": false,
     "max_price": 76.61,
     "registered_at": "2027-01-01T23:22:18.854100",
-    "checked_at": null
+    "checked_at": "2027-01-01T23:44:18.191937",
+    "last_price": 76.61,
+    "last_return_pct": 0.0
   },
   {
     "id": 4,
@@ -65,6 +67,8 @@
     "hit_target": false,
     "max_price": 51.16,
     "registered_at": "2027-01-01T23:22:18.854555",
-    "checked_at": null
+    "checked_at": "2027-01-01T23:44:18.191949",
+    "last_price": 51.16,
+    "last_return_pct": 0.0
   }
 ]
