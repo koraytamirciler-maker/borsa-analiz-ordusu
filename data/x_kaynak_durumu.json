@@ -9,30 +9,30 @@
     },
     "nitter": {
       "ok": 0,
-      "fail": 4,
+      "fail": 5,
       "last_ok": null,
-      "last_fail": "2026-12-31T20:06:34",
+      "last_fail": "2027-01-01T00:43:33",
       "last_error": "veri yok / engel"
     },
     "rsshub": {
       "ok": 3,
-      "fail": 3,
+      "fail": 4,
       "last_ok": "2026-12-31T19:27:14",
-      "last_fail": "2026-12-31T20:06:24",
+      "last_fail": "2027-01-01T00:43:31",
       "last_error": "veri yok / engel"
     },
     "bing_rss": {
       "ok": 0,
-      "fail": 3,
+      "fail": 4,
       "last_ok": null,
-      "last_fail": "2026-12-31T20:06:35",
+      "last_fail": "2027-01-01T00:43:34",
       "last_error": "veri yok / engel"
     },
     "syndication": {
       "ok": 0,
-      "fail": 3,
+      "fail": 4,
       "last_ok": null,
-      "last_fail": "2026-12-31T20:06:36",
+      "last_fail": "2027-01-01T00:43:35",
       "last_error": "veri yok / engel"
     }
   }

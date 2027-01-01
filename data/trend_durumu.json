@@ -1,7 +1,7 @@
 {
-  "analyzed_at": "2026-12-31T20:06:39.690473",
+  "analyzed_at": "2027-01-01T00:43:38.468385",
   "source_count": 60,
-  "trend_count": 9,
+  "trend_count": 11,
   "top_trend": {
     "topic": "GOOGL",
     "kind": "HISSE",
@@ -9,13 +9,13 @@
     "mentions": 60,
     "sources": [
       "Google News - ABD Borsasi",
-      "Google News - Kazanc",
-      "Google News - Borsa"
+      "Google News - Borsa",
+      "Google News - Kazanc"
     ],
     "sample_titles": [
-      "Borsa günü yükselişle tamamladı - Anadolu Ajansı",
-      "Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com",
-      "Yılın Son Bilançosu İle Ralli Yapabilecek 5 Hisse! - Investing.com Türkiye"
+      "Borsa güne yükselişle başladı - Anadolu Ajansı",
+      "Yılın Son Bilançosu İle Ralli Yapabilecek 5 Hisse! - Investing.com Türkiye",
+      "Işık Ökte’den 2027 borsa tahmini: 4 şartı sıraladı - Paratic Haber"
     ],
     "source_count": 3
   },
@@ -27,13 +27,13 @@
       "mentions": 60,
       "sources": [
         "Google News - ABD Borsasi",
-        "Google News - Kazanc",
-        "Google News - Borsa"
+        "Google News - Borsa",
+        "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Borsa günü yükselişle tamamladı - Anadolu Ajansı",
-        "Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com",
-        "Yılın Son Bilançosu İle Ralli Yapabilecek 5 Hisse! - Investing.com Türkiye"
+        "Borsa güne yükselişle başladı - Anadolu Ajansı",
+        "Yılın Son Bilançosu İle Ralli Yapabilecek 5 Hisse! - Investing.com Türkiye",
+        "Işık Ökte’den 2027 borsa tahmini: 4 şartı sıraladı - Paratic Haber"
       ],
       "source_count": 3
     },
@@ -49,54 +49,39 @@
       "sample_titles": [
         "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
         "Sales tax revenue up 1.75% in four largest NWA cities - Talk Business & Politics",
-        "Will Plexus (PLXS) Beat Estimates Again in Its Next Earnings Report? - Nasdaq"
+        "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027 - Nasdaq"
       ],
       "source_count": 2
     },
     {
       "topic": "YAPAY ZEKA",
       "kind": "OLAY",
-      "score": 22.56,
-      "mentions": 11,
+      "score": 20.48,
+      "mentions": 10,
       "sources": [
         "Google News - ABD Borsasi",
-        "Google News - Kazanc",
-        "Google News - Borsa"
+        "Google News - Borsa",
+        "Google News - Kazanc"
       ],
       "sample_titles": [
         "PİYASAYA BAKIŞ- Borsa yılın son işlem gününü yükselişle tamamladı - Foreks.com",
-        "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh - Reuters",
-        "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes - Yahoo Finance"
+        "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+        "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance"
       ],
       "source_count": 3
     },
     {
-      "topic": "FAIZ KARARI",
-      "kind": "OLAY",
-      "score": 5.2,
-      "mentions": 4,
-      "sources": [
-        "Google News - ABD Borsasi"
-      ],
-      "sample_titles": [
-        "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes - Yahoo Finance",
-        "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes - WSJ",
-        "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily"
-      ],
-      "source_count": 1
-    },
-    {
       "topic": "SERT YUKSELIS",
       "kind": "OLAY",
-      "score": 5.2,
-      "mentions": 4,
+      "score": 6.5,
+      "mentions": 5,
       "sources": [
         "Google News - ABD Borsasi"
       ],
       "sample_titles": [
+        "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day - The Motley Fool",
         "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
-        "What is the \"Santa Claus rally\"? - Marketplace.org",
-        "Wall Street Braces for Final Trading Day of 2026 as Oil Prices Jump 5% - TipRanks"
+        "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
       ],
       "source_count": 1
     },
@@ -110,7 +95,7 @@
         "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Stocks drop as AI uncertainty mounts - Reuters",
+        "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
         "All talk, no plan by city council on revenue shortfall - Vero News"
       ],
       "source_count": 2
@@ -124,8 +109,35 @@
         "Google News - Borsa"
       ],
       "sample_titles": [
-        "Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com",
-        "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı - Bloomberght"
+        "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı - Bloomberght",
+        "Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "FAIZ KARARI",
+      "kind": "OLAY",
+      "score": 2.6,
+      "mentions": 2,
+      "sources": [
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
+        "Is the stock market open on New Year's Eve and New Year's Day? Trading hours heading into 2027. - Yahoo Finance"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "NVDA",
+      "kind": "HISSE",
+      "score": 1.5,
+      "mentions": 1,
+      "sources": [
+        "Google News - Borsa"
+      ],
+      "sample_titles": [
+        "Nvidia ve Anthropic’in Ötesinde: 2027’de Takip Edilmesi Gereken 6 Hisse - Investing.com Türkiye"
       ],
       "source_count": 1
     },
@@ -138,12 +150,12 @@
         "Google News - ABD Borsasi"
       ],
       "sample_titles": [
-        "Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
+        "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
       ],
       "source_count": 1
     },
     {
-      "topic": "META",
+      "topic": "AMC",
       "kind": "HISSE",
       "score": 1.2,
       "mentions": 1,
@@ -151,10 +163,10 @@
         "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Commercial Metals (CMC) Expected to Beat Earnings Estimates: Should You Buy? - Nasdaq"
+        "Georgia AD: Revenue Is ‘Something We Discuss Daily’ - Front Office Sports"
       ],
       "source_count": 1
     }
   ],
-  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa günü yükselişle tamamladı - Anadolu Ajansı\n  • Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (21 haber)\n  📰 YAPAY ZEKA (11 haber)\n  📰 FAIZ KARARI (4 haber)\n\n#GOOGL #Borsa #X\n— 31.12.2026"
+  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa güne yükselişle başladı - Anadolu Ajansı\n  • Yılın Son Bilançosu İle Ralli Yapabilecek 5 Hisse! - Investing.com Türkiye\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (21 haber)\n  📰 YAPAY ZEKA (10 haber)\n  📰 SERT YUKSELIS (5 haber)\n\n#GOOGL #Borsa #X\n— 01.01.2027"
 }
