@@ -1,37 +1,7 @@
 {
-  "created_at": "2026-12-31T19:27:07.225708",
-  "date": "2026-12-31",
+  "created_at": "2027-01-01T23:22:22.304025",
+  "date": "2027-01-01",
   "best_windows": [
-    {
-      "id": "power_hour",
-      "name": "Guc Saati (Kapanisa dogru)",
-      "hours_tr": "21:30 - 23:00",
-      "score": 92,
-      "why": "Kapanisa 1-1.5 saat kala - en yogun islem saati. Gunun ozeti ve gunluk kazanc hesaplari burada tutar.",
-      "best_for": [
-        "gunluk ozet",
-        "kazanc/kayip",
-        "kapanis analizi"
-      ],
-      "time_score": 90,
-      "total_score": 91.2,
-      "status": "⏰ 2 saat sonra"
-    },
-    {
-      "id": "mid_day",
-      "name": "Ogleden Sonra",
-      "hours_tr": "19:00 - 21:30",
-      "score": 70,
-      "why": "ABD ogle arasi - yatirimcilar yemekte telefon kontrol eder. Kisa ve vurucu icerikler iyi calisir.",
-      "best_for": [
-        "kisa yorum",
-        "grafik",
-        "karsilastirma"
-      ],
-      "time_score": 100,
-      "total_score": 82.0,
-      "status": "✅ ŞİMDİ UYGUN"
-    },
     {
       "id": "market_close",
       "name": "Kapanis Sonrasi",
@@ -43,12 +13,42 @@
         "temettu",
         "ertesi gun beklentisi"
       ],
-      "time_score": 62.25,
-      "total_score": 75.9,
-      "status": "📅 4 saat sonra"
+      "time_score": 100,
+      "total_score": 91.0,
+      "status": "✅ ŞİMDİ UYGUN"
+    },
+    {
+      "id": "market_open",
+      "name": "Piyasa Acilisi (EN GUCGU)",
+      "hours_tr": "16:30 - 18:00",
+      "score": 98,
+      "why": "ABD borsasi aciliyor - tum gozler burada. Acilis hareketleri, ilk fiyatlari paylasilan tweet'ler EN YUKSEK etkilesimi alir. Trend olusturma sansi en yuksek.",
+      "best_for": [
+        "acilis analizi",
+        "canli fiyat",
+        "ilk hareket"
+      ],
+      "time_score": 30,
+      "total_score": 70.8,
+      "status": " Geçti"
+    },
+    {
+      "id": "power_hour",
+      "name": "Guc Saati (Kapanisa dogru)",
+      "hours_tr": "21:30 - 23:00",
+      "score": 92,
+      "why": "Kapanisa 1-1.5 saat kala - en yogun islem saati. Gunun ozeti ve gunluk kazanc hesaplari burada tutar.",
+      "best_for": [
+        "gunluk ozet",
+        "kazanc/kayip",
+        "kapanis analizi"
+      ],
+      "time_score": 30,
+      "total_score": 67.2,
+      "status": " Geçti"
     }
   ],
-  "next_post_time": "21:30 - 23:00",
+  "next_post_time": "23:00 - 24:00",
   "trend_topic": "GOOGL",
   "recommended_format": {
     "name": "Dikkat Ceken Acilis",
@@ -57,7 +57,7 @@
     "when": "Trend bir hisse/haber oldugunda"
   },
   "growth_tips": [
-    "⏰ EN IYI SAAT: 21:30 - 23:00 — Guc Saati (Kapanisa dogru). Kapanisa 1-1.5 saat kala - en yogun islem saati. Gunun ozeti ve gunluk kazanc hesaplari burada tutar.",
+    "⏰ EN IYI SAAT: 23:00 - 24:00 — Kapanis Sonrasi. Kapanis hemen ardindan - son fiyatlar netlesir. Ertesi gun icin analiz ve temettu konulari burada.",
     "🔥 BUGUNUN KONU: $GOOGL (60 haber, skor 128.0). Bu trende bin - hesabin gorunurlugu artar.",
     "📝 FORMAT: Dikkat Ceken Acilis — Trend bir hisse/haber oldugunda. Beklenen etkilesim: %90",
     "🐛 ÖNCEKİ PAYLAŞIMLARDAKİ HATALARDAN KAÇIN:",
@@ -75,34 +75,34 @@
     "best_format": null,
     "note": "Henuz veri yok - ilk paylasimlarin kaydi tutulacak."
   },
-  "boosted_text": "🚨 $GOOGL hakkında herkes konuşuyor.\n\n📊 60 farklı haberde geçti (3 bağımsız kaynak)\n  → Borsa günü yükselişle tamamladı - Anadolu Ajansı\n  → Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com\n\nSizce bu hareket kalıcı mı, yoksa kısa vadeli mi? 👇 Yorumlarda tartışalım.\n\n💡 İpucu: Bu tweet'i 21:30 - 23:00 arasında paylaş — Guc Saati (Kapanisa dogru).\n#GOOGL #Borsa #Yatirim\n— 31.12.2026 19:27",
+  "boosted_text": "🚨 $GOOGL hakkında herkes konuşuyor.\n\n📊 60 farklı haberde geçti (3 bağımsız kaynak)\n  → Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e\n  → Borsa güne yükselişle başladı - Anadolu Ajansı\n\nSizce bu hareket kalıcı mı, yoksa kısa vadeli mi? 👇 Yorumlarda tartışalım.\n\n💡 İpucu: Bu tweet'i 23:00 - 24:00 arasında paylaş — Kapanis Sonrasi.\n#GOOGL #Borsa #Yatirim\n— 01.01.2027 23:22",
   "stock_hooks": [
     {
-      "ticker": "MRK",
+      "ticker": "VZ",
       "kind": "borsa",
-      "hook_text": "🚨 Herkes $GOOGL konuşurken biz $MRK'yi radarımıza aldık.\n\n📌 Giriş: $136.88 → Hedef: $139.88 (%3 kar, 2 hafta)\n📌 Teknik: RSI 44.07 (TUT)\n📌 Neden: Yuksek skorlu aday | Saglik sektoru kriz direcli, arastirma gelismeleri etkili | Guclu temel gosterg\n📌 Risk yönetimi: Stop-Loss $133.94\n\n📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.\n\nSizce $MRK bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.\n\n⏰ Paylaşım saati: 21:30 - 23:00 (Guc Saati (Kapanisa dogru))\n#MRK #Borsa #Yatirim\n— 31.12.2026",
+      "hook_text": "Herkes YAPAY ZEKÂ / ÇİP derken biz rakamlara baktık: sonuç şu.\n\n📌 Giriş: $51.16 → Hedef: $52.47 (%2.6 kar, 2 hafta)\n📌 Teknik: RSI 79.33 (AL)\n📌 Neden: Iletisim sektörü güçlü (XLC %+3.1, momentum %-2.3) — günün ilk 3 sektöründe | Yuksek skorlu aday |...\n📌 Risk yönetimi: Stop-Loss $50.08\n\n📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.\n\nSizce $VZ bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.\n\n⏰ Paylaşım saati: 23:00 - 24:00 (Kapanis Sonrasi)\n#VZ #Borsa #Yatirim\n— 01.01.2027",
       "facts": {
-        "ticker": "MRK",
-        "entry": "136.88",
-        "target": "139.88",
-        "reason": "Yuksek skorlu aday | Saglik sektoru kriz direcli, arastirma gelismeleri etkili | Guclu temel gostergeler",
-        "rsi": "44.07",
-        "signal": "TUT",
-        "stop": "133.94"
+        "ticker": "VZ",
+        "entry": "51.16",
+        "target": "52.47",
+        "reason": "Iletisim sektörü güçlü (XLC %+3.1, momentum %-2.3) — günün ilk 3 sektöründe | Yuksek skorlu aday | Guclu temel gostergeler",
+        "rsi": "79.33",
+        "signal": "AL",
+        "stop": "50.08"
       }
     },
     {
-      "ticker": "AMT",
+      "ticker": "MO",
       "kind": "temettu",
-      "hook_text": "🚨 Herkes $GOOGL konuşurken biz $AMT'yi radarımıza aldık.\n   American Tower\n\n📌 Güncel fiyat: $195.35 | Temettü getirisi: %3.67\n📌 Neden seçildi: Günün trend konusu 'FAIZ KARARI' bu sektörü hareketlendiriyor | Gayrimenkul sektörü güçlü (XLRE %+1.\n📌 $1000 yalnızca temettüyle 36.4 yılda geri gelir\n\n📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.\n\nPortföyünüzde $AMT var mı? Temettü stratejinizi yazın 👇\n\n⏰ Paylaşım saati: 21:30 - 23:00 (Guc Saati (Kapanisa dogru))\n#AMT #Temettu #Yatirim\n— 31.12.2026",
+      "hook_text": "Herkes YAPAY ZEKÂ / ÇİP derken biz rakamlara baktık: sonuç şu.\n   Altria Group\n\n📌 Güncel fiyat: $76.61 | Temettü getirisi: %5.8\n📌 Neden seçildi: Tuketici sektorunde guclu marka ve sadakat | Yuksek skorlu temettu adayi\n📌 $1000 yalnızca temettüyle 23.0 yılda geri gelir\n\n📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.\n\nPortföyünüzde $MO var mı? Temettü stratejinizi yazın 👇\n\n⏰ Paylaşım saati: 23:00 - 24:00 (Kapanis Sonrasi)\n#MO #Temettu #Yatirim\n— 01.01.2027",
       "facts": {
-        "ticker": "AMT",
-        "price": "195.35",
-        "company": "American Tower",
-        "yield": "3.67",
-        "why": "Günün trend konusu 'FAIZ KARARI' bu sektörü hareketlendiriyor | Gayrimenkul sektörü güçlü (XLRE %+1.1, momentum %-2.0) — günün ilk 3 sektöründe | REIT'ler yasal olarak temettu odemek zorunda | Yuksek skorlu temettu adayi",
-        "stop": "186.43",
-        "payback": "36.4"
+        "ticker": "MO",
+        "price": "76.61",
+        "company": "Altria Group",
+        "yield": "5.8",
+        "why": "Tuketici sektorunde guclu marka ve sadakat | Yuksek skorlu temettu adayi",
+        "stop": "73.55",
+        "payback": "23.0"
       }
     }
   ],

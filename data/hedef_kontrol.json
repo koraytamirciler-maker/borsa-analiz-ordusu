@@ -13,7 +13,7 @@
     "hit_target": false,
     "max_price": 195.84,
     "registered_at": "2026-12-31T19:27:03.570872",
-    "checked_at": "2027-01-01T17:29:27.656525",
+    "checked_at": "2027-01-01T23:18:52.748578",
     "last_price": 195.84,
     "last_return_pct": 0.25
   },
@@ -31,8 +31,40 @@
     "hit_target": false,
     "max_price": 137.39,
     "registered_at": "2026-12-31T19:27:03.571463",
-    "checked_at": "2027-01-01T17:29:27.656560",
+    "checked_at": "2027-01-01T23:19:03.915133",
     "last_price": 137.39,
     "last_return_pct": 0.37
+  },
+  {
+    "id": 3,
+    "ticker": "MO",
+    "entry_price": 76.61,
+    "target_price": 78.14,
+    "target_pct": 2.0,
+    "entry_date": "01.01.2027",
+    "exit_date": "31.01.2027",
+    "tweet_type": "temettu",
+    "status": "BEKLIYOR",
+    "hit_1pct": false,
+    "hit_target": false,
+    "max_price": 76.61,
+    "registered_at": "2027-01-01T23:22:18.854100",
+    "checked_at": null
+  },
+  {
+    "id": 4,
+    "ticker": "VZ",
+    "entry_price": 51.16,
+    "target_price": 52.47,
+    "target_pct": 2.56,
+    "entry_date": "01.01.2027",
+    "exit_date": "15.01.2027",
+    "tweet_type": "borsa",
+    "status": "BEKLIYOR",
+    "hit_1pct": false,
+    "hit_target": false,
+    "max_price": 51.16,
+    "registered_at": "2027-01-01T23:22:18.854555",
+    "checked_at": null
   }
 ]

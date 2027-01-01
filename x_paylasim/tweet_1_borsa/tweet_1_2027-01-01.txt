@@ -1,71 +1,72 @@
-2 HAFTADA %3 GETIRI HEDEFI
+2 HAFTADA %2.6 GETIRI HEDEFI
 
-Hisse: $MRK
-Giris Tarihi: 31.12.2026
-Giris Fiyati: $136.88
-Hedef Cikis: $139.88 (%3 kar)
-Cikis Tarihi: 14.01.2027
+Hisse: $VZ
+Giris Tarihi: 01.01.2027
+Giris Fiyati: $51.16
+Hedef Cikis: $52.47 (%2.6 kar)
+Cikis Tarihi: 15.01.2027
 
 TEKNIK GOSTERGELER:
-  RSI: 44.07 | Sinyal: TUT
-  20G Ort: $138.50 | 50G Ort: $141.14
+  RSI: 79.33 | Sinyal: AL
+  20G Ort: $49.43 | 50G Ort: $47.23
+  - RSI asiri alim bolgesinde (dikkat)
   - MACD pozitif yon (yukselis isareti)
-  - Fiyat 20 gunluk ortalamanin altinda
+  - Fiyat 20 gunluk ortalamanin uzerinde
 
 RISK:
-  Volatilite: %29.54
-  Maks Dusus: %-14.61
+  Volatilite: %27.05
+  Maks Dusus: %-17.79
   Risk Seviyesi: YUKSEK
 
 RISK / GETIRI:
-  Stop-Loss: $133.94 (-%2.15)
-  Risk: $2.94/hisse | Odul: $3.00/hisse
-  Risk/Getiri: 1:1.02 ⚠️ ZAYIF
+  Stop-Loss: $50.08 (-%2.11)
+  Risk: $1.08/hisse | Odul: $1.31/hisse
+  Risk/Getiri: 1:1.21 👍 KABUL
 
 KUR ETKISI:
-  USD/TRY: 51.8330
-  TL Getirisi: 155.50 TL
+  USD/TRY: 51.8364
+  TL Getirisi: 67.91 TL
 
-Gerekce: Yuksek skorlu aday | Saglik sektoru kriz direcli, arastirma gelismeleri etkili | Guclu temel gostergeler
+Gerekce: Iletisim sektörü güçlü (XLC %+3.1, momentum %-2.3) — günün ilk 3 sektöründe | Yuksek skorlu aday | Guclu temel gostergeler
 
 KAZANMA ORANI: %0.0 (0/0)
 
 YTD degil, belirli tarih araligi analizi.
 Yatirim tavsiyesi degildir.
 
-#NASDAQ #Borsa #Yatirim #MRK
+#NASDAQ #Borsa #Yatirim #VZ
 
 KANIT (backtest, gerçek veri):
-📊 Son 365 günde 20 hisse, 371 işlem → işlem başına %+0.18 (kazanma %48.0)
-Al-sat tut: %+25.19 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
+📊 Son 365 günde 20 hisse, 370 işlem → işlem başına %+0.17 (kazanma %47.6)
+Al-sat tut: %+24.28 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
 Yatırım tavsiyesi değildir.
 
 ŞEFFAFLIK — bu analiz nasıl hesaplandı:
-📅 1) Analiz tarihi: 31.12.2026 · Kullanılan fiyat: $136.88 (4 kaynaklı teyitli fiyat)
-🎯 2) Hedef $139.88 = giriş $136.88 × 1.022 (%+2.2) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
-🛡 3-4) ⚠️ Risk: stop-loss $133.94 (-%2.15) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: ZAYIF
-📅 5) Değerlendirme tarihi: 14.01.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+📅 1) Analiz tarihi: 01.01.2027 · Kullanılan fiyat: $51.16 (4 kaynaklı teyitli fiyat)
+🎯 2) Hedef $52.47 = giriş $51.16 × 1.026 (%+2.6) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
+🛡 3-4) ⚠️ Risk: stop-loss $50.08 (-%2.11) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: KABUL
+📅 5) Değerlendirme tarihi: 15.01.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
 
 Yatırım tavsiyesi değildir.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🎯 $MRK İÇİN HAZIR TREND GİRİŞ CÜMLESİ
+🎯 $VZ İÇİN HAZIR TREND GİRİŞ CÜMLESİ
    (kopyala-yapıştır — gerçek verilerle)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🚨 Herkes $GOOGL konuşurken biz $MRK'yi radarımıza aldık.
+Herkes YAPAY ZEKÂ / ÇİP derken biz rakamlara baktık: sonuç şu.
 
-📌 Giriş: $136.88 → Hedef: $139.88 (%3 kar, 2 hafta)
-📌 Teknik: RSI 44.07 (TUT)
-📌 Neden: Yuksek skorlu aday | Saglik sektoru kriz direcli, arastirma gelismeleri etkili | Guclu temel gosterg
-📌 Risk yönetimi: Stop-Loss $133.94
+📌 Giriş: $51.16 → Hedef: $52.47 (%2.6 kar, 2 hafta)
+📌 Teknik: RSI 79.33 (AL)
+📌 Neden: Iletisim sektörü güçlü (XLC %+3.1, momentum %-2.3) — günün ilk 3 sektöründe | Yuksek skorlu aday |...
+📌 Risk yönetimi: Stop-Loss $50.08
 
 📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.
 
-Sizce $MRK bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
+Sizce $VZ bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
 
-⏰ Paylaşım saati: 21:30 - 23:00 (Guc Saati (Kapanisa dogru))
-#MRK #Borsa #Yatirim
-— 31.12.2026
+⏰ Paylaşım saati: 23:00 - 24:00 (Kapanis Sonrasi)
+#VZ #Borsa #Yatirim
+— 01.01.2027
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 
@@ -73,8 +74,8 @@ Sizce $MRK bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
 ⚡ PAYLASIM BILGISI (X Buyume Ajani)
 =======================================================
 
-⏰ EN UYGUN PAYLASIM SAATI: 21:30 - 23:00
-   (Guc Saati (Kapanisa dogru))
+⏰ EN UYGUN PAYLASIM SAATI: 23:00 - 24:00
+   (Kapanis Sonrasi)
 
 📝 ONEERILEN FORMAT: Dikkat Ceken Acilis
    Trend bir hisse/haber oldugunda
@@ -87,18 +88,18 @@ Sizce $MRK bu seviyeden alınır mı? 👇 Yorumlarda tartışalım.
 🚨 $GOOGL hakkında herkes konuşuyor.
 
 📊 60 farklı haberde geçti (3 bağımsız kaynak)
-  → Borsa günü yükselişle tamamladı - Anadolu Ajansı
-  → Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com
+  → Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e
+  → Borsa güne yükselişle başladı - Anadolu Ajansı
 
 Sizce bu hareket kalıcı mı, yoksa kısa vadeli mi? 👇 Yorumlarda tartışalım.
 
-💡 İpucu: Bu tweet'i 21:30 - 23:00 arasında paylaş — Guc Saati (Kapanisa dogru).
+💡 İpucu: Bu tweet'i 23:00 - 24:00 arasında paylaş — Kapanis Sonrasi.
 #GOOGL #Borsa #Yatirim
-— 31.12.2026 19:27
+— 01.01.2027 23:22
 ───────────────────────────────────────────────────────
 
 💡 İPUÇLARI:
-  • Bu tweet'i 21:30 - 23:00 arasında paylaş
+  • Bu tweet'i 23:00 - 24:00 arasında paylaş
   • Sonuna soru ekle → yorum artar, algoritma öne çıkarır
   • 3-5 etiket ideal: #Borsa #NASDAQ #Temettu
   • Grafikle paylaş → %300 daha fazla görüntülenme

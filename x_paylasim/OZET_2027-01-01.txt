@@ -1,0 +1,138 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2027-01-01 23:18
+============================================================
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/x_paylasim/tweet_1_borsa/tweet_1_2027-01-01.txt
+GRAFIK DOSYASI: /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/x_paylasim/tweet_1_borsa/grafik_1_2027-01-01.png
+
+METIN ICIERIK:
+2 HAFTADA %2.6 GETIRI HEDEFI
+
+Hisse: $VZ
+Giris Tarihi: 01.01.2027
+Giris Fiyati: $51.16
+Hedef Cikis: $52.47 (%2.6 kar)
+Cikis Tarihi: 15.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 79.33 | Sinyal: AL
+  20G Ort: $49.43 | 50G Ort: $47.23
+  - RSI asiri alim bolgesinde (dikkat)
+  - MACD pozitif yon (yukselis isareti)
+  - Fiyat 20 gunluk ortalamanin uzerinde
+
+RISK:
+  Volatilite: %27.05
+  Maks Dusus: %-17.79
+  Risk Seviyesi: YUKSEK
+
+RISK / GETIRI:
+  Stop-Loss: $50.08 (-%2.11)
+  Risk: $1.08/hisse | Odul: $1.31/hisse
+  Risk/Getiri: 1:1.21 👍 KABUL
+
+KUR ETKISI:
+  USD/TRY: 51.8364
+  TL Getirisi: 67.91 TL
+
+Gerekce: Iletisim sektörü güçlü (XLC %+3.1, momentum %-2.3) — günün ilk 3 sektöründe | Yuksek skorlu aday | Guclu temel gostergeler
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #VZ
+
+KANIT (backtest, gerçek veri):
+📊 Son 365 günde 20 hisse, 370 işlem → işlem başına %+0.17 (kazanma %47.6)
+Al-sat tut: %+24.28 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
+Yatırım tavsiyesi değildir.
+
+ŞEFFAFLIK — bu analiz nasıl hesaplandı:
+📅 1) Analiz tarihi: 01.01.2027 · Kullanılan fiyat: $51.16 (4 kaynaklı teyitli fiyat)
+🎯 2) Hedef $52.47 = giriş $51.16 × 1.026 (%+2.6) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
+🛡 3-4) ⚠️ Risk: stop-loss $50.08 (-%2.11) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: KABUL
+📅 5) Değerlendirme tarihi: 15.01.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+
+Yatırım tavsiyesi değildir.
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/x_paylasim/tweet_2_temettu/tweet_2_2027-01-01.txt
+GRAFIK DOSYASI: /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/x_paylasim/tweet_2_temettu/grafik_2_2027-01-01.png
+
+METIN ICIERIK:
+GUNLUK TEMETTU HISSESI: $MO
+
+Sirket: Altria Group
+Sektor: Tuketici
+Temettu Getirisi: %5.8
+Guncel Fiyat: $76.61
+Yillik Temettu: $4.44/hisse
+
+NEDEN SECILDI:
+  Tuketici sektorunde guclu marka ve sadakat | Yuksek skorlu temettu adayi
+
+NEDEN IYI YATIRIM:
+  Yuksek temettu getirisi (%5.8) | Guvenli sektor
+
+$1000 YATIRIM (2 YIL):
+Hisse: 21.76 adet
+Toplam Getiri: $806.63 (%80.66)
+Cekilirse: $1,806.63
+
+GERI GETIRI SURESI ($1000):
+  Sadece temettu ile: 23.0 YILDA amorti olur
+  Temettu geri yatirilirsa: 16.3 YILDA amorti olur
+  Yillik temettu geliri: $43.47
+  10 yilda birikim: $1,530 (geri yatirimla, baslangictan)
+
+RISK / GETIRI:
+  Stop-Loss: $73.55 (-%3.99)
+  Risk: $3.06/hisse | Odul: $5.97/hisse
+  Risk/Getiri: 1:1.95 ✅ IDEAL
+
+VERGI (Turkiye):
+  Brut: $444.00
+  Net: $320.79
+
+KUR ETKISI:
+  USD/TRY: 51.8364
+  TL Getirisi: 41,812.80 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+KANIT (backtest, gerçek veri):
+📊 Son 365 günde 20 hisse, 370 işlem → işlem başına %+0.17 (kazanma %47.6)
+Al-sat tut: %+24.28 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
+Yatırım tavsiyesi değildir.
+
+ŞEFFAFLIK — bu analiz nasıl hesaplandı:
+📅 1) Analiz tarihi: 01.01.2027 · Kullanılan fiyat: $76.61 (4 kaynaklı teyitli fiyat)
+🎯 2) Hedef $78.14 = giriş $76.61 × 1.020 (%+2.0) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
+🛡 3-4) ⚠️ Risk: stop-loss $73.55 (-%3.99) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: IDEAL
+📅 5) Değerlendirme tarihi: 31.01.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+
+Yatırım tavsiyesi değildir.
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/data/dashboard/dashboard.html
+AYLIK RAPOR:   /home/runner/work/borsa-analiz-ordusu/borsa-analiz-ordusu/data/aylik_raporlar/aylik_rapor_2027-01.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: data/dashboard/dashboard.html
+============================================================

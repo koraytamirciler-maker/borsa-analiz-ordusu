@@ -1,141 +1,141 @@
 {
-  "fetched_at": "2026-12-31T21:34:33",
+  "fetched_at": "2027-01-01T23:19:12",
   "by_etf": {
+    "XLRE": {
+      "sector": "Gayrimenkul",
+      "etf": "XLRE",
+      "price": 43.7,
+      "period_return_percent": 1.3,
+      "momentum_5d_percent": -2.11,
+      "volume_ratio": 0.82,
+      "strength": 49.436980232941295,
+      "rank": 1
+    },
     "XLE": {
       "sector": "Enerji",
       "etf": "XLE",
-      "price": 62.69,
-      "period_return_percent": 1.43,
-      "momentum_5d_percent": 1.87,
-      "volume_ratio": 0.46,
-      "strength": 50.65828822087466,
-      "rank": 1
+      "price": 62.74,
+      "period_return_percent": 0.11,
+      "momentum_5d_percent": 1.95,
+      "volume_ratio": 0.77,
+      "strength": 48.142409314149184,
+      "rank": 2
     },
     "XLC": {
       "sector": "Iletisim Hizmetleri",
       "etf": "XLC",
-      "price": 113.27,
-      "period_return_percent": 4.01,
-      "momentum_5d_percent": -2.87,
-      "volume_ratio": 0.38,
-      "strength": 48.70477641798019,
-      "rank": 2
-    },
-    "XLRE": {
-      "sector": "Gayrimenkul",
-      "etf": "XLRE",
-      "price": 43.76,
-      "period_return_percent": 1.15,
-      "momentum_5d_percent": -1.96,
-      "volume_ratio": 0.41,
-      "strength": 44.35300941649973,
+      "price": 113.92,
+      "period_return_percent": 3.07,
+      "momentum_5d_percent": -2.32,
+      "volume_ratio": 0.76,
+      "strength": 47.65932164317803,
       "rank": 3
-    },
-    "XLK": {
-      "sector": "Teknoloji",
-      "etf": "XLK",
-      "price": 162.65,
-      "period_return_percent": 0.65,
-      "momentum_5d_percent": -2.49,
-      "volume_ratio": 0.3,
-      "strength": 42.55400881542043,
-      "rank": 4
     },
     "XLV": {
       "sector": "Saglik",
       "etf": "XLV",
-      "price": 179.23,
-      "period_return_percent": -1.83,
-      "momentum_5d_percent": -0.29,
-      "volume_ratio": 0.33,
-      "strength": 40.90434254468593,
-      "rank": 5
+      "price": 179.66,
+      "period_return_percent": -0.22,
+      "momentum_5d_percent": -0.06,
+      "volume_ratio": 0.74,
+      "strength": 44.466760667473956,
+      "rank": 4
     },
     "XLI": {
       "sector": "Sanayi",
       "etf": "XLI",
-      "price": 165.05,
-      "period_return_percent": -0.81,
-      "momentum_5d_percent": -2.09,
-      "volume_ratio": 0.42,
-      "strength": 40.24301647329496,
-      "rank": 6
-    },
-    "XLU": {
-      "sector": "Kamu Hizmeti",
-      "etf": "XLU",
-      "price": 42.56,
-      "period_return_percent": -1.5,
-      "momentum_5d_percent": -1.83,
-      "volume_ratio": 0.31,
-      "strength": 39.23933621034738,
-      "rank": 7
+      "price": 165.39,
+      "period_return_percent": -2.4,
+      "momentum_5d_percent": -1.89,
+      "volume_ratio": 0.86,
+      "strength": 42.36480249576998,
+      "rank": 5
     },
     "XLP": {
       "sector": "Tuketici Temel",
       "etf": "XLP",
-      "price": 87.64,
-      "period_return_percent": -2.94,
-      "momentum_5d_percent": -0.82,
-      "volume_ratio": 0.23,
-      "strength": 37.892596861472,
-      "rank": 8
-    },
-    "XLF": {
-      "sector": "Finans",
-      "etf": "XLF",
-      "price": 54.85,
-      "period_return_percent": -3.18,
-      "momentum_5d_percent": -1.21,
-      "volume_ratio": 0.31,
-      "strength": 36.83708864388271,
-      "rank": 9
-    },
-    "XLY": {
-      "sector": "Tuketici Secmeli",
-      "etf": "XLY",
-      "price": 116.21,
-      "period_return_percent": -3.17,
-      "momentum_5d_percent": -1.84,
-      "volume_ratio": 0.3,
-      "strength": 35.90199191060509,
-      "rank": 10
+      "price": 87.88,
+      "period_return_percent": -1.94,
+      "momentum_5d_percent": -0.55,
+      "volume_ratio": 0.49,
+      "strength": 40.295688570605805,
+      "rank": 6
     },
     "XLB": {
       "sector": "Malzeme",
       "etf": "XLB",
-      "price": 48.93,
-      "period_return_percent": -4.83,
-      "momentum_5d_percent": -0.77,
-      "volume_ratio": 0.52,
-      "strength": 34.17676507691046,
+      "price": 48.92,
+      "period_return_percent": -4.6,
+      "momentum_5d_percent": -0.79,
+      "volume_ratio": 0.94,
+      "strength": 39.6220365139275,
+      "rank": 7
+    },
+    "XLK": {
+      "sector": "Teknoloji",
+      "etf": "XLK",
+      "price": 162.99,
+      "period_return_percent": -1.39,
+      "momentum_5d_percent": -2.29,
+      "volume_ratio": 0.71,
+      "strength": 38.7841913727238,
+      "rank": 8
+    },
+    "XLU": {
+      "sector": "Kamu Hizmeti",
+      "etf": "XLU",
+      "price": 42.62,
+      "period_return_percent": -2.1,
+      "momentum_5d_percent": -1.68,
+      "volume_ratio": 0.68,
+      "strength": 38.28175223868847,
+      "rank": 9
+    },
+    "XLF": {
+      "sector": "Finans",
+      "etf": "XLF",
+      "price": 54.9,
+      "period_return_percent": -3.04,
+      "momentum_5d_percent": -1.12,
+      "volume_ratio": 0.74,
+      "strength": 37.25100755796399,
+      "rank": 10
+    },
+    "XLY": {
+      "sector": "Tuketici Secmeli",
+      "etf": "XLY",
+      "price": 116.83,
+      "period_return_percent": -3.55,
+      "momentum_5d_percent": -1.32,
+      "volume_ratio": 0.73,
+      "strength": 35.92469051503512,
       "rank": 11
     }
   },
   "etf_bonus": {
+    "XLRE": 6.0,
     "XLE": 6.0,
     "XLC": 6.0,
-    "XLRE": 6.0,
-    "XLK": 0.0,
     "XLV": 0.0,
     "XLI": 0.0,
-    "XLU": 0.0,
     "XLP": 0.0,
+    "XLB": 0.0,
+    "XLK": 0.0,
+    "XLU": -5.0,
     "XLF": -5.0,
-    "XLY": -5.0,
-    "XLB": -5.0
+    "XLY": -5.0
   },
   "ranked": [
+    "XLRE",
     "XLE",
     "XLC",
-    "XLRE",
-    "XLK",
     "XLV",
     "XLI",
-    "XLU",
     "XLP",
+    "XLB",
+    "XLK",
+    "XLU",
     "XLF",
-    "XLY",
-    "XLB"
+    "XLY"
   ]
 }

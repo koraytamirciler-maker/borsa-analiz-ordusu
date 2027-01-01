@@ -1,0 +1,18 @@
+[
+  {
+    "forecast_date": "2026-12-31",
+    "ticker": "AMT",
+    "forecast_pct": -2.68,
+    "actual_pct": 0.21,
+    "last_price_now": 195.84,
+    "correct": false
+  },
+  {
+    "forecast_date": "2026-12-31",
+    "ticker": "MRK",
+    "forecast_pct": -0.66,
+    "actual_pct": 0.43,
+    "last_price_now": 137.39,
+    "correct": false
+  }
+]
