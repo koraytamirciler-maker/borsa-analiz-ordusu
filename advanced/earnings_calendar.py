@@ -97,7 +97,7 @@ class EarningsCalendar:
             lines.append(f"  ${e.get('ticker', '-')} - {e.get('date', '-')} ({zaman})")
         lines.append("")
         lines.append("Earnings oncesi/sonrasi hareketlilik olabilir.")
-        lines.append("#Earnings #Borsa #Yatirim")
+        lines.append("#Earnings #Yatirim")
         return "\n".join(lines)
 
     def _mock_earnings(self, days_ahead: int) -> List[Dict[str, Any]]:

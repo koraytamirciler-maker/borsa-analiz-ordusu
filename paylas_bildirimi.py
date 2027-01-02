@@ -132,6 +132,33 @@ PAYLASIM_SAATLERI = {"09": "09:00", "16": "16:30", "21": "21:30"}
 
 
 def gonder(slot: str) -> bool:
+    from advanced.telefon_bildirim import send_push
+
+    saat = PAYLASIM_SAATLERI.get(slot, "")
+
+    # --- X KEŞİF KURALI: günlük 2 paylaşım limiti ---
+    try:
+        import x_kesif_kurallari as kesif
+    except Exception:  # noqa: BLE001
+        kesif = None
+
+    karar = {"karar": "GONDER", "gerekce": ""}
+    if kesif is not None:
+        karar = kesif.paylasim_karari(slot)
+        if karar["karar"] == "ATLA":
+            ok_atla = send_push(
+                f"⛔ GÜNLÜK PAYLAŞIM LİMİTİ · {saat}",
+                karar["gerekce"],
+                tags="no_entry",
+                priority=4,
+            )
+            print(f"[{slot}] Limit nedeniyle ATLANDI: {ok_atla}")
+            if not ok_atla:
+                # Uyarı gidemedi -> fail-open: içerik yine de gitsin
+                print(f"[{slot}] Uyarı push'u başarısız - içerik gönderiliyor.")
+            else:
+                return True
+
     etiket, metin, grafik = icerik_sec(slot)
     if not metin.strip():
         print(f"[{slot}] Gonderilecek icerik yok - atlandi.")
@@ -140,13 +167,13 @@ def gonder(slot: str) -> bool:
     # Metin SADECE paylasilacak hali olmali: baslik/etiket harici bos satir yok
     govde = metin.strip()
 
+    # X keşif kuralı: en fazla 2 etiket (fazlası spam sayılıyor)
+    if kesif is not None:
+        govde = kesif.etiket_kisitle(govde)
+
     # ntfy ~4KB limiti
     if len(govde.encode("utf-8")) > 3800:
         govde = govde[:3800]
-
-    from advanced.telefon_bildirim import send_push
-
-    saat = PAYLASIM_SAATLERI.get(slot, "")
     var_gorsel = bool(grafik and grafik.exists())
 
     # --- 1) METIN BILDIRIMI (gorselsiz) ---
@@ -161,6 +188,21 @@ def gonder(slot: str) -> bool:
     )
     print(f"[{slot}] Metin bildirimi: {'gönderildi ✓' if ok_metin else 'BAŞARISIZ'}")
     print(f"  Başlık: {baslik}")
+
+    # Sayacı güncelle (X keşif kuralı: günlük 2 paylaşım limiti)
+    if ok_metin and kesif is not None:
+        kesif.paylasim_kaydet(slot)
+
+    # 3. paylaşım uyarısı (araştırma verisi yetersizken deney sürer)
+    if ok_metin and karar.get("karar") == "GONDER_UYARILI":
+        send_push(
+            "⚠️ GÜNLÜK PAYLAŞIM LİMİTİ aşıldı",
+            karar.get("gerekce", "")
+            + "\nAraştırma verisi yetersiz olduğu için içerik gönderildi; "
+            "veri yeterli olunca bu slot otomatik ayıklanacak.",
+            tags="warning",
+            priority=4,
+        )
 
     # --- 2) GRAFIK BILDIRIMI (ayni anda, icerigi paylasim saatiyle) ---
     ok_grafik = True

@@ -135,5 +135,5 @@ class CurrencyImpact:
         lines.append(f"TOPLAM (yaklasik): %{impact.get('approx_total_return_percent', 0)}")
         lines.append("")
         lines.append("Kur degisimi getiriyi etkiler.")
-        lines.append("#DolarKuru #USDTRY #Yatirim")
+        lines.append("#DolarKuru #USDTRY")
         return "\n".join(lines)

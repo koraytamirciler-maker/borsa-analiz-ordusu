@@ -178,6 +178,6 @@ class TweetAgent(BaseAgent):
             lines.append("TABLO:")
             lines.append(table_md)
         lines.append("")
-        lines.append("#Borsa #NASDAQ #" + ticker + " #TekHisse #Yatirim")
+        lines.append("#Borsa #" + ticker)
         lines.append("=" * 50)
         return "\n".join(lines)

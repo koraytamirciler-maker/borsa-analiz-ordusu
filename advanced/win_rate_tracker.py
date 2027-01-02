@@ -164,7 +164,7 @@ class WinRateTracker:
         lines.append(f"Bekleyen: {s['pending']}")
         lines.append("")
         lines.append("Tahminlerimiz gercektir, YTD degildir.")
-        lines.append("#Borsa #KazanmaOrani #Yatirim")
+        lines.append("#KazanmaOrani #Yatirim")
         return "\n".join(lines)
 
 

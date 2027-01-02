@@ -463,9 +463,9 @@ class XGrowthAgent:
                 f"({best['name']})"
             )
 
-        hashtags = f"#{ticker} #Borsa #Yatirim"
+        hashtags = f"#{ticker} #Borsa"
         if kind == "temettu":
-            hashtags = f"#{ticker} #Temettu #Yatirim"
+            hashtags = f"#{ticker} #Temettu"
         lines.append(hashtags)
         lines.append(f"— {now.strftime('%d.%m.%Y')}")
 
@@ -729,19 +729,24 @@ class XGrowthAgent:
             for rule in error_lessons["rules"]:
                 tips.append(f"   ✗ {rule}")
 
-        # Genel buyume kurallari
+        # Genel buyume kurallari + X KESIF KURALLARI (merkezi modul)
         tips.append(
             "📈 GUCLENDIRME: Gunluk 2 tweet (borsa + temettu) + "
             "1 trend yorumu = tutarli gorunurluk."
         )
-        tips.append(
-            "💬 ETKILESIM: Her tweet'in sonuna soru ekle - "
-            "yanit orani artar, algoritma one cikarir."
-        )
-        tips.append(
-            "🏷️ ETIKETLER: #Borsa #NASDAQ #Temettu + trend etiketi. "
-            "3-5 etiket ideal, fazlasi spam sayilir."
-        )
+        try:
+            import x_kesif_kurallari as _kesif
+
+            tips.extend(_kesif.ogrenme_ipuclari())
+        except Exception:  # noqa: BLE001
+            tips.append(
+                "💬 ETKILESIM: Her tweet'in sonuna soru ekle - "
+                "yanit orani artar, algoritma one cikarir."
+            )
+            tips.append(
+                "🏷️ ETIKETLER: En fazla 2 etiket (#Borsa + bir tanesi) - "
+                "fazlasi spam sayilir."
+            )
 
         return tips
 
@@ -807,7 +812,7 @@ class XGrowthAgent:
                 f"💡 İpucu: Bu tweet'i {best['hours_tr']} arasında "
                 f"paylaş — {best['name']}."
             )
-        lines.append(f"#{topic.replace(' ', '')} #Borsa #Yatirim")
+        lines.append(f"#{topic.replace(' ', '')} #Borsa")
         lines.append(f"— {now.strftime('%d.%m.%Y %H:%M')}")
 
         return "\n".join(lines)

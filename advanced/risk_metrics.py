@@ -122,5 +122,5 @@ class RiskMetrics:
         lines.append(f"Risk Seviyesi: {risk.get('risk_level', '-')}")
         lines.append("")
         lines.append("Risk metrikleri gecmis verilere dayanir.")
-        lines.append("#RiskAnalizi #Borsa #Yatirim")
+        lines.append("#RiskAnalizi #Yatirim")
         return "\n".join(lines)

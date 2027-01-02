@@ -69,7 +69,7 @@ class XTemplateAgent(BaseDividendAgent):
             data={
                 "templates": templates,
                 "template_count": len(templates),
-                "hashtags": "#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa",
+                "hashtags": "#Temettu #Yatirim",
             },
             summary=summary,
             confidence=0.85,
@@ -100,7 +100,7 @@ class XTemplateAgent(BaseDividendAgent):
             "",
             "⚠️ Bu YTD degil, belirli tarih araligi analizidir.",
             "",
-            " ".join(["#Temettu", "#AmerikanHisse", "#DolarGetirisi", "#Yatirim", "#Borsa"]),
+            " ".join(["#Temettu", "#Yatirim"]),
             "",
             "═══════════════════════════════════════════",
         ]
@@ -127,7 +127,7 @@ class XTemplateAgent(BaseDividendAgent):
             "",
             "Duzgun temettu secimiyle gunluk pasif gelir kazanabilirsiniz.",
             "",
-            " ".join(["#Temettu", "#AmerikanHisse", "#DolarGetirisi", "#Yatirim", "#Borsa"]),
+            " ".join(["#Temettu", "#Yatirim"]),
             "",
             "════════════════════════════════════════════",
         ]
@@ -148,7 +148,7 @@ class XTemplateAgent(BaseDividendAgent):
             "",
             "Vergi sonrasi net geliriniz bu kadar.",
             "",
-            " ".join(["#Temettu", "#AmerikanHisse", "#DolarGetirisi", "#Yatirim", "#Borsa"]),
+            " ".join(["#Temettu", "#Yatirim"]),
             "",
             "════════════════════════════════════════════",
         ]
@@ -164,7 +164,7 @@ class XTemplateAgent(BaseDividendAgent):
             "Temettu getirisi saglikli hisseleri takip etmeyi unutmayin.",
             "Duzgun secimle gunluk pasif gelir kazanabilirsiniz.",
             "",
-            " ".join(["#Temettu", "#AmerikanHisse", "#DolarGetirisi", "#Yatirim", "#Borsa"]),
+            " ".join(["#Temettu", "#Yatirim"]),
             "",
             "════════════════════════════════════════════",
         ]
@@ -186,7 +186,7 @@ class XTemplateAgent(BaseDividendAgent):
             "",
             "Guncellenmis tahminler icin takipte kalin.",
             "",
-            " ".join(["#Temettu", "#AmerikanHisse", "#DolarGetirisi", "#Yatirim", "#Borsa"]),
+            " ".join(["#Temettu", "#Yatirim"]),
             "",
             "════════════════════════════════════════════",
         ]
@@ -208,7 +208,7 @@ class XTemplateAgent(BaseDividendAgent):
             "",
             "Eger 1 hafta once bu hisseyi $1000 ile almistaysak su an ne olurdu?",
             "",
-            " ".join(["#Temettu", "#AmerikanHisse", "#DolarGetirisi", "#Yatirim", "#Borsa"]),
+            " ".join(["#Temettu", "#Yatirim"]),
             "",
             "════════════════════════════════════════════",
         ]

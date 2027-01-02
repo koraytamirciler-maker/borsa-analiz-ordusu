@@ -605,7 +605,7 @@ def _append_share_info(
 💡 İPUÇLARI:
   • Bu tweet'i {best_time} arasında paylaş
   • Sonuna soru ekle → yorum artar, algoritma öne çıkarır
-  • 3-5 etiket ideal: #Borsa #NASDAQ #Temettu
+  • 2 etiket ideal: #Borsa #Temettu (fazlası spam - X keşif kuralı)
   • Grafikle paylaş → %300 daha fazla görüntülenme
 {'='*55}
 """
@@ -748,7 +748,7 @@ Gerekce: {reason}
 YTD degil, belirli tarih araligi analizi.
 Yatirim tavsiyesi degildir.
 
-#NASDAQ #Borsa #Yatirim #{ticker}"""
+#NASDAQ #{ticker}"""
 
     # Backtest kanit blogu ekle (varsa, tazeyse)
     bt_block = _backtest_block()
@@ -887,7 +887,7 @@ NEDEN SECILDI:
 NEDEN IYI YATIRIM:
 {investment_reason}
 
-#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #{ticker}"""
+#Temettu #{ticker}"""
 
     # Backtest kanit blogu ekle (varsa, tazeyse)
     bt_block = _backtest_block()

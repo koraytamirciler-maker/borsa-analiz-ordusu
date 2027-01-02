@@ -160,5 +160,5 @@ class PortfolioSimulator:
             )
         lines.append("")
         lines.append("Sanal portfoy simulasyonudur.")
-        lines.append("#Portfoy #Borsa #Yatirim")
+        lines.append("#Portfoy #Yatirim")
         return "\n".join(lines)

@@ -239,7 +239,7 @@ def hazir_tweet(secilen: List[Dict[str, Any]]) -> str:
         "",
         aci,
         "",
-        f"#Borsa #Yatirim {hashtag}",
+        f"#Borsa {hashtag}",
     ]
     return "\n".join(satirlar)
 

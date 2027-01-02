@@ -133,7 +133,7 @@ class SectorAnalyzer:
         if best:
             lines.append(f"En guclu sektor: {best.get('sector', '-')}")
         lines.append("")
-        lines.append("#SektorAnalizi #Borsa #Yatirim")
+        lines.append("#SektorAnalizi #Yatirim")
         return "\n".join(lines)
 
     def _mock_sectors(self) -> List[Dict[str, Any]]:

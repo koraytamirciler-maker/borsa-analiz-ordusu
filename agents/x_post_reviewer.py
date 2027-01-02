@@ -551,17 +551,9 @@ class XPostReviewer:
                 })
 
             # 3) ETİKET (HASHTAG) KONTROLU
+            #    Sayı limiti artık merkezi x_kesif_kurallari modülünde
+            #    (en fazla 2 etiket). Burada sadece TEKRAR kontrolü.
             hashtags = re.findall(r"#(\w+)", tweet)
-            if len(hashtags) > 5:
-                errors.append({
-                    "type": "ETİKET FAZLALIĞI",
-                    "severity": "UYARI",
-                    "detail": (
-                        f"{prefix}{len(hashtags)} etiket — "
-                        "spam görünümü, 3-5 ideal."
-                    ),
-                    "fix": "En fazla 5 etiket bırak.",
-                })
             # Ayni etiket tekrari
             dup_tags = [
                 t for t in set(hashtags)
@@ -636,6 +628,18 @@ class XPostReviewer:
                         "fix": "Tekrarı kaldır.",
                     })
                     break
+
+            # 7) X KEŞİF KURALLARI (merkezi modül: kural 2/3/4/5)
+            #    - en fazla 2 etiket
+            #    - "takip edin" ricası yok
+            #    - niş odak (savaş/jeopolitik vs finans çerçevesi)
+            #    - çok kısa + soru/rakamsız metin (kendi analizini ekle)
+            try:
+                import x_kesif_kurallari as _kesif
+
+                errors.extend(_kesif.kesif_kontrolu(tweet, prefix))
+            except Exception:  # noqa: BLE001
+                pass
 
         return errors
 

@@ -92,9 +92,13 @@ GUNLUK_PLAN: List[Dict[str, Any]] = [
     {
         "start": 18.0,
         "end": 19.0,
-        "action": "YORUM TURU",
-        "what": "Paylaşımdan sonraki 1 saat: tüm yorumlara cevap ver.",
-        "why": "İlk saat içindeki cevaplar etkileşimi katlar",
+        "action": "YORUM TURU (İLK 30 DK KRİTİK)",
+        "what": (
+            "Paylaşımdan SONRA İLK 30 DAKİKA: gelen tüm yorumlara CEVAP "
+            "VER (erken etkileşim keşif sinyalidir). Sonra beğeni/yorum "
+            "turuna devam et."
+        ),
+        "why": "X: ilk 30 dk'daki yanıtlar algoritma keşfini tetikler",
     },
     {
         "start": 19.0,
@@ -208,10 +212,21 @@ def build_plan(now: Optional[datetime] = None) -> str:
     lines.append("")
     lines.append("KISA KURALLAR:")
     lines.append("• Paylaşım → sabah 09-11 veya açılış 16:30-18:00")
-    lines.append("• Yorum → her paylaşımın ardından 1 saat içinde")
+    lines.append(
+        "• GÜNDE EN FAZLA 2 paylaşım (X keşif kuralı: 5-6 paylaşım "
+        "cezalandırılır)"
+    )
+    lines.append(
+        "• Her paylaşımda SORU + kendi analizi; en fazla 2 etiket; "
+        "\"takip edin\" deme"
+    )
+    lines.append(
+        "• Yorum → paylaşımdan SONRA İLK 30 DAKİKA içinde (kritik)"
+    )
     lines.append("• RT → 19:00-21:30 (dinlenme saati, pasif etkileşim)")
     lines.append("• Akşam 18:00-23:00 genel içerikte ZAYIF - ısrar etme")
     lines.append("• En iyi günler: Çarşamba > Salı > Perşembe")
+    lines.append("• Niş odak: vergi, temettü, ABD hisse analizi")
     lines.append("")
     lines.append("Yatırım tavsiyesi değildir.")
 
@@ -256,7 +271,32 @@ def bildir(kisa: bool = True, gorsel: Optional[str] = None) -> bool:
 
 
 # Hatirlatma gonderilecek saatler (TRT) - her saat basi spam olmasin
-HATIRLATMA_SAATLERI = {8, 9, 11, 14, 16, 18, 19, 21, 23}
+# 17 ve 22: paylasimdan SONRA ilk 30 dakika yanit hatirlatmasi (X kurali)
+HATIRLATMA_SAATLERI = {8, 9, 11, 14, 16, 17, 18, 19, 21, 22, 23}
+
+
+def _ilk_30dk_hatirlatmasi(saat: int) -> Optional[tuple]:
+    """16:30/21:30 paylasimindan sonraki ilk 30 dk icin ozel mesaj.
+
+    Dönüş: (baslik, metin) ya da bu saatte ozel mesaj yoksa None.
+    """
+    if saat == 17:
+        return (
+            "⏱ İlk 30 dakika · 16:30 paylaşımı",
+            "16:30 paylaşımına gelen yanıtlara ŞİMDİ cevap ver.\n"
+            "X kuralı: paylaşımdan sonraki ilk 30 dakikadaki erken "
+            "etkileşim keşif sinyalidir — görünürlüğü bu pencere belirler.\n"
+            "Günde en fazla 2 paylaşım: bugün 2. slot 21:30'da.",
+        )
+    if saat == 22:
+        return (
+            "⏱ İlk 30 dakika · 21:30 paylaşımı",
+            "21:30 paylaşımına gelen yanıtlara ŞİMDİ cevap ver.\n"
+            "X kuralı: ilk 30 dakikadaki erken etkileşim keşif "
+            "sinyalidir.\n"
+            "Bugünkü paylaşımlar tamam — yarına kadar yeni paylaşım yok."
+        )
+    return None
 
 
 def bildir_saatlik() -> bool:
@@ -285,6 +325,15 @@ def bildir_saatlik() -> bool:
         )
     except Exception:  # noqa: BLE001
         pass
+
+    # Once ozel mesaj (ilk 30 dk yanit kurali), yoksa normal plan
+    ozel = _ilk_30dk_hatirlatmasi(now.hour)
+    if ozel:
+        from advanced.telefon_bildirim import send_push
+
+        baslik, metin = ozel
+        return send_push(baslik, metin, tags="hourglass", priority=4)
+
     return bildir(kisa=True)
 
 

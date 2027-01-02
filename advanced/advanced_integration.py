@@ -146,7 +146,7 @@ class AdvancedAnalyzer:
         parts.append("YTD degil, belirli tarih araligi analizi.")
         parts.append("Yatirim tavsiyesi degildir.")
         parts.append("")
-        parts.append(f"#NASDAQ #Borsa #Yatirim #{ticker}")
+        parts.append(f"#NASDAQ #{ticker}")
 
         text = "\n".join(parts)
 
@@ -322,7 +322,7 @@ class AdvancedAnalyzer:
         parts.append("Vergi sonrasi net gelir de hesaplandi.")
         parts.append("Yatirim tavsiyesi degildir.")
         parts.append("")
-        parts.append("#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa")
+        parts.append("#Temettu #Yatirim")
 
         text = "\n".join(parts)
 

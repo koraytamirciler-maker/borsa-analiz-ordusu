@@ -149,7 +149,7 @@ AGENDA_TEMPLATE = (
     "Günün öne çıkanları:\n"
     "{bullets}\n\n"
     "Sizce haftaya nasıl girilir? 👇\n"
-    "#Borsa #PiyasaGundemi #Yatirim"
+    "#Borsa #Yatirim"
 )
 
 
@@ -348,7 +348,7 @@ def dividend_research_tweet() -> str:
         "Sizce hangisi daha önemli: yüksek verim mi, "
         "temettü büyümesi mi? 👇",
         "",
-        "#Temettu #AmerikanHisse #Yatirim #Egitim",
+        "#Temettu #Yatirim",
         "Yatırım tavsiyesi değildir.",
     ]
     return "\n".join(lines)
@@ -384,7 +384,7 @@ def education_tweet() -> str:
         "• 371 işlemlik backtest ile strateji test ediliyor",
         "",
         "Hangi göstergeyi daha çok merak ediyorsunuz? 👇",
-        "#Egitim #Borsa #Yatirim",
+        "#Egitim #Yatirim",
         "Yatırım tavsiyesi değildir.",
     ]
     return "\n".join(lines)
@@ -397,7 +397,7 @@ def poll_tweet() -> str:
         "📊 ANKET\n\n"
         f"{q}\n\n"
         "Oylarınızı yorumlara da yazabilirsiniz 👇\n\n"
-        "#Anket #Borsa #Yatirim"
+        "#Anket #Yatirim"
     )
 
 
@@ -469,7 +469,7 @@ def takvim_tweet() -> str:
         *bullets,
         "",
         "Hangi bilançoyu merak ediyorsunuz? 👇",
-        "#Borsa #Bilanco #Temettu #Fed #Yatirim",
+        "#Bilanco #Yatirim",
         "Yatırım tavsiyesi değildir.",
     ]
     return "\n".join(lines)
@@ -534,7 +534,7 @@ def karne_tweet() -> str:
         "şeffaflık şart.",
         "",
         "Sizce bu haftanın en iyi tahmini hangisiydi? 👇",
-        "#Karne #Borsa #Seffaflik #Yatirim",
+        "#Karne #Yatirim",
         "Yatırım tavsiyesi değildir.",
     ]
     return "\n".join(lines)
@@ -587,7 +587,7 @@ def portfoy_tweet() -> str:
         "",
         "SORU: Siz olsanız 1.000 $'ı tek hisseye mi, "
         "5 hisselik sepete mi dağıtırdınız? 👇",
-        "#Portfoy #Yatirim #Temettu #Soru",
+        "#Portfoy #Yatirim",
         "Yatırım tavsiyesi değildir.",
     ]
     return "\n".join(lines)

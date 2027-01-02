@@ -1,0 +1,8 @@
+{
+  "yeterli_veri": false,
+  "en_iyi_slot": null,
+  "zayif_slot": null,
+  "gerekce": "Araştırma verisi biriktiriliyor: FxTwitter izlenme verisiyle 16:30 vs 21:30 karşılaştırması yapılacak. Veri yeterli olunca yeterli_veri=true olacak ve paylas_bildirimi zayıf slotu otomatik atlayacak.",
+  "guncelleme": "2027-01-02",
+  "kaynak": "x_kesif_kurallari.py şeması - zaman_arastirmaci.py dolduracak"
+}

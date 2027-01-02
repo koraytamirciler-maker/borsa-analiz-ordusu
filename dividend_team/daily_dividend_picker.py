@@ -968,6 +968,6 @@ Yillik Temettu Geliri: ${1000 * div_yield / 100:,.2f}
 20 Yilda Toplam Temettu: ${1000 * div_yield / 100 * 20:,.2f}
 
 Yatirim tavsiyesi degildir.
-#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #{ticker}"""
+#Temettu #{ticker}"""
 
         return tweet

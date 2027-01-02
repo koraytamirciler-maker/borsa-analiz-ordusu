@@ -296,7 +296,7 @@ class WeeklyPerformanceAgent:
             "Her tahmin giriş fiyatı + hedef ile önceden paylaşıldı.",
             "Sonuç şeffaf. 📌",
             "",
-            "#Borsa #Yatirim #Getiri",
+            "#Borsa #Yatirim",
         ])
         return "\n".join(lines)
 

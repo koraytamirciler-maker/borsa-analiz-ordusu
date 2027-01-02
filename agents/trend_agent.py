@@ -360,7 +360,7 @@ class TrendAgent:
                 )
 
         parts.append("")
-        parts.append(f"#{topic.replace(' ', '')} #Borsa #X")
+        parts.append(f"#{topic.replace(' ', '')} #Borsa")
         parts.append(f"— {now}")
 
         return "\n".join(parts)

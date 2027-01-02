@@ -34,7 +34,7 @@ DEFAULT_INVESTMENT_USD = 1000  # Her zamani $1000 ustunden ornek
 
 # X platformu ayarlari
 X_MAX_TWEET_LENGTH = 280
-X_HASHTAGS = ["#Temettu", "#AmerikanHisse", "#DolarGetirisi", "#Yatirim", "#Borsa"]
+X_HASHTAGS = ["#Temettu", "#Yatirim"]
 
 # Gunluk rapor
 DAILY_REPORT_ENABLED = True
