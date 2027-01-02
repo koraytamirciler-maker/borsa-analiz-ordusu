@@ -348,16 +348,22 @@ class XGrowthAgent:
             paket = bugunun_paketi()
             if paket:
                 kancalar = paket.get("kancalar") or {}
+                stiller = kancalar.get("stiller") or []
                 if trend_kind == "HISSE" and trend_topic and \
                         trend_topic != ticker:
                     adaylar = kancalar.get("trend") or []
+                    secilen_stil = stiller[0] if stiller else None
                 elif trend_kind == "OLAY" and trend_topic:
                     adaylar = []
+                    secilen_stil = None
                 else:
                     adaylar = kancalar.get("stok") or []
+                    secilen_stil = stiller[1] if len(stiller) > 1 else (
+                        stiller[0] if stiller else None)
                 if adaylar:
                     opener = adaylar[day_seed % len(adaylar)]
-                    kanca_kaydet(opener)   # 30 gun tekrar hafizasina yaz
+                    # 30 gun tekrar hafizasina + stil egitimine yaz
+                    kanca_kaydet(opener, stil=secilen_stil)
         except Exception:  # noqa: BLE001
             opener = None
 

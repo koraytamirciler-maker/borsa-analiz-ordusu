@@ -206,6 +206,7 @@ class XPostReviewer:
         if post_text:
             errors = self.analyze_text(post_text)
             result["errors"] = errors
+            result["post_text"] = post_text   # bildirimde ne yazacagini goster
             if errors:
                 self._save_lessons(errors, post_text)
                 result["lessons_updated"] = True
@@ -699,54 +700,54 @@ class XPostReviewer:
     # ==================================================================
     # BILDIRIM (Windows toast)
     # ==================================================================
+    @staticmethod
+    def _turkcelestir(metin: str) -> str:
+        """ASCII Turkce kelimeleri dogru karakterlere cevirir.
+
+        Ornek: 'yatirim tavsiyesi degildir' -> 'yatirim tavsiyesi degildir'
+        """
+        def degistir(m: "re.Match[str]") -> str:
+            kelime = m.group(0)
+            return TYPOS.get(kelime.lower(), kelime)
+
+        return re.sub(r"[A-Za-zçğıöşüÇĞİÖŞÜ]+", degistir, metin)
+
     def _notify(self, result: Dict[str, Any]) -> None:
-        """Yeni paylasim / hata icin Windows bildirimi gonderir."""
-        baslik = "X İnceleme Botu - @koraygetiri"
-        metin_parts = []
+        """KISA bildirim: sadece ne yazman gerektigi (Turkce, oz).
 
-        if result.get("new_post"):
-            metin_parts.append(
-                f"🔔 Yeni paylaşım tespit edildi! "
-                f"(toplam {result.get('post_count', '?')} tweet)"
-            )
-
+        Uzun hata raporu dosyaya yazilir; telefona SADECE duzeltilmis
+        tweet metni + en fazla 2 kisa duzeltme notu gider.
+        """
         errors = result.get("errors", [])
-        if errors:
-            hatalar = [
-                e for e in errors if e["severity"] == "HATA"
-            ]
-            uyarilar = [
-                e for e in errors if e["severity"] == "UYARI"
-            ]
-            metin_parts.append(
-                f"🐛 {len(hatalar)} hata, {len(uyarilar)} uyarı bulundu:"
-            )
-            for e in errors[:4]:
-                metin_parts.append(f"• {e['detail'][:70]}")
-            metin_parts.append(
-                "Detay: x_paylasim/inceleme/ klasörü"
-            )
-            metin_parts.append(
-                "Dersler kaydedildi → yazı ajanı eğitildi ✓"
-            )
+        hatalar = [e for e in errors if e["severity"] == "HATA"]
+        post_text = (result.get("post_text") or "").strip()
+
+        if hatalar:
+            baslik = f"✏️ Düzeltmen gereken {len(hatalar)} hata"
         elif result.get("new_post"):
-            metin_parts.append("✅ Hata bulunamadı, metin temiz.")
-            if result.get("method") is None:
-                metin_parts.append(
-                    "💡 Metin çekilemedi: metni veya tweet linkini "
-                    "data/x_inbox.txt'ye yapıştır, bir sonraki "
-                    "çalıştırmada analiz edeyim."
-                )
+            baslik = "✅ Tweet temiz — paylaşmaya hazır"
+        else:
+            baslik = "📝 Tweet kontrolü"
 
-        # Profil kaynağı yoksa inbox rehberi ekle
-        if result.get("post_count") is None and not errors:
-            metin_parts.append(
-                "📩 Inbox: data/x_inbox.txt'ye paylaştığın metni "
-                "veya tweet linkini yapıştır → hata analizi + "
-                "bildirim alırsın."
+        # Metni otomatik Turkcelestir + kisa tut
+        metin = self._turkcelestir(post_text) if post_text else ""
+        if len(metin) > 800:
+            metin = metin[:800].rsplit(" ", 1)[0] + "…"
+
+        satirlar: List[str] = []
+        if metin:
+            satirlar.append("YAZMAN GEREKEN:")
+            satirlar.append(metin)
+        if hatalar:
+            satirlar.append("")
+            for e in hatalar[:2]:
+                satirlar.append(f"⚠️ {e['fix'][:80]}")
+        if not satirlar:
+            satirlar.append(
+                "Yeni paylaşım yok. Metni data/x_inbox.txt'ye "
+                "yapıştırırsan hemen incelerim."
             )
-
-        metin = "\n".join(metin_parts)
+        metin = "\n".join(satirlar)
 
         # Sonucu inceleme klasorune de yaz
         try:

@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-02",
+  "kaynak_sayisi": 6,
+  "icerik_sayisi": 61,
+  "secilen": [
+    {
+      "kaynak": "Yahoo Finance",
+      "baslik": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000",
+      "baslik_tr": "Warren Buffett, Bu Vanguard Index Fonunu Satın Alın - Aylık 500 Doları 961.000 Dolara Dönüştürebilir Dedi",
+      "puan": 50,
+      "kategori": "YAPAY ZEKÂ / ÇİP",
+      "url": "https://www.fool.com/investing/2027/01/02/warren-buffett-said-buy-vanguard-index-fund-turn-500-to-961100/?.tsrc=rss"
+    },
+    {
+      "kaynak": "Investing-ETF",
+      "baslik": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
+      "baslik_tr": "İran savaşının tırmanması ve Fed'in faiz artırımı endişelerinin sarsılmasından dolayı Bitcoin 47.000 doların altına düştü",
+      "puan": 50,
+      "kategori": "FED / FAİZ",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642"
+    },
+    {
+      "kaynak": "SeekingAlpha",
+      "baslik": "Israel targets Iran's supreme leader as Trump cites chemical weapons threat",
+      "baslik_tr": "Trump kimyasal silah tehdidine dikkat çekerken İsrail İran'ın dini liderini hedef alıyor",
+      "puan": 50,
+      "kategori": "PERAKENDE",
+      "url": "https://seekingalpha.com/news/4687975-israel-targets-irans-supreme-leader-as-trump-cites-chemical-weapons-threat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    }
+  ],
+  "hazir_tweet": "🔥 GÜNÜN EN ÇOK KONUŞULANI:\n“Warren Buffett, Bu Vanguard Index Fonunu Satın Alın - Aylık 500 Doları 961.000 Dolara Dönüştürebilir Dedi”\n\nYAPAY ZEKÂ / ÇİP ilk çıktığında kimse ciddiye almamıştı; bugün aynı hikâyenin yeni bölümü.\n\n#Borsa #Yatirim #YAPAY"
+}

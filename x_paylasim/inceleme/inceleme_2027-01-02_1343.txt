@@ -1,0 +1,24 @@
+✏️ Düzeltmen gereken 1 hata
+==================================================
+YAZMAN GEREKEN:
+2 HAFTADA %2.8 getiri HEDEFI
+hisse: $XOM - RSI 54 AL sinyali
+yatırım tavsiyesi değildir. #borsa #borsa #yatırım
+
+⚠️ Tekrar eden etiketi kaldır.
+
+Detayli hatalar:
+[
+  {
+    "severity": "HATA",
+    "type": "TEKRAR EDEN ETİKET",
+    "detail": "#Borsa 2 kez",
+    "fix": "Tekrar eden etiketi kaldır."
+  },
+  {
+    "severity": "UYARI",
+    "type": "ETKİLEŞİM EKSİK",
+    "detail": "Soru yok",
+    "fix": "Sonuna kısa bir soru ekle."
+  }
+]

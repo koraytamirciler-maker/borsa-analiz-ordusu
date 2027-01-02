@@ -154,8 +154,55 @@ def trend_konulari(kaynaklar: Dict[str, List[str]],
 
 
 # ------------------------------------------------------------------
-# 3) TEKRARSIZ TREND ACILISLARI
+# 3) TEKRARSIZ + FARKLILAŞTIRILMIŞ TREND ACILISLARI
 # ------------------------------------------------------------------
+# 6 farkli KANCA STILI - her tweet farklı bir "şekil" alsın diye.
+# Sistem her gun en az kullanilan stili secer (otomatik rotasyon),
+# boylece "Herkes X derken..." kalıbı 30 gun boyunca tekrar etmez.
+STILLER: Dict[str, List[str]] = {
+    "soru": [
+        "Bugün {etiket} gündeminin kalbi ne atıyor? Biz rakamlara daldık: sonuç şu.",
+        "{etiket} hakkında herkes konuşuyor — ama sorulmayan soru şu: fiyat neyi indiriyor?",
+        "Neden bu haber {etiket} cephesinde bu kadar büyütülüyor? Kısaca açıklıyoruz.",
+        "{etiket} rüzgârında ilk soru: bu çıkış sürdürülebilir mi?",
+        "Tek soru: {etiket} manşetleriyle tablo aynı şeyi mi söylüyor?",
+    ],
+    "karsi": [
+        "Kalabalık {etiket} peşinde; biz rotayı tersine çeviriyoruz.",
+        "Herkes {etiket} derken, biz rakamların gösterdiği başka bir hikâyeye bakıyoruz.",
+        "Akış {etiket} kaynıyor — ama sakin yükseliş başka yerde olabilir.",
+        "{etiket} trendine binen kalabalık unutuyor: çıkış planı olmayan pozisyon, pozisyon değildir.",
+        "Popüler olan {etiket} değil, popüler olmayan fırsat: radarın arka sayfası.",
+    ],
+    "veri": [
+        "{etiket} günde onlarca haberde — biz 3 rakama baktık: işte sonuç.",
+        "{etiket} için sayılar net: hangi gösterge ne diyor, tek tek.",
+        "Gürültüyü ayıkladık: {etiket} hakkında konuşulanın özü şu üç veri.",
+        "Manşet {etiket} derken tablo başka konuşuyor — farkı gösteriyoruz.",
+        "{etiket} hakkında3 rakam: biri yalan söylemez, ikisi yalan söyler.",
+    ],
+    "hikaye": [
+        "{etiket} ilk çıktığında kimse ciddiye almamıştı; bugün aynı hikâyenin yeni bölümü.",
+        "Bu hikâyeyi geçen ay görmüştük: {etiket} versiyonu bu kez daha hızlı.",
+        "Bir haber döngüsü nasıl doğar? {etiket} örneğinde24 saatlik zaman çizelgesi.",
+        "Dün {etiket} yoktu, bugün her yerde — arada ne oldu? Kronoloji basit.",
+    ],
+    "uyari": [
+        "Dikkat: {etiket} rüzgârı yarın dinerse ne olur? Senaryoyu hazırladık.",
+        "{etiket} hızla yükselirken unutulan risk: volatilite nerede saklanıyor?",
+        "Herkes alırken sormak gereken: {etiket} için çıkış planı hazır mı?",
+        "{etiket} coşkunun gölgesinde kalan uyarı: kimse dur demeden biz diyoruz.",
+    ],
+    "kisa": [
+        "{etiket} patladı —3 satırda ne olduğunu anlatıyoruz.",
+        "{etiket} bugün akışın kralı. Peki biz ne yapıyoruz? Kısaca ↓",
+        "Tek cümlelik özet: {etiket} ve rakamların söylediği ↓",
+        "{etiket} ↑ manşetler ↑ ama biz tek satırda özetliyoruz:",
+    ],
+}
+STIL_SIRA = list(STILLER.keys())
+
+
 def _hafiza_oku() -> List[Dict[str, str]]:
     try:
         veri = json.loads(KANCA_HAFIZA.read_text(encoding="utf-8"))
@@ -174,14 +221,43 @@ def _hafiza_yaz(kayitlar: List[Dict[str, str]]) -> None:
     )
 
 
-def kanca_kaydet(kanca: str) -> None:
-    """Bir kanca kullanildi olarak isaretler (tekrar engeli)."""
+def kanca_kaydet(kanca: str, stil: Optional[str] = None) -> None:
+    """Bir kanca kullanildi olarak isaretler (tekrar engeli + stil egitimi)."""
     kayitlar = _hafiza_oku()
     kayitlar.append(
         {"date": datetime.now().strftime("%Y-%m-%d"),
-         "text": kanca[:120]}
+         "text": kanca[:120],
+         "stil": stil or ""}
     )
     _hafiza_yaz(kayitlar)
+
+
+def _stil_sayimi(gun: int = 30) -> Dict[str, int]:
+    """Son N gunun stil kullanim sayimi (bos/gesmis kayitlar elenir)."""
+    sinir = (datetime.now() - timedelta(days=gun)).strftime("%Y-%m-%d")
+    sayim: Dict[str, int] = {s: 0 for s in STIL_SIRA}
+    for k in _hafiza_oku():
+        if k.get("date", "") >= sinir and k.get("stil") in sayim:
+            sayim[k["stil"]] += 1
+    return sayim
+
+
+def _stil_sec(adet: int = 2) -> List[str]:
+    """En az kullanilan stil(ler)i secer - gunluk otomatik rotasyon.
+
+    Esitlik durumunda gunun moduna gore dondurur (her gun farkli baslar).
+    """
+    sayim = _stil_sayimi(gun=7)          # haftalik denge yeterli
+    donus = datetime.now().toordinal()   # esitlik kirici: gun gun dondur
+    sirali = sorted(
+        STIL_SIRA,
+        key=lambda s: (sayim.get(s, 0), (STIL_SIRA.index(s) + donus) % len(STIL_SIRA)),
+    )
+    return sirali[:adet]
+
+
+def _doldur(sablon: str, etiket: str, ikinci: str) -> str:
+    return sablon.format(etiket=etiket, ikinci=ikinci)
 
 
 def _tekrar_mi(kanca: str, hafiza: List[Dict[str, str]]) -> bool:
@@ -194,37 +270,83 @@ def _tekrar_mi(kanca: str, hafiza: List[Dict[str, str]]) -> bool:
 
 
 def taze_kancalar(konular: List[Dict[str, str]],
-                  adet: int = 3) -> Dict[str, List[str]]:
-    """Gunun trendine gore TEKRARSIZ acilis cumleleri uretir."""
+                  adet: int = 3) -> Dict[str, Any]:
+    """Gunun trendine gore TEKRARSIZ ve FARKLI STILDE acilis cumleleri.
+
+    Her gun en az kullanilan2 stil secilir; 'trend' listesi birinci,
+    'stok' listesi ikinci stilden uretilir. Secilen stiller pakete
+    yazilir ki kanca_kaydet hangi stilin kullanildigini bilsin.
+    """
     hafiza = _hafiza_oku()
     bas = konular[0] if konular else {"etiket": "PİYASA", "ornek": ""}
     ikinci = konular[1] if len(konular) > 1 else bas
     etiket = bas.get("etiket", "PİYASA")
-    ikinci_etiket = ikinci.get("etiket", "")
+    ikinci_etiket = ikinci.get("etiket", etiket)
 
-    aday_stok = [
-        f"Günün en çok konuşulanı {etiket} — biz rotayı buraya çeviriyoruz.",
-        f"Popüler hesaplar {etiket} derken, radar {ikinci_etiket} tarafına "
-        f"kaydı.",
-        f"Bugün akış {etiket} kaynıyor; sakin yükselen fırsat başka yerde.",
-        f"Kalabalık {etiket} peşinde — biz sessiz hareketi izliyoruz.",
-        f"{etiket} rüzgârını arkamıza alıp günün seçimine bakıyoruz.",
-    ]
+    stiller = _stil_sec(adet=2)
     aday_trend = [
-        f"{etiket} gündemdeyken asıl fırsatı konuşalım.",
-        f"Herkes {etiket} derken biz rakamlara baktık: sonuç şu.",
-        f"{etiket} fırtınasında radarımıza giren hisse: detaylarda.",
+        _doldur(s, etiket, ikinci_etiket) for s in STILLER[stiller[0]]
+    ]
+    aday_stok = [
+        _doldur(s, etiket, ikinci_etiket) for s in STILLER[stiller[1]]
     ]
 
-    stok = [c for c in aday_stok if not _tekrar_mi(c, hafiza)][:adet]
     trend = [c for c in aday_trend if not _tekrar_mi(c, hafiza)][:adet]
+    stok = [c for c in aday_stok if not _tekrar_mi(c, hafiza)][:adet]
 
-    # Hepsini tuketdiysek eski kayitlari temizlemeden yeni kombinasyon dene
-    if not stok:
-        stok = [f"Bugün {etiket} rüzgârında günün seçimine bakıyoruz."]
+    # Hepsini tuketdiysek tekrar filtresini gevset (yine de farkli stil)
     if not trend:
-        trend = [f"{etiket} gündemde: rakamlar ne diyor?"]
-    return {"stok": stok, "trend": trend}
+        trend = aday_trend[:adet]
+    if not stok:
+        stok = aday_stok[:adet]
+    return {"stok": stok, "trend": trend, "stiller": stiller}
+
+
+# ------------------------------------------------------------------
+# 3b) HAFTALIK KANCA EGITIMI (farklilastirma raporu)
+# ------------------------------------------------------------------
+def kanca_egit() -> str:
+    """Son30 gunun kanca istatistigini cikarir, soguk kancalari isaretler.
+
+    - En cok / en az kullanilan stil (dengesizlik raporu)
+    - 2+ kez tekrarlanan kanca metinleri ("soguk" -> rotation disi)
+    - data/kanca_egitim.json yazar, haftalik rapora satir dondurur
+    """
+    hafiza = _hafiza_oku()
+    sinir = (datetime.now() - timedelta(days=30)).strftime("%Y-%m-%d")
+    son = [k for k in hafiza if k.get("date", "") >= sinir]
+
+    sayim = _stil_sayimi(gun=30)
+    dolu = {s: n for s, n in sayim.items() if n > 0}
+    en_cok = max(dolu, key=dolu.get) if dolu else "-"
+    en_az = min(dolu, key=dolu.get) if dolu else "-"
+
+    metin_sayim: Dict[str, int] = {}
+    for k in son:
+        t = re.sub(r"\W+", "", k.get("text", "").lower())[:60]
+        if t:
+            metin_sayim[t] = metin_sayim.get(t, 0) + 1
+    soguk = sum(1 for n in metin_sayim.values() if n >= 2)
+
+    rapor = {
+        "date": datetime.now().strftime("%Y-%m-%d"),
+        "kullanilan_kanca": len(son),
+        "stil_sayimi": sayim,
+        "en_cok_stil": en_cok,
+        "en_az_stil": en_az,
+        "soguk_kanca": soguk,
+        "stil_sayisi": len(STIL_SIRA),
+        "sablon_sayisi": sum(len(v) for v in STILLER.values()),
+    }
+    (cfg.DATA_DIR / "kanca_egitim.json").write_text(
+        json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    return (
+        f"Kanca eğitimi: {len(son)} kanca /30 gün | "
+        f"en çok: {en_cok} (%{dolu.get(en_cok, 0) * 100 // max(len(son), 1)}) | "
+        f"en az: {en_az} | {soguk} tekrarlı kanca soğutuldu | "
+        f"{len(STIL_SIRA)} stil / {rapor['sablon_sayisi']} şablon havuzda"
+    )
 
 
 # ------------------------------------------------------------------
@@ -266,12 +388,17 @@ def bugunun_paketi() -> Optional[Dict[str, Any]]:
 
 
 if __name__ == "__main__":
+    if "--egitim" in sys.argv:
+        print(kanca_egit())
+        raise SystemExit(0)
     paket = uret()
     print(f"Trend yazı paketi: {DOSYA.name}")
     print(f"  Kaynak: {paket['kaynak_sayisi']} "
           f"({paket['baslik_sayisi']} başlık)")
     for k in paket["konular"]:
         print(f"  • {k['etiket']} (puan {k['puan']}): {k['ornek'][:70]}")
+    stiller = paket["kancalar"].get("stiller", [])
+    print(f"  Seçilen stiller: {', '.join(stiller)}")
     print("  Taze açılışlar:")
     for c in paket["kancalar"]["stok"]:
         print(f"    - {c}")

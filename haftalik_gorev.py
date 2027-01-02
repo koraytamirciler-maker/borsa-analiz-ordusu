@@ -91,9 +91,22 @@ def main() -> int:
     except Exception as exc:  # noqa: BLE001
         logger.warning("Haftalık rapor hatasi: %s", exc)
 
+    # 2b) KANCA EGITIMI (farklilastirma - trend acilislarinin dengesi)
+    kanca_rapor = ""
+    print("\n[2b] Kanca eğitimi (stil dengesi)...")
+    try:
+        from trend_yazi_ajan import kanca_egit
+
+        kanca_rapor = kanca_egit()
+        print(f"  {kanca_rapor}")
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("Kanca egitimi hatasi: %s", exc)
+
     # 3) BILDIRIM
     print("\n[3/3] Bildirim...")
     parts = []
+    if kanca_rapor:
+        parts.append(f"🧬 {kanca_rapor}")
     if weekly.get("total"):
         parts.append(
             f"📊 Haftalık: {weekly['total']} tahmin | "

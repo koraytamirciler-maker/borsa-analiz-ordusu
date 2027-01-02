@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-02",
+  "kullanilan_kanca": 4,
+  "stil_sayimi": {
+    "soru": 0,
+    "karsi": 0,
+    "veri": 0,
+    "hikaye": 0,
+    "uyari": 0,
+    "kisa": 0
+  },
+  "en_cok_stil": "-",
+  "en_az_stil": "-",
+  "soguk_kanca": 2,
+  "stil_sayisi": 6,
+  "sablon_sayisi": 27
+}

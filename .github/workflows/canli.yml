@@ -48,6 +48,9 @@ jobs:
       - name: Sabah araştırma raporu (09:00 - hazır paylaşım fikirleri)
         run: python icerik_aramaci.py --sabah
 
+      - name: Günün popüler finans içerikleri (15:17 - tek bildirim, Türkçe)
+        run: python populer_tweet_bildirimi.py
+
       - name: Durumu kaydet
         run: |
           git config user.name "borsa-ordu-bot"
