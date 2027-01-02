@@ -189,7 +189,7 @@
     "source_count": 3,
     "min_price": 281.25,
     "max_price": 281.25,
-    "timestamp": "2027-01-01T23:44:29.067654"
+    "timestamp": "2027-01-02T11:56:52.883187"
   },
   "NVDA": {
     "price": 134.02,
@@ -649,7 +649,7 @@
     "source_count": 3,
     "min_price": 137.39,
     "max_price": 137.39,
-    "timestamp": "2027-01-02T06:28:35.103344"
+    "timestamp": "2027-01-02T11:56:20.836754"
   },
   "SYY": {
     "price": 77.37,
@@ -764,7 +764,7 @@
     "source_count": 3,
     "min_price": 195.84,
     "max_price": 195.84,
-    "timestamp": "2027-01-02T06:28:13.188568"
+    "timestamp": "2027-01-02T11:55:59.193010"
   },
   "VZ": {
     "price": 51.16,
@@ -787,7 +787,7 @@
     "source_count": 3,
     "min_price": 51.16,
     "max_price": 51.16,
-    "timestamp": "2027-01-02T06:28:46.056079"
+    "timestamp": "2027-01-02T11:56:31.463478"
   },
   "MO": {
     "price": 76.61,
@@ -810,6 +810,52 @@
     "source_count": 3,
     "min_price": 76.61,
     "max_price": 76.61,
-    "timestamp": "2027-01-02T06:28:24.100430"
+    "timestamp": "2027-01-02T11:56:09.992759"
+  },
+  "XOM": {
+    "price": 163.73,
+    "change_percent": 0.97,
+    "sources": {
+      "yahoo": {
+        "price": 163.72999572753906,
+        "change": 1.1865757356865747
+      },
+      "yahoo_api": {
+        "price": 163.73,
+        "change": 0.5465487595185374
+      },
+      "yahoo_v8": {
+        "price": 163.73,
+        "change": 1.19
+      }
+    },
+    "verified": true,
+    "source_count": 3,
+    "min_price": 163.73,
+    "max_price": 163.73,
+    "timestamp": "2027-01-02T11:56:42.288981"
+  },
+  "QCOM": {
+    "price": 158.28,
+    "change_percent": -1.85,
+    "sources": {
+      "yahoo": {
+        "price": 158.27999877929688,
+        "change": -1.3093939640730596
+      },
+      "yahoo_api": {
+        "price": 158.28,
+        "change": -2.9433406916850693
+      },
+      "yahoo_v8": {
+        "price": 158.28,
+        "change": -1.31
+      }
+    },
+    "verified": true,
+    "source_count": 3,
+    "min_price": 158.28,
+    "max_price": 158.28,
+    "timestamp": "2027-01-02T11:57:03.614273"
   }
 }

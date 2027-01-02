@@ -1,19 +1,19 @@
 {
-  "analyzed_at": "2027-01-02T06:29:17.175872",
+  "analyzed_at": "2027-01-02T11:57:33.314985",
   "source_count": 60,
-  "trend_count": 10,
+  "trend_count": 11,
   "top_trend": {
     "topic": "GOOGL",
     "kind": "HISSE",
     "score": 128.0,
     "mentions": 60,
     "sources": [
-      "Google News - Borsa",
       "Google News - ABD Borsasi",
-      "Google News - Kazanc"
+      "Google News - Kazanc",
+      "Google News - Borsa"
     ],
     "sample_titles": [
-      "Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e",
+      "Borsa İstanbul'da 2026'nın temettü verimi en yüksek hisseleri: Yüzde 17'yi aşan verim - CNBC-e",
       "Borsa güne yükselişle başladı - Anadolu Ajansı",
       "Borsa günü yükselişle tamamladı - TRT Haber"
     ],
@@ -26,53 +26,54 @@
       "score": 128.0,
       "mentions": 60,
       "sources": [
-        "Google News - Borsa",
         "Google News - ABD Borsasi",
-        "Google News - Kazanc"
+        "Google News - Kazanc",
+        "Google News - Borsa"
       ],
       "sample_titles": [
-        "Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e",
+        "Borsa İstanbul'da 2026'nın temettü verimi en yüksek hisseleri: Yüzde 17'yi aşan verim - CNBC-e",
         "Borsa güne yükselişle başladı - Anadolu Ajansı",
         "Borsa günü yükselişle tamamladı - TRT Haber"
       ],
       "source_count": 3
     },
     {
-      "topic": "YAPAY ZEKA",
+      "topic": "KAZANC RAPORU",
       "kind": "OLAY",
-      "score": 26.4,
-      "mentions": 13,
+      "score": 26.65,
+      "mentions": 17,
       "sources": [
-        "Google News - Borsa",
         "Google News - ABD Borsasi",
         "Google News - Kazanc"
       ],
       "sample_titles": [
+        "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - Yahoo Finance",
+        "Sandisk's Nearly $94 Billion in Contracted Revenue Could Signal a New Era for Memory Stocks - Nasdaq",
+        "Non-revenue water: Tackling water loss one ‘district’ at a time - San Antonio Water System"
+      ],
+      "source_count": 2
+    },
+    {
+      "topic": "YAPAY ZEKA",
+      "kind": "OLAY",
+      "score": 16.48,
+      "mentions": 8,
+      "sources": [
+        "Google News - ABD Borsasi",
+        "Google News - Kazanc",
+        "Google News - Borsa"
+      ],
+      "sample_titles": [
         "PİYASAYA BAKIŞ- Borsa yılın son işlem gününü yükselişle tamamladı - Foreks.com",
         "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% - CNBC",
-        "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Motley Fool"
+        "US stocks stumble to end 2026, down for fourth straight day - Reuters"
       ],
       "source_count": 3
     },
     {
-      "topic": "KAZANC RAPORU",
-      "kind": "OLAY",
-      "score": 22.8,
-      "mentions": 19,
-      "sources": [
-        "Google News - Kazanc"
-      ],
-      "sample_titles": [
-        "Spire's Core Revenue Jumps 77% in Q3 - Nasdaq",
-        "Non-revenue water: Tackling water loss one ‘district’ at a time - San Antonio Water System",
-        "Eagle Materials Remains Compelling Heading Into Q3 Earnings - Seeking Alpha"
-      ],
-      "source_count": 1
-    },
-    {
       "topic": "SERT YUKSELIS",
       "kind": "OLAY",
-      "score": 6.63,
+      "score": 6.5,
       "mentions": 4,
       "sources": [
         "Google News - ABD Borsasi",
@@ -81,36 +82,48 @@
       "sample_titles": [
         "Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
         "What is the \"Santa Claus rally\"? - Marketplace.org",
-        "Wall Street Analysts See the S&P 500 Rallying in 2027, but the Road Looks Rocky - Benzinga"
+        "EquipmentShare's Q3 Revenue Jumps 55% - The Motley Fool"
       ],
       "source_count": 2
+    },
+    {
+      "topic": "NVDA",
+      "kind": "HISSE",
+      "score": 3.9,
+      "mentions": 3,
+      "sources": [
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar) - The Motley Fool",
+        "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger. - The Motley Fool",
+        "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - Yahoo Finance"
+      ],
+      "source_count": 1
     },
     {
       "topic": "SERT DUSUS",
       "kind": "OLAY",
-      "score": 4.81,
-      "mentions": 3,
+      "score": 2.4,
+      "mentions": 2,
       "sources": [
-        "Google News - ABD Borsasi",
         "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day - AP News",
         "DC expects nearly $387 million drop in revenue as new mayor prepares to take office - WJLA",
-        "Ames officials face tough choices amid $664K revenue drop from Iowa property tax changes - weareiowa.com"
+        "Missouri sports betting tax revenue falls short of first-year projections - Jefferson City News Tribune"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "topic": "YASAK/AMBARO",
       "kind": "OLAY",
-      "score": 3.0,
-      "mentions": 2,
+      "score": 1.5,
+      "mentions": 1,
       "sources": [
         "Google News - Borsa"
       ],
       "sample_titles": [
-        "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı - Bloomberght",
         "Yabancıların Borsa İstanbul'da alım serisi üçüncü haftaya taşındı - Foreks.com"
       ],
       "source_count": 1
@@ -125,19 +138,6 @@
       ],
       "sample_titles": [
         "2026’nın halka arz bilançosu ağır oldu: 27 hisse arz fiyatının altına indi! İşte detaylar - CNBC-e"
-      ],
-      "source_count": 1
-    },
-    {
-      "topic": "T",
-      "kind": "HISSE",
-      "score": 1.3,
-      "mentions": 1,
-      "sources": [
-        "Google News - ABD Borsasi"
-      ],
-      "sample_titles": [
-        "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer. - The Motley Fool"
       ],
       "source_count": 1
     },
@@ -168,5 +168,5 @@
       "source_count": 1
     }
   ],
-  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e\n  • Borsa güne yükselişle başladı - Anadolu Ajansı\n\n📌 Diger trendler:\n  📰 YAPAY ZEKA (13 haber)\n  📰 KAZANC RAPORU (19 haber)\n  📰 SERT YUKSELIS (4 haber)\n\n#GOOGL #Borsa #X\n— 02.01.2027"
+  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa İstanbul'da 2026'nın temettü verimi en yüksek hisseleri: Yüzde 17'yi aşan verim - CN\n  • Borsa güne yükselişle başladı - Anadolu Ajansı\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (17 haber)\n  📰 YAPAY ZEKA (8 haber)\n  📰 SERT YUKSELIS (4 haber)\n\n#GOOGL #Borsa\n— 02.01.2027"
 }
