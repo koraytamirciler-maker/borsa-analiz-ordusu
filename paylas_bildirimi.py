@@ -189,5 +189,10 @@ if __name__ == "__main__":
     if slot not in ("09", "16", "21"):
         print("Kullanım: python paylas_bildirimi.py [09|16|21]")
         raise SystemExit(2)
+    etiket, metin, _ = icerik_sec(slot)
+    if not metin.strip():
+        # Icerik yok NORMAL durumdur (tatil / analiz gunu) - hata sayilmaz
+        print(f"[{slot}] Gonderilecek icerik yok - atlandi (normal).")
+        raise SystemExit(0)
     basarili = gonder(slot)
     raise SystemExit(0 if basarili else 1)
