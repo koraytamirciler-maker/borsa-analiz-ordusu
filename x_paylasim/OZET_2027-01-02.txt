@@ -1,0 +1,137 @@
+============================================================
+X PAYLASIM OZETI - HANGI DOSYAYI PAYLASACAKSIN?
+Tarih: 2027-01-02 13:14
+============================================================
+
+------------------------------------------------------------
+TWEET 1 (Sabah / Gun Ici) - BORSA: '2 HAFTADA %3'
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\tweet_1_2027-01-02.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_1_borsa\grafik_1_2027-01-02.png
+
+METIN ICIERIK:
+2 HAFTADA %2.8 GETIRI HEDEFI
+
+Hisse: $XOM
+Giris Tarihi: 02.01.2027
+Giris Fiyati: $163.73
+Hedef Cikis: $168.31 (%2.8 kar)
+Cikis Tarihi: 16.01.2027
+
+TEKNIK GOSTERGELER:
+  RSI: 54.05 | Sinyal: AL
+  20G Ort: $157.92 | 50G Ort: $164.45
+  - MACD pozitif yon (yukselis isareti)
+  - Fiyat 20 gunluk ortalamanin uzerinde
+
+RISK:
+  Volatilite: %28.03
+  Maks Dusus: %-21.2
+  Risk Seviyesi: YUKSEK
+
+RISK / GETIRI:
+  Stop-Loss: $160.30 (-%2.09)
+  Risk: $3.43/hisse | Odul: $4.58/hisse
+  Risk/Getiri: 1:1.34 👍 KABUL
+
+KUR ETKISI:
+  USD/TRY: 51.7888
+  TL Getirisi: 237.19 TL
+
+Gerekce: Enerji sektörü güçlü (XLE %+0.1, momentum %+1.9) — günün ilk 3 sektöründe | Yuksek skorlu aday | Enerji fiyatlari yukselis trendinde | Guclu temel gostergeler
+
+KAZANMA ORANI: %0.0 (0/0)
+
+YTD degil, belirli tarih araligi analizi.
+Yatirim tavsiyesi degildir.
+
+#NASDAQ #Borsa #Yatirim #XOM
+
+KANIT (backtest, gerçek veri):
+📊 Son 365 günde 20 hisse, 370 işlem → işlem başına %+0.17 (kazanma %47.6)
+Al-sat tut: %+24.28 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
+Yatırım tavsiyesi değildir.
+
+ŞEFFAFLIK — bu analiz nasıl hesaplandı:
+📅 1) Analiz tarihi: 02.01.2027 · Kullanılan fiyat: $163.73 (4 kaynaklı teyitli fiyat)
+🎯 2) Hedef $168.31 = giriş $163.73 × 1.028 (%+2.8) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
+🛡 3-4) ⚠️ Risk: stop-loss $160.30 (-%2.09) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: KABUL
+📅 5) Değerlendirme tarihi: 16.01.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+
+Yatırım tavsiyesi değildir.
+
+------------------------------------------------------------
+TWEET 2 (Aksam) - TEMETTU GETIRISI
+------------------------------------------------------------
+METIN DOSYASI:  C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\tweet_2_2027-01-02.txt
+GRAFIK DOSYASI: C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\x_paylasim\tweet_2_temettu\grafik_2_2027-01-02.png
+
+METIN ICIERIK:
+GUNLUK TEMETTU HISSESI: $QCOM
+
+Sirket: Qualcomm Inc.
+Sektor: Teknoloji
+Temettu Getirisi: %2.32
+Guncel Fiyat: $158.28
+Yillik Temettu: $3.68/hisse
+
+NEDEN SECILDI:
+  Günün trend konusu 'YAPAY ZEKA' bu sektörü hareketlendiriyor | Teknoloji sirketleri buyuyen temettu odemeleri | Yuksek skorlu temettu adayi
+
+NEDEN IYI YATIRIM:
+  Istikrari temettu (%2.32) | Saglikli dagitim orani
+
+$1000 YATIRIM (2 YIL):
+Hisse: 6.64 adet
+Toplam Getiri: $86.28 (%8.63)
+Cekilirse: $1,086.28
+
+GERI GETIRI SURESI ($1000):
+  Sadece temettu ile: 57.3 YILDA amorti olur
+  Temettu geri yatirilirsa: 40.1 YILDA amorti olur
+  Yillik temettu geliri: $17.44
+  10 yilda birikim: $1,189 (geri yatirimla, baslangictan)
+
+RISK / GETIRI:
+  Stop-Loss: $145.91 (-%7.82)
+  Risk: $12.37/hisse | Odul: $6.85/hisse
+  Risk/Getiri: 1:0.55 ⚠️ ZAYIF
+
+VERGI (Turkiye):
+  Brut: $368.00
+  Net: $265.88
+
+KUR ETKISI:
+  USD/TRY: 51.7888
+  TL Getirisi: 4,468.34 TL
+
+Vergi sonrasi net gelir de hesaplandi.
+Yatirim tavsiyesi degildir.
+
+#Temettu #AmerikanHisse #DolarGetirisi #Yatirim #Borsa
+
+KANIT (backtest, gerçek veri):
+📊 Son 365 günde 20 hisse, 370 işlem → işlem başına %+0.17 (kazanma %47.6)
+Al-sat tut: %+24.28 — strateji al-satı yenmiyor, ama işlem başına pozitif kalıyor.
+Yatırım tavsiyesi değildir.
+
+ŞEFFAFLIK — bu analiz nasıl hesaplandı:
+📅 1) Analiz tarihi: 02.01.2027 · Kullanılan fiyat: $158.28 (4 kaynaklı teyitli fiyat)
+🎯 2) Hedef $161.45 = giriş $158.28 × 1.020 (%+2.0) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
+🛡 3-4) ⚠️ Risk: stop-loss $145.91 (-%7.82) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: ZAYIF
+📅 5) Değerlendirme tarihi: 01.02.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+
+Yatırım tavsiyesi değildir.
+
+------------------------------------------------------------
+ILERI SEVIYE
+------------------------------------------------------------
+DASHBOARD:     C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\dashboard\dashboard.html
+AYLIK RAPOR:   C:\Users\Onur\Documents\Varsayılan Proje\borsa_analiz_ordusu\data\aylik_raporlar\aylik_rapor_2027-01.txt
+
+============================================================
+PAYLASIM ONERISI:
+1. Tweet 1'i sabah/gun icinde paylas (metin + grafik_1.png)
+2. Tweet 2'yi aksam paylas (metin + grafik_2.png)
+3. Dashboard'u tarayicida ac: data/dashboard/dashboard.html
+============================================================

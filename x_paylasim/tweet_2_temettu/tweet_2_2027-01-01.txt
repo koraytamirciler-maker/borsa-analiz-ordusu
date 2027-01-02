@@ -1,3 +1,4 @@
+<<<<<<<< HEAD:x_paylasim/tweet_2_temettu/tweet_2_2027-01-01.txt
 GUNLUK TEMETTU HISSESI: $MO
 
 Sirket: Altria Group
@@ -35,6 +36,45 @@ VERGI (Turkiye):
 KUR ETKISI:
   USD/TRY: 51.8364
   TL Getirisi: 41,812.80 TL
+========
+GUNLUK TEMETTU HISSESI: $QCOM
+
+Sirket: Qualcomm Inc.
+Sektor: Teknoloji
+Temettu Getirisi: %2.32
+Guncel Fiyat: $158.28
+Yillik Temettu: $3.68/hisse
+
+NEDEN SECILDI:
+  Günün trend konusu 'YAPAY ZEKA' bu sektörü hareketlendiriyor | Teknoloji sirketleri buyuyen temettu odemeleri | Yuksek skorlu temettu adayi
+
+NEDEN IYI YATIRIM:
+  Istikrari temettu (%2.32) | Saglikli dagitim orani
+
+$1000 YATIRIM (2 YIL):
+Hisse: 6.64 adet
+Toplam Getiri: $86.28 (%8.63)
+Cekilirse: $1,086.28
+
+GERI GETIRI SURESI ($1000):
+  Sadece temettu ile: 57.3 YILDA amorti olur
+  Temettu geri yatirilirsa: 40.1 YILDA amorti olur
+  Yillik temettu geliri: $17.44
+  10 yilda birikim: $1,189 (geri yatirimla, baslangictan)
+
+RISK / GETIRI:
+  Stop-Loss: $145.91 (-%7.82)
+  Risk: $12.37/hisse | Odul: $6.85/hisse
+  Risk/Getiri: 1:0.55 ⚠️ ZAYIF
+
+VERGI (Turkiye):
+  Brut: $368.00
+  Net: $265.88
+
+KUR ETKISI:
+  USD/TRY: 51.7888
+  TL Getirisi: 4,468.34 TL
+>>>>>>>> 078762b (veri senkronizasyonu (calisma zamani durumlari)):x_paylasim/tweet_2_temettu/tweet_2_2027-01-02.txt
 
 Vergi sonrasi net gelir de hesaplandi.
 Yatirim tavsiyesi degildir.
@@ -47,14 +87,22 @@ Al-sat tut: %+24.28 — strateji al-satı yenmiyor, ama işlem başına pozitif 
 Yatırım tavsiyesi değildir.
 
 ŞEFFAFLIK — bu analiz nasıl hesaplandı:
+<<<<<<<< HEAD:x_paylasim/tweet_2_temettu/tweet_2_2027-01-01.txt
 📅 1) Analiz tarihi: 01.01.2027 · Kullanılan fiyat: $76.61 (4 kaynaklı teyitli fiyat)
 🎯 2) Hedef $78.14 = giriş $76.61 × 1.020 (%+2.0) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
 🛡 3-4) ⚠️ Risk: stop-loss $73.55 (-%3.99) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: IDEAL
 📅 5) Değerlendirme tarihi: 31.01.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+========
+📅 1) Analiz tarihi: 02.01.2027 · Kullanılan fiyat: $158.28 (4 kaynaklı teyitli fiyat)
+🎯 2) Hedef $161.45 = giriş $158.28 × 1.020 (%+2.0) — strateji eşiği, 371 işlemlik backtest ile doğrulandı
+🛡 3-4) ⚠️ Risk: stop-loss $145.91 (-%7.82) → olumsuz senaryo: hedef tutmazsa kayıp bu seviyede sınırlanır | risk/getiri: ZAYIF
+📅 5) Değerlendirme tarihi: 01.02.2027 — sonuç ne olursa olsun (doğru VEYA yanlış) bu hesapta şeffaf paylaşılacak
+>>>>>>>> 078762b (veri senkronizasyonu (calisma zamani durumlari)):x_paylasim/tweet_2_temettu/tweet_2_2027-01-02.txt
 
 Yatırım tavsiyesi değildir.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<<<<<<<< HEAD:x_paylasim/tweet_2_temettu/tweet_2_2027-01-01.txt
 🎯 $MO İÇİN HAZIR TREND GİRİŞ CÜMLESİ
    (kopyala-yapıştır — gerçek verilerle)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -72,6 +120,25 @@ Portföyünüzde $MO var mı? Temettü stratejinizi yazın 👇
 ⏰ Paylaşım saati: 23:00 - 24:00 (Kapanis Sonrasi)
 #MO #Temettu #Yatirim
 — 01.01.2027
+========
+🎯 $QCOM İÇİN HAZIR TREND GİRİŞ CÜMLESİ
+   (kopyala-yapıştır — gerçek verilerle)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+YAPAY ZEKÂ / ÇİP gündemdeyken asıl fırsatı konuşalım.
+   Qualcomm Inc.
+
+📌 Güncel fiyat: $158.28 | Temettü getirisi: %2.32
+📌 Neden seçildi: Günün trend konusu 'YAPAY ZEKA' bu sektörü hareketlendiriyor | Teknoloji sirketleri buyuyen temettu...
+📌 $1000 yalnızca temettüyle 57.3 yılda geri gelir
+
+📊 Gündem: $GOOGL bugün 60 haberde — bu hisse de o dalganın peşinde.
+
+Portföyünüzde $QCOM var mı? Temettü stratejinizi yazın 👇
+
+⏰ Paylaşım saati: 16:30 - 18:00 (Piyasa Acilisi (EN GUCGU))
+#QCOM #Temettu #Yatirim
+— 02.01.2027
+>>>>>>>> 078762b (veri senkronizasyonu (calisma zamani durumlari)):x_paylasim/tweet_2_temettu/tweet_2_2027-01-02.txt
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 
@@ -79,8 +146,13 @@ Portföyünüzde $MO var mı? Temettü stratejinizi yazın 👇
 ⚡ PAYLASIM BILGISI (X Buyume Ajani)
 =======================================================
 
+<<<<<<<< HEAD:x_paylasim/tweet_2_temettu/tweet_2_2027-01-01.txt
 ⏰ EN UYGUN PAYLASIM SAATI: 23:00 - 24:00
    (Kapanis Sonrasi)
+========
+⏰ EN UYGUN PAYLASIM SAATI: 16:30 - 18:00
+   (Piyasa Acilisi (EN GUCGU))
+>>>>>>>> 078762b (veri senkronizasyonu (calisma zamani durumlari)):x_paylasim/tweet_2_temettu/tweet_2_2027-01-02.txt
 
 📝 ONEERILEN FORMAT: Dikkat Ceken Acilis
    Trend bir hisse/haber oldugunda
@@ -93,6 +165,7 @@ Portföyünüzde $MO var mı? Temettü stratejinizi yazın 👇
 🚨 $GOOGL hakkında herkes konuşuyor.
 
 📊 60 farklı haberde geçti (3 bağımsız kaynak)
+<<<<<<<< HEAD:x_paylasim/tweet_2_temettu/tweet_2_2027-01-01.txt
   → Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e
   → Borsa güne yükselişle başladı - Anadolu Ajansı
 
@@ -105,6 +178,20 @@ Sizce bu hareket kalıcı mı, yoksa kısa vadeli mi? 👇 Yorumlarda tartışal
 
 💡 İPUÇLARI:
   • Bu tweet'i 23:00 - 24:00 arasında paylaş
+========
+  → Gram altın, çeyrek altın, dolar, Euro ve borsa haftayı nasıl kapattı? - Cumhuriy
+  → Borsa İstanbul'dan bir hisse için pazar değişikliği kararı - CNBC-e
+
+Sizce bu hareket kalıcı mı, yoksa kısa vadeli mi? 👇 Yorumlarda tartışalım.
+
+💡 İpucu: Bu tweet'i 16:30 - 18:00 arasında paylaş — Piyasa Acilisi (EN GUCGU).
+#GOOGL #Borsa #Yatirim
+— 02.01.2027 13:19
+───────────────────────────────────────────────────────
+
+💡 İPUÇLARI:
+  • Bu tweet'i 16:30 - 18:00 arasında paylaş
+>>>>>>>> 078762b (veri senkronizasyonu (calisma zamani durumlari)):x_paylasim/tweet_2_temettu/tweet_2_2027-01-02.txt
   • Sonuna soru ekle → yorum artar, algoritma öne çıkarır
   • 3-5 etiket ideal: #Borsa #NASDAQ #Temettu
   • Grafikle paylaş → %300 daha fazla görüntülenme
