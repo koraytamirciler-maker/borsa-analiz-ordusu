@@ -1,21 +1,21 @@
 {
-  "analyzed_at": "2027-01-02T11:57:33.314985",
+  "analyzed_at": "2027-01-02T14:35:15.917034",
   "source_count": 60,
-  "trend_count": 11,
+  "trend_count": 14,
   "top_trend": {
     "topic": "GOOGL",
     "kind": "HISSE",
     "score": 128.0,
     "mentions": 60,
     "sources": [
-      "Google News - ABD Borsasi",
       "Google News - Kazanc",
+      "Google News - ABD Borsasi",
       "Google News - Borsa"
     ],
     "sample_titles": [
       "Borsa İstanbul'da 2026'nın temettü verimi en yüksek hisseleri: Yüzde 17'yi aşan verim - CNBC-e",
-      "Borsa güne yükselişle başladı - Anadolu Ajansı",
-      "Borsa günü yükselişle tamamladı - TRT Haber"
+      "Küresel hisse senetlerinde yapay zekâ damgası - Bloomberght",
+      "Borsa güne yükselişle başladı - Anadolu Ajansı"
     ],
     "source_count": 3
   },
@@ -26,58 +26,56 @@
       "score": 128.0,
       "mentions": 60,
       "sources": [
-        "Google News - ABD Borsasi",
         "Google News - Kazanc",
+        "Google News - ABD Borsasi",
         "Google News - Borsa"
       ],
       "sample_titles": [
         "Borsa İstanbul'da 2026'nın temettü verimi en yüksek hisseleri: Yüzde 17'yi aşan verim - CNBC-e",
-        "Borsa güne yükselişle başladı - Anadolu Ajansı",
-        "Borsa günü yükselişle tamamladı - TRT Haber"
+        "Küresel hisse senetlerinde yapay zekâ damgası - Bloomberght",
+        "Borsa güne yükselişle başladı - Anadolu Ajansı"
       ],
       "source_count": 3
     },
     {
       "topic": "KAZANC RAPORU",
       "kind": "OLAY",
-      "score": 26.65,
-      "mentions": 17,
+      "score": 19.2,
+      "mentions": 16,
       "sources": [
-        "Google News - ABD Borsasi",
         "Google News - Kazanc"
       ],
       "sample_titles": [
-        "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - Yahoo Finance",
         "Sandisk's Nearly $94 Billion in Contracted Revenue Could Signal a New Era for Memory Stocks - Nasdaq",
-        "Non-revenue water: Tackling water loss one ‘district’ at a time - San Antonio Water System"
+        "Centerra Gold (TSX:CG) Stock Still Looks Like A Bargain On Earnings - Yahoo Finance",
+        "Palantir Stock at 92 Times Forward Earnings Needs More Than the Pentagon - 24/7 Wall St."
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "topic": "YAPAY ZEKA",
       "kind": "OLAY",
-      "score": 16.48,
-      "mentions": 8,
+      "score": 17.81,
+      "mentions": 11,
       "sources": [
-        "Google News - ABD Borsasi",
         "Google News - Kazanc",
-        "Google News - Borsa"
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
-        "PİYASAYA BAKIŞ- Borsa yılın son işlem gününü yükselişle tamamladı - Foreks.com",
         "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% - CNBC",
-        "US stocks stumble to end 2026, down for fourth straight day - Reuters"
+        "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+        "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Motley Fool"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "topic": "SERT YUKSELIS",
       "kind": "OLAY",
-      "score": 6.5,
-      "mentions": 4,
+      "score": 4.94,
+      "mentions": 3,
       "sources": [
-        "Google News - ABD Borsasi",
-        "Google News - Kazanc"
+        "Google News - Kazanc",
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
         "Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
@@ -87,33 +85,20 @@
       "source_count": 2
     },
     {
-      "topic": "NVDA",
-      "kind": "HISSE",
-      "score": 3.9,
+      "topic": "SERT DUSUS",
+      "kind": "OLAY",
+      "score": 4.81,
       "mentions": 3,
       "sources": [
+        "Google News - Kazanc",
         "Google News - ABD Borsasi"
       ],
       "sample_titles": [
-        "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar) - The Motley Fool",
-        "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger. - The Motley Fool",
-        "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - Yahoo Finance"
-      ],
-      "source_count": 1
-    },
-    {
-      "topic": "SERT DUSUS",
-      "kind": "OLAY",
-      "score": 2.4,
-      "mentions": 2,
-      "sources": [
-        "Google News - Kazanc"
-      ],
-      "sample_titles": [
+        "Stocks drop as AI uncertainty mounts - Reuters",
         "DC expects nearly $387 million drop in revenue as new mayor prepares to take office - WJLA",
-        "Missouri sports betting tax revenue falls short of first-year projections - Jefferson City News Tribune"
+        "PayPay: The Profit Drop Is A Tax Story, The Slowdown Isn't (NASDAQ:PAYP) - Seeking Alpha"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "topic": "YASAK/AMBARO",
@@ -142,20 +127,33 @@
       "source_count": 1
     },
     {
-      "topic": "NIO",
-      "kind": "HISSE",
-      "score": 1.2,
+      "topic": "FAIZ KARARI",
+      "kind": "OLAY",
+      "score": 1.3,
       "mentions": 1,
       "sources": [
-        "Google News - Kazanc"
+        "Google News - ABD Borsasi"
       ],
       "sample_titles": [
-        "Non-revenue water: Tackling water loss one ‘district’ at a time - San Antonio Water System"
+        "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes - WSJ"
       ],
       "source_count": 1
     },
     {
-      "topic": "AMC",
+      "topic": "NVDA",
+      "kind": "HISSE",
+      "score": 1.3,
+      "mentions": 1,
+      "sources": [
+        "Google News - ABD Borsasi"
+      ],
+      "sample_titles": [
+        "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar) - The Motley Fool"
+      ],
+      "source_count": 1
+    },
+    {
+      "topic": "PLTR",
       "kind": "HISSE",
       "score": 1.2,
       "mentions": 1,
@@ -163,10 +161,10 @@
         "Google News - Kazanc"
       ],
       "sample_titles": [
-        "New California dashboard helps community college students explore transfer options and earnings - ABC30 Fresno"
+        "Palantir Stock at 92 Times Forward Earnings Needs More Than the Pentagon - 24/7 Wall St."
       ],
       "source_count": 1
     }
   ],
-  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa İstanbul'da 2026'nın temettü verimi en yüksek hisseleri: Yüzde 17'yi aşan verim - CN\n  • Borsa güne yükselişle başladı - Anadolu Ajansı\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (17 haber)\n  📰 YAPAY ZEKA (8 haber)\n  📰 SERT YUKSELIS (4 haber)\n\n#GOOGL #Borsa\n— 02.01.2027"
+  "x_text": "🔥 BUGUNUN EN COK KONUSULAN HISSesi: $GOOGL\nGoogle\n\n📊 60 farkli haberde gecti (3 kaynak)\n💬 X ve Reddit'te yogun tartisiliyor\n\nNeden one cikiyor:\n  • Borsa İstanbul'da 2026'nın temettü verimi en yüksek hisseleri: Yüzde 17'yi aşan verim - CN\n  • Küresel hisse senetlerinde yapay zekâ damgası - Bloomberght\n\n📌 Diger trendler:\n  📰 KAZANC RAPORU (16 haber)\n  📰 YAPAY ZEKA (11 haber)\n  📰 SERT YUKSELIS (3 haber)\n\n#GOOGL #Borsa\n— 02.01.2027"
 }

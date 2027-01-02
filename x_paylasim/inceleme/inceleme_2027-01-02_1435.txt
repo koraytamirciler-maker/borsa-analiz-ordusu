@@ -1,0 +1,6 @@
+✅ Tweet temiz — paylaşmaya hazır
+==================================================
+Yeni paylaşım yok. Metni data/x_inbox.txt'ye yapıştırırsan hemen incelerim.
+
+Detayli hatalar:
+[]
