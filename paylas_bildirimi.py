@@ -126,6 +126,11 @@ def icerik_sec(slot: str) -> Tuple[str, str, Optional[Path]]:
 # ------------------------------------------------------------------
 # BILDIRIM
 # ------------------------------------------------------------------
+# Paylasim saatleri (Europe/Istanbul) - basliga yazilir, kullanici
+# hangi saatte paylasacagini bildirimde gorur
+PAYLASIM_SAATLERI = {"09": "09:00", "16": "16:30", "21": "21:30"}
+
+
 def gonder(slot: str) -> bool:
     etiket, metin, grafik = icerik_sec(slot)
     if not metin.strip():
@@ -141,18 +146,41 @@ def gonder(slot: str) -> bool:
 
     from advanced.telefon_bildirim import send_push
 
-    baslik = f"✅ BUNU PAYLAŞ · {etiket}"
-    ok = send_push(
+    saat = PAYLASIM_SAATLERI.get(slot, "")
+    var_gorsel = bool(grafik and grafik.exists())
+
+    # --- 1) METIN BILDIRIMI (gorselsiz) ---
+    # iPhone'da gorselli bildirimde metin gorunmuyor; metin her zaman
+    # ayri ve gorselsiz gonderilir ki okunabilsin/kopyalansin.
+    baslik = f"✅ BUNU PAYLAŞ · {saat} · {etiket}"
+    ok_metin = send_push(
         baslik,
         govde,
         tags="white_check_mark",
         priority=5,          # en yuksek oncelik - hemen gorulsun
-        image=str(grafik) if grafik and grafik.exists() else None,
     )
-    print(f"[{slot}] Bildirim: {'gönderildi ✓' if ok else 'BAŞARISIZ'}")
-    if grafik and grafik.exists():
+    print(f"[{slot}] Metin bildirimi: {'gönderildi ✓' if ok_metin else 'BAŞARISIZ'}")
+    print(f"  Başlık: {baslik}")
+
+    # --- 2) GRAFIK BILDIRIMI (ayni anda, icerigi paylasim saatiyle) ---
+    ok_grafik = True
+    if var_gorsel:
+        grafik_govde = (
+            f"📊 Paylaşım saati: {saat} (İstanbul)\n"
+            f"Grafik: {grafik.name}\n"
+            f"Tweet metni: yukarıdaki \"{etiket}\" bildiriminde (kopyala-yapıştır)."
+        )
+        ok_grafik = send_push(
+            f"📊 Grafik · {saat} paylaşımı",
+            grafik_govde,
+            tags="chart_with_upwards_trend",
+            priority=5,
+            image=str(grafik),
+        )
+        print(f"[{slot}] Grafik bildirimi: {'gönderildi ✓' if ok_grafik else 'BAŞARISIZ'}")
         print(f"  Grafik: {grafik.name}")
-    return ok
+
+    return ok_metin and ok_grafik
 
 
 if __name__ == "__main__":
